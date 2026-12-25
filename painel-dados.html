@@ -29,10 +29,13 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px;borde
 <main>
 <form id="login" hidden>
   <h2>Entrar</h2>
-  <p class="muted" id="cfgMsg" style="margin:0">Use o e-mail e a senha criados no Supabase.</p>
+  <p class="muted" id="cfgMsg" style="margin:0">Entre com o seu e-mail e a sua senha do painel.</p>
   <label>E-mail<input id="em" type="email" autocomplete="username" required></label>
   <label>Senha<input id="se" type="password" autocomplete="current-password" required></label>
-  <button class="main">Entrar</button><p id="erro" role="status"></p>
+  <button class="main">Entrar</button>
+  <button type="button" id="criaB">Primeira vez? Criar meu acesso com esta senha</button>
+  <p class="muted" style="margin:0;font-size:14px">Para criar, escreva o seu e-mail e invente uma senha acima. A senha fica só com você. Depois avise a Original Soluções para liberar o acesso aos dados.</p>
+  <p id="erro" role="status"></p>
 </form>
 <div id="app" hidden>
   <div class="kpis" id="kpis"></div>
@@ -50,7 +53,7 @@ const $=i=>document.getElementById(i);
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let tok=null,linhas=[];
 const api=(c,o={})=>fetch(URL_SB.replace(/\/$/,'')+c,{...o,headers:{apikey:CHAVE,'Content-Type':'application/json',...(tok?{Authorization:'Bearer '+tok.access_token}:{}),...(o.headers||{})}});
-async function entrar(email,senha){const r=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password:senha})});if(!r.ok)throw new Error('E-mail ou senha não conferem.');tok=await r.json();sessionStorage.setItem('qsfPainel',JSON.stringify(tok))}
+async function entrar(email,senha){const r=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password:senha})});if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(/confirm/i.test(j.error_description||j.msg||'')?'O acesso ainda não foi liberado. Avise a Original Soluções.':'E-mail ou senha não conferem.')};tok=await r.json();sessionStorage.setItem('qsfPainel',JSON.stringify(tok))}
 async function renova(){if(!tok)return;if(Date.now()/1000<tok.expires_at-60)return;const r=await api('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:tok.refresh_token})});if(!r.ok){sair();throw new Error('Entre de novo.')}tok=await r.json();sessionStorage.setItem('qsfPainel',JSON.stringify(tok))}
 function sair(){tok=null;sessionStorage.removeItem('qsfPainel');$('app').hidden=$('topo').hidden=true;$('login').hidden=false}
 async function carregar(){await renova();const d=new Date(Date.now()-$('per').value*864e5).toISOString();linhas=[];
@@ -84,6 +87,11 @@ function desenha(){const L=linhas,D=x=>x.dados||{},ini=L.filter(x=>x.tipo==='ini
   const ms=P.filter(x=>x.email);$('mails').innerHTML=ms.length?`<table><tr><th>E-mail</th><th>Cidade</th><th>Interesses</th></tr>${ms.map(x=>`<tr><td>${esc(x.email)}</td><td>${esc([x.cidade,x.uf].filter(Boolean).join(' / '))}</td><td>${esc((x.quer||[]).join(', '))}</td></tr>`).join('')}</table>`:'<p class="muted">Ninguém ainda.</p>';
   $('app').hidden=$('topo').hidden=false;$('login').hidden=true}
 $('login').onsubmit=async e=>{e.preventDefault();$('erro').textContent='';try{await entrar($('em').value.trim(),$('se').value);await carregar()}catch(x){$('erro').textContent=x.message}};
+$('criaB').onclick=async()=>{$('erro').textContent='';const e=$('em').value.trim(),p=$('se').value;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e))return $('erro').textContent='Escreva o seu e-mail.';if(p.length<8)return $('erro').textContent='Invente uma senha com pelo menos 8 letras ou números.';
+  try{const r=await api('/auth/v1/signup',{method:'POST',body:JSON.stringify({email:e,password:p})});const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(/already|registered|exists/i.test(j.msg||j.error_description||'')?'Este e-mail já tem acesso. Use Entrar.':'Não consegui criar o acesso. Tente de novo em alguns minutos.');
+    $('erro').textContent='Acesso criado. Agora avise a Original Soluções para liberar os dados, e depois toque em Entrar.'}catch(x){$('erro').textContent=x.message}};
 $('sair').onclick=sair;$('per').onchange=()=>carregar().catch(x=>alert(x.message));
 $('csv').onclick=()=>{const c=['criado_em','consentimento','tipo','visitante','sessao','dados'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
   const t='\ufeff'+c.join(';')+'\n'+linhas.map(x=>c.map(k=>q(k==='dados'?JSON.stringify(x.dados):x[k])).join(';')).join('\n');
