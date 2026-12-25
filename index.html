@@ -263,7 +263,7 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
       <div class="niv" id="niv"></div>
       <div class="aviso" id="avN" hidden></div>
       <label class="f" style="max-width:260px">Segundos para responder<div class="num" data-num="tempo" data-min="0" data-max="180"></div></label>
-      <p class="muted">Vale quando se responde no celular ou passando o aparelho. Use 0 para jogar sem relógio.</p>
+      <p class="muted">Vale quando se responde no celular ou passando o aparelho, e sempre na adedonha. Use 0 para jogar sem relógio.</p>
       <label class="c"><input type="checkbox" id="alts">Mostrar sempre as alternativas A, B, C e D, mesmo quando alguém marca os pontos</label>
       <div class="bar">
         <label class="c"><input type="radio" name="ordem" id="oN" value="n">Números do mais fácil ao mais difícil</label>
@@ -532,7 +532,9 @@ function Som(){var ax,mestre,rel,passo=0,prox=0,ruido,tri=null,vol=.35;
     plim:function(){if(ax){var t=ax.currentTime;[84,88,91,96].forEach(function(m,i){nota(m,t+i*.08,.4,'triangle',.22)})}},
     tique:function(){if(ax)nota(88,ax.currentTime,.08,'square',.08)},
     fanfarra:function(){if(!liga())return;var t=ax.currentTime+.05;[[67,0],[67,.14],[67,.28],[72,.42],[76,.7],[79,.98],[84,1.26]].forEach(function(p){var f=p[0]===84?1.4:.35;nota(p[0],t+p[1],f,'sawtooth',.12);nota(p[0]-12,t+p[1],f,'triangle',.2)});for(var i=0;i<14;i++)bate(t+1.26+i*.06,.1,3000,.09)}}}
-return{codigo:codigo,limpa:limpa,novoId:novoId,entrar:entrar,qr:qr,qrSvg:qrSvg,avatar:avatar,setas:setas,TV:TV,acordado:acordado,Som:Som}
+/* Adedonha: "Letra M: diga uma fruta" aparece com a letra em destaque. Recebe o texto já escapado */
+function letra(h){return h.replace(/^Letra ([A-Z]): (.)/,function(_,l,c){return'<span class="letra" style="display:block;font-size:2.4em;line-height:1.05;color:#f2c55c"><small style="font-size:.3em;font-weight:600">Letra </small>'+l+'</span>'+c.toUpperCase()})}
+return{letra:letra,codigo:codigo,limpa:limpa,novoId:novoId,entrar:entrar,qr:qr,qrSvg:qrSvg,avatar:avatar,setas:setas,TV:TV,acordado:acordado,Som:Som}
 })();
 </script>
 <script>
@@ -614,7 +616,7 @@ const $=i=>document.getElementById(i);
 const REPO='LeandroCBS/quiz-saber-familia';
 const PAG=/^http/.test(location.protocol)&&!/claude/.test(location.hostname)?new URL('.',location.href).href:'https://quiz.empresaoriginal.com.br/';
 const CURTO=PAG.replace(/^https?:\/\//,'');
-// Banco que vem no app, copiado de perguntas.txt por montar.py: nível|tema|pergunta|resposta|certa/errada/errada/errada
+// Banco que vem no app, copiado de perguntas.txt por montar.py: nível|tema|pergunta|resposta|certa/errada/errada/errada (sem a última parte, é pergunta aberta)
 const BASE=String.raw`
 1|Bíblia|Em que cidade Jesus nasceu?|Belém da Judeia (Mateus 2:1; Lucas 2:4-7)|Belém da Judeia/Nazaré/Jerusalém/Jericó
 1|Geografia|Qual é a capital de Minas Gerais?|Belo Horizonte|Belo Horizonte/Ouro Preto/Uberlândia/Juiz de Fora
@@ -1616,7 +1618,336 @@ const BASE=String.raw`
 4|Matemática|Um preço sobe 10% e depois cai 10%. O que acontece?|Fica 1% menor|Fica 1% menor/Fica igual/Fica 1% maior/Fica 10% menor
 4|Matemática|Qual é a área de um círculo de raio 10 cm, com pi igual a 3,14?|314 cm²|314 cm²/62,8 cm²/31,4 cm²/100 cm²
 4|Matemática|Num sorteio de 1 a 20, qual é a chance de sair um número primo?|40%|40%/35%/45%/50%
-`.trim().split('\n').map(l=>{const [n,t,q,a,o]=l.split('|'),[c,...e]=o.split('/');return{n:+n,t,q,a,c,o:e,s:'b'}});
+1|Crianças: 5 a 8 anos|Que som o gato faz?|Miau|Miau/Au-au/Muu/Cocoricó
+1|Crianças: 5 a 8 anos|Que som a vaca faz?|Muu|Muu/Miau/Au-au/Piu-piu
+1|Crianças: 5 a 8 anos|Qual destes animais late?|Cachorro|Cachorro/Gato/Pato/Peixe
+1|Crianças: 5 a 8 anos|Quantas patas tem um cachorro?|4|4/2/6/8
+1|Crianças: 5 a 8 anos|Qual é a cor do céu num dia de sol, sem nuvens?|Azul|Azul/Verde/Rosa/Marrom
+1|Crianças: 5 a 8 anos|De que cor fica a casca da banana madura?|Amarela|Amarela/Azul/Roxa/Branca
+1|Crianças: 5 a 8 anos|Quantos dedos tem uma mão?|5|5/4/6/10
+1|Crianças: 5 a 8 anos|Quanto é 1 + 1?|2|2/1/3/11
+1|Crianças: 5 a 8 anos|Quanto é 2 + 3?|5|5/4/6/23
+1|Crianças: 5 a 8 anos|Qual número vem logo depois do 9?|10|10/8/11/19
+1|Crianças: 5 a 8 anos|Qual é a primeira letra do alfabeto?|A|A/B/Z/E
+1|Crianças: 5 a 8 anos|Com que letra começa a palavra BOLA?|B|B/D/P/L
+1|Crianças: 5 a 8 anos|Qual animal tem uma tromba comprida?|Elefante|Elefante/Cavalo/Leão/Coelho
+1|Crianças: 5 a 8 anos|Qual animal tem o pescoço bem comprido e manchas no corpo?|Girafa|Girafa/Zebra/Urso/Porco
+1|Crianças: 5 a 8 anos|Qual destes animais bota ovos?|Galinha|Galinha/Cachorro/Vaca/Gato
+1|Crianças: 5 a 8 anos|Que bichinho faz o mel?|Abelha|Abelha/Formiga/Borboleta/Aranha
+1|Crianças: 5 a 8 anos|Que bicho a lagarta vira quando sai do casulo?|Borboleta|Borboleta/Passarinho/Abelha/Sapo
+1|Crianças: 5 a 8 anos|Onde os peixes vivem?|Na água|Na água/Na árvore/No deserto/No ninho
+1|Crianças: 5 a 8 anos|O que a gente usa para limpar os dentes?|Escova e pasta|Escova e pasta/Pente/Colher/Vassoura
+1|Crianças: 5 a 8 anos|O que a gente abre para não se molhar na chuva?|Guarda-chuva|Guarda-chuva/Livro/Geladeira/Mochila
+1|Crianças: 5 a 8 anos|Qual destes é uma fruta?|Maçã|Maçã/Pão/Queijo/Ovo
+1|Crianças: 5 a 8 anos|Que fruta é verde por fora e vermelha por dentro?|Melancia|Melancia/Banana/Laranja/Abacaxi
+1|Crianças: 5 a 8 anos|Qual destas formas é redonda?|Círculo|Círculo/Quadrado/Triângulo/Retângulo
+1|Crianças: 5 a 8 anos|Quantos lados tem um quadrado?|4|4/3/5/6
+1|Crianças: 5 a 8 anos|Quantos dias tem uma semana?|7|7/5/10/30
+1|Crianças: 5 a 8 anos|Qual dia vem logo depois do sábado?|Domingo|Domingo/Segunda-feira/Sexta-feira/Quarta-feira
+1|Crianças: 5 a 8 anos|O que a gente vê brilhando no céu à noite, junto com a Lua?|Estrelas|Estrelas/Arco-íris/Sol/Pipas
+1|Crianças: 5 a 8 anos|Que cor aparece quando misturamos tinta azul com amarela?|Verde|Verde/Roxo/Preto/Rosa
+1|Crianças: 5 a 8 anos|Que cor aparece quando misturamos tinta vermelha com branca?|Rosa|Rosa/Verde/Azul/Laranja
+1|Crianças: 5 a 8 anos|Com que parte do corpo a gente sente o cheiro das coisas?|Nariz|Nariz/Joelho/Orelha/Cotovelo
+1|Crianças: 5 a 8 anos|Com que parte do corpo a gente escuta a música?|Ouvidos|Ouvidos/Olhos/Boca/Pés
+1|Crianças: 5 a 8 anos|Qual é o contrário de grande?|Pequeno|Pequeno/Enorme/Bonito/Rápido
+1|Crianças: 5 a 8 anos|Qual é o contrário de quente?|Frio|Frio/Morno/Doce/Molhado
+1|Crianças: 5 a 8 anos|Qual é o contrário de aberto?|Fechado|Fechado/Cheio/Alto/Novo
+1|Crianças: 5 a 8 anos|Quem apaga o fogo dos incêndios?|Bombeiro|Bombeiro/Padeiro/Dentista/Carteiro
+1|Crianças: 5 a 8 anos|Quem cuida dos nossos dentes?|Dentista|Dentista/Pintor/Motorista/Cozinheiro
+1|Crianças: 5 a 8 anos|Quem cuida dos animais quando eles ficam doentes?|Veterinário|Veterinário/Bombeiro/Professor/Pedreiro
+1|Crianças: 5 a 8 anos|Quantas rodas tem uma bicicleta comum?|2|2/3/4/6
+1|Crianças: 5 a 8 anos|Qual destes transportes voa?|Avião|Avião/Ônibus/Trem/Barco
+1|Crianças: 5 a 8 anos|Qual destes transportes anda em cima de trilhos?|Trem|Trem/Carro/Navio/Bicicleta
+1|Crianças: 5 a 8 anos|Que cor do semáforo manda os carros pararem?|Vermelho|Vermelho/Verde/Azul/Branco
+1|Crianças: 5 a 8 anos|Qual animal é chamado de rei da selva nas histórias?|Leão|Leão/Macaco/Tartaruga/Coelho
+1|Crianças: 5 a 8 anos|Segundo a Bíblia, quem criou o céu, a terra e os animais?|Deus (Gênesis 1:1)|Deus/Noé/Moisés/Davi
+1|Crianças: 5 a 8 anos|Que menino da Bíblia venceu um gigante com uma pedra?|Davi (1 Samuel 17:49-50)|Davi/Noé/Jonas/Moisés
+1|Crianças: 5 a 8 anos|Na arca de Noé, o que havia além da família dele?|Animais (Gênesis 7:7-9)|Animais/Carros/Aviões/Castelos
+1|Crianças: 5 a 8 anos|De que era feita a casa que o lobo mau não conseguiu derrubar?|Tijolos|Tijolos/Palha/Madeira/Papel
+1|Crianças: 5 a 8 anos|De que cor é o chapeuzinho da menina que levava doces para a vovó?|Vermelho|Vermelho/Azul/Verde/Preto
+1|Crianças: 5 a 8 anos|De que cor é o vestido da Mônica, da Turma da Mônica?|Vermelho|Vermelho/Azul/Verde/Branco
+1|Crianças: 5 a 8 anos|Que fruta a Magali, da Turma da Mônica, mais adora comer?|Melancia|Melancia/Limão/Uva/Kiwi
+1|Crianças: 5 a 8 anos|Quem, na Turma da Mônica, foge do banho?|Cascão|Cascão/Cebolinha/Magali/Franjinha
+1|Crianças: 5 a 8 anos|Qual destes objetos serve para cortar papel?|Tesoura|Tesoura/Cola/Borracha/Régua
+1|Crianças: 5 a 8 anos|O que a gente usa para apagar o que escreveu a lápis?|Borracha|Borracha/Tesoura/Caneta/Cola
+1|Crianças: 5 a 8 anos|De qual animal vem o leite que muita gente bebe no café da manhã?|Vaca|Vaca/Galinha/Peixe/Abelha
+1|Crianças: 5 a 8 anos|Em qual estação do ano faz mais calor?|Verão|Verão/Inverno/Outono/Primavera
+1|Crianças: 5 a 8 anos|Como se chama o filhote da galinha?|Pintinho|Pintinho/Bezerro/Potro/Gatinho
+1|Crianças: 5 a 8 anos|Qual destes bichos carrega a casa nas costas?|Caracol|Caracol/Cavalo/Macaco/Sapo
+1|Crianças: 5 a 8 anos|Qual animal pula e carrega o filhote numa bolsa na barriga?|Canguru|Canguru/Rato/Leão/Pato
+1|Crianças: 5 a 8 anos|Quantas pernas tem uma aranha?|8|8/4/6/2
+1|Crianças: 5 a 8 anos|O que é educado dizer quando pedimos alguma coisa?|Por favor|Por favor/Sai daqui/Anda logo/Tchau
+1|Crianças: 5 a 8 anos|O que é educado dizer quando ganhamos um presente?|Obrigado ou obrigada|Obrigado/Tchau/Boa noite/Não quero
+1|Crianças: 9 a 12 anos|Quanto é 7 x 8?|56|56/54/48/64
+1|Crianças: 9 a 12 anos|Quanto é a metade de 50?|25|25/20/30/15
+1|Crianças: 9 a 12 anos|Quanto é 100 menos 45?|55|55/65/45/54
+1|Crianças: 9 a 12 anos|Quantos minutos há em duas horas?|120|120/60/100/90
+1|Crianças: 9 a 12 anos|Três balas custam 50 centavos cada. Quanto custam todas juntas?|R$ 1,50|R$ 1,50/R$ 1,00/R$ 2,00/R$ 3,50
+2|Crianças: 9 a 12 anos|Uma pizza tem 8 fatias iguais e você comeu 2. Que parte da pizza você comeu?|Um quarto|Um quarto/A metade/Um terço/Um oitavo
+2|Crianças: 9 a 12 anos|Qual é o próximo número da sequência 2, 4, 8, 16...?|32|32/18/24/20
+2|Crianças: 9 a 12 anos|Quantos meses do ano têm 31 dias?|7: janeiro, março, maio, julho, agosto, outubro e dezembro|7/6/5/12
+2|Crianças: 9 a 12 anos|Quantas faces tem um dado comum?|6|6/4/8/12
+1|Crianças: 9 a 12 anos|Em qual planeta nós vivemos?|Terra|Terra/Marte/Vênus/Saturno
+2|Crianças: 9 a 12 anos|Qual planeta é famoso pelos anéis grandes e brilhantes?|Saturno|Saturno/Marte/Mercúrio/Vênus
+2|Crianças: 9 a 12 anos|Quem foi a primeira pessoa a pisar na Lua?|Neil Armstrong|Neil Armstrong/Yuri Gagarin/Santos Dumont/Marcos Pontes
+1|Crianças: 9 a 12 anos|Qual é o animal mais alto do mundo?|Girafa|Girafa/Elefante/Camelo/Avestruz
+1|Crianças: 9 a 12 anos|Qual é o animal terrestre mais rápido do mundo?|Guepardo|Guepardo/Leão/Cavalo/Avestruz
+1|Crianças: 9 a 12 anos|Que ave não voa, nada muito bem e vive em lugares gelados?|Pinguim|Pinguim/Gaivota/Tucano/Coruja
+2|Crianças: 9 a 12 anos|O morcego faz parte de qual grupo de animais?|Mamíferos|Mamíferos/Aves/Répteis/Insetos
+1|Crianças: 9 a 12 anos|Que dinossauro ficou famoso pelos dentes enormes e pelos braços curtinhos?|Tiranossauro rex|Tiranossauro rex/Braquiossauro/Tricerátops/Estegossauro
+1|Crianças: 9 a 12 anos|Que gás do ar o nosso corpo precisa para respirar?|Oxigênio|Oxigênio/Hélio/Gás carbônico/Hidrogênio
+1|Crianças: 9 a 12 anos|Que órgão bombeia o sangue pelo corpo?|Coração|Coração/Pulmão/Estômago/Cérebro
+2|Crianças: 9 a 12 anos|Que osso protege o cérebro?|Crânio|Crânio/Costela/Fêmur/Clavícula
+1|Crianças: 9 a 12 anos|Que parte da planta costuma ficar debaixo da terra e puxa a água?|Raiz|Raiz/Flor/Folha/Fruto
+2|Crianças: 9 a 12 anos|Como se chama o processo em que as plantas usam a luz para produzir seu alimento?|Fotossíntese|Fotossíntese/Digestão/Evaporação/Germinação
+1|Crianças: 9 a 12 anos|A água pode ser sólida, líquida ou...|Gasosa|Gasosa/Colorida/Metálica/Elétrica
+2|Crianças: 9 a 12 anos|Na coleta seletiva, qual é a cor da lixeira de papel?|Azul|Azul/Vermelha/Verde/Amarela
+2|Crianças: 9 a 12 anos|Na coleta seletiva, qual é a cor da lixeira de plástico?|Vermelha|Vermelha/Azul/Verde/Amarela
+1|Crianças: 9 a 12 anos|Em qual continente fica o Brasil?|América do Sul|América do Sul/Europa/África/Ásia
+2|Crianças: 9 a 12 anos|Qual país tem no mapa o formato de uma bota?|Itália|Itália/França/Japão/Portugal
+2|Crianças: 9 a 12 anos|Em qual país ficam as famosas pirâmides de Gizé?|Egito|Egito/Grécia/Índia/China
+1|Crianças: 9 a 12 anos|Em qual mês se comemora o Natal?|Dezembro|Dezembro/Outubro/Janeiro/Junho
+2|Crianças: 9 a 12 anos|Que instrumento aponta para o norte e ajuda a encontrar o caminho?|Bússola|Bússola/Termômetro/Balança/Microscópio
+1|Crianças: 9 a 12 anos|Qual é o plural de "limão"?|Limões|Limões/Limãos/Limães/Limãoes
+1|Crianças: 9 a 12 anos|Qual é o plural de "animal"?|Animais|Animais/Animals/Animales/Animãos
+2|Crianças: 9 a 12 anos|Como se chama um grupo de peixes?|Cardume|Cardume/Matilha/Rebanho/Enxame
+2|Crianças: 9 a 12 anos|Como se chama um grupo de abelhas?|Enxame|Enxame/Cardume/Alcateia/Manada
+1|Crianças: 9 a 12 anos|Qual palavra tem quase o mesmo sentido de "feliz"?|Alegre|Alegre/Triste/Cansado/Bravo
+2|Crianças: 9 a 12 anos|Qual destas palavras está escrita do jeito certo?|Exceção|Exceção/Esceção/Excessão/Exeção
+1|Crianças: 9 a 12 anos|Quantas sílabas tem a palavra "borboleta"?|4: bor-bo-le-ta|4/3/5/9
+2|Crianças: 9 a 12 anos|Quantas letras tem o alfabeto da língua portuguesa?|26|26/23/24/28
+1|Crianças: 9 a 12 anos|Em qual jogo de tabuleiro se diz "xeque-mate"?|Xadrez|Xadrez/Damas/Dominó/Ludo
+2|Crianças: 9 a 12 anos|No basquete, quantos jogadores de cada time ficam em quadra?|5|5/6/7/11
+1|Crianças: 9 a 12 anos|Que instrumento musical tem teclas pretas e brancas?|Piano|Piano/Violão/Flauta/Tambor
+2|Crianças: 9 a 12 anos|Quantas cordas tem um violino?|4|4/6/5/8
+1|Crianças: 9 a 12 anos|No Minecraft, que criatura verde chega perto e explode?|Creeper|Creeper/Enderman/Aldeão/Lobo
+1|Crianças: 9 a 12 anos|Quem é o encanador de boné vermelho dos videogames?|Mario|Mario/Luigi/Sonic/Pac-Man
+1|Crianças: 9 a 12 anos|Qual é a cor do Sonic, o ouriço dos videogames?|Azul|Azul/Vermelho/Verde/Amarelo
+1|Crianças: 9 a 12 anos|Qual Pokémon amarelo solta choques elétricos?|Pikachu|Pikachu/Charmander/Squirtle/Bulbasaur
+1|Crianças: 9 a 12 anos|Quem, na Turma da Mônica, troca o R pelo L quando fala?|Cebolinha|Cebolinha/Cascão/Chico Bento/Franjinha
+2|Crianças: 9 a 12 anos|Quem escreveu "O Menino Maluquinho"?|Ziraldo|Ziraldo/Mauricio de Sousa/Monteiro Lobato/Ruth Rocha
+2|Crianças: 9 a 12 anos|Que bruxa com cara de jacaré assusta a turma do Sítio do Picapau Amarelo?|Cuca|Cuca/Iara/Caipora/Dona Benta
+1|Crianças: 9 a 12 anos|Quem é a boneca de pano que fala, no Sítio do Picapau Amarelo?|Emília|Emília/Narizinho/Cuca/Dona Benta
+1|Crianças: 9 a 12 anos|Que personagem do folclore tem uma perna só e usa gorro vermelho?|Saci-Pererê|Saci-Pererê/Curupira/Boto/Lobisomem
+1|Crianças: 9 a 12 anos|Que personagem do folclore tem os pés virados para trás?|Curupira|Curupira/Saci-Pererê/Iara/Boitatá
+2|Crianças: 9 a 12 anos|Que personagem do folclore é uma sereia dos rios?|Iara|Iara/Cuca/Curupira/Caipora
+1|Crianças: 9 a 12 anos|Que coelho de pelúcia a Mônica carrega?|Sansão|Sansão/Bidu/Floquinho/Chovinista
+1|Crianças: 9 a 12 anos|Qual mar se abriu para o povo de Israel passar?|Mar Vermelho (Êxodo 14:21-22)|Mar Vermelho/Mar Morto/Mar da Galileia/Mar Mediterrâneo
+2|Crianças: 9 a 12 anos|Quantas pragas caíram sobre o Egito, no tempo de Moisés?|10 (Êxodo 7 a 12)|10/7/12/3
+1|Crianças: 9 a 12 anos|Que presente José ganhou do pai e deixou os irmãos com ciúme?|Uma túnica (Gênesis 37:3-4)|Uma túnica/Um anel/Um cavalo/Uma harpa
+1|Crianças: 9 a 12 anos|O que Jesus multiplicou para alimentar uma multidão?|Pães e peixes (João 6:9-11)|Pães e peixes/Uvas e figos/Leite e mel/Bolos e ovos
+2|Crianças: 9 a 12 anos|Quem subiu numa árvore para conseguir ver Jesus passar?|Zaqueu (Lucas 19:2-4)|Zaqueu/Pedro/Tomé/Lázaro
+2|Crianças: 9 a 12 anos|Que fenômeno mostra sete cores no céu quando há sol e chuva?|Arco-íris|Arco-íris/Eclipse/Relâmpago/Neblina
+1|Filmes e séries|Que peixinho se perde do pai num filme da Pixar?|Nemo|Nemo/Dory/Bruce/Marlin
+1|Filmes e séries|Em "Frozen", qual das irmãs tem o poder de criar gelo?|Elsa|Elsa/Anna/Moana/Rapunzel
+1|Filmes e séries|Como se chama o boneco de neve de "Frozen"?|Olaf|Olaf/Sven/Kristoff/Hans
+1|Filmes e séries|Como se chama o caubói de "Toy Story"?|Woody|Woody/Buzz Lightyear/Rex/Andy
+1|Filmes e séries|Que personagem de "Toy Story" diz "Ao infinito e além"?|Buzz Lightyear|Buzz Lightyear/Woody/Rex/Jessie
+1|Filmes e séries|Em "O Rei Leão", que filhote cresce e se torna rei?|Simba|Simba/Timão/Pumba/Zazu
+1|Filmes e séries|Qual é a cor da pele do Shrek?|Verde|Verde/Azul/Roxa/Amarela
+1|Filmes e séries|Que animal falante é o melhor amigo do Shrek?|Burro|Burro/Cachorro/Coelho/Papagaio
+1|Filmes e séries|Qual é o nome verdadeiro do Homem-Aranha mais conhecido?|Peter Parker|Peter Parker/Bruce Wayne/Clark Kent/Tony Stark
+1|Filmes e séries|Que super-herói se veste de morcego e protege Gotham City?|Batman|Batman/Superman/Flash/Homem de Ferro
+1|Filmes e séries|Como se chama o carro vermelho de corrida do filme "Carros"?|Relâmpago McQueen|Relâmpago McQueen/Mate/Doc Hudson/Guido
+1|Filmes e séries|Em que fruta fica a casa do Bob Esponja?|Abacaxi|Abacaxi/Melancia/Coco/Laranja
+1|Filmes e séries|Que estrela-do-mar é o melhor amigo do Bob Esponja?|Patrick|Patrick/Lula Molusco/Seu Sirigueijo/Plankton
+1|Filmes e séries|No seriado "Chaves", dentro de que objeto o Chaves costuma ficar?|Barril|Barril/Caixa de papelão/Armário/Piscina
+1|Filmes e séries|Quem diz "Foi sem querer querendo"?|Chaves|Chaves/Quico/Seu Madruga/Professor Girafales
+1|Filmes e séries|Em "Divertida Mente", qual emoção é amarela?|Alegria|Alegria/Tristeza/Raiva/Medo
+1|Filmes e séries|Em "Up: Altas Aventuras", o que faz a casa voar?|Balões|Balões/Asas/Foguetes/Um dragão
+1|Filmes e séries|Como se chamam os ajudantes amarelinhos de "Meu Malvado Favorito"?|Minions|Minions/Trolls/Smurfs/Oompa Loompas
+1|Filmes e séries|Que animal é o Po, herói de um filme sobre kung fu?|Panda|Panda/Tigre/Macaco/Tartaruga
+1|Filmes e séries|Que animais voltam à vida em "Jurassic Park"?|Dinossauros|Dinossauros/Mamutes/Dragões/Tubarões
+1|Filmes e séries|Em que o navio Titanic bate, no filme e na história real?|Num iceberg|Num iceberg/Numa baleia/Numa ponte/Em outro navio
+1|Filmes e séries|O que o esquilo de "A Era do Gelo" vive tentando guardar?|Uma noz|Uma noz/Um queijo/Uma banana/Um peixe
+2|Filmes e séries|Em "O Rei Leão", como se chama o tio malvado do Simba?|Scar|Scar/Mufasa/Rafiki/Zazu
+2|Filmes e séries|Em "Moana", que semideus acompanha a menina na viagem?|Maui|Maui/Te Fiti/Tamatoa/Tui
+2|Filmes e séries|Em "Como Treinar o Seu Dragão", qual é o nome do dragão do Soluço?|Banguela|Banguela/Smaug/Mushu/Spyro
+2|Filmes e séries|Em "Ratatouille", o que o ratinho Remy sonha em ser?|Cozinheiro|Cozinheiro/Cantor/Piloto/Pintor
+2|Filmes e séries|Em "Zootopia", que animal é a policial Judy Hopps?|Coelha|Coelha/Raposa/Gata/Ovelha
+2|Filmes e séries|Em qual país se passa o filme "Encanto"?|Colômbia|Colômbia/México/Brasil/Espanha
+2|Filmes e séries|No filme "E.T.", como se chama o menino que faz amizade com o extraterrestre?|Elliott|Elliott/Kevin/Marty/Peter
+2|Filmes e séries|Que carro vira máquina do tempo em "De Volta para o Futuro"?|DeLorean|DeLorean/Ferrari/Fusca/Mustang
+2|Filmes e séries|Como se chama o menino que fica sozinho em casa em "Esqueceram de Mim"?|Kevin|Kevin/Elliott/Charlie/Daniel
+2|Filmes e séries|Em "Star Wars", quem é o pai de Luke Skywalker?|Darth Vader|Darth Vader/Obi-Wan Kenobi/Yoda/Han Solo
+2|Filmes e séries|No seriado "Chaves", a quem o Seu Madruga deve o aluguel?|Seu Barriga|Seu Barriga/Professor Girafales/Dona Florinda/Jaiminho
+2|Filmes e séries|Como se chama o leão de "As Crônicas de Nárnia"?|Aslam|Aslam/Mufasa/Alex/Caspian
+2|Filmes e séries|Por qual móvel as crianças entram em Nárnia pela primeira vez?|Um guarda-roupa|Um guarda-roupa/Uma geladeira/Uma mesa/Uma cama
+2|Filmes e séries|A animação "O Príncipe do Egito" conta a história de quem?|Moisés|Moisés/José/Davi/Daniel
+2|Filmes e séries|A série "The Chosen" conta a história de quem?|Jesus e seus discípulos|Jesus e seus discípulos/O rei Davi/Os reis de Judá/Noé e sua família
+2|Filmes e séries|Em "O Senhor dos Anéis", quem recebe a missão de destruir o anel?|Frodo|Frodo/Gandalf/Legolas/Gollum
+2|Filmes e séries|De qual país fictício o Pantera Negra é rei?|Wakanda|Wakanda/Krypton/Asgard/Nárnia
+2|Filmes e séries|Em qual planeta o Superman nasceu?|Krypton|Krypton/Marte/Tatooine/Asgard
+2|Filmes e séries|Quem é o companheiro de João Grilo em "O Auto da Compadecida"?|Chicó|Chicó/Severino/Padre João/Zé do Burro
+2|Filmes e séries|Quem é o mestre de Daniel em "Karatê Kid", de 1984?|Senhor Miyagi|Senhor Miyagi/Mestre Yoda/Mestre Shifu/John Kreese
+2|Filmes e séries|Quantos amigos formam o grupo principal da série "Friends"?|6|6/4/5/8
+3|Filmes e séries|Qual foi o primeiro longa de animação da Disney?|Branca de Neve e os Sete Anões|Branca de Neve e os Sete Anões/Cinderela/Pinóquio/Bambi
+3|Filmes e séries|Qual foi o primeiro longa feito todo em animação por computador?|Toy Story, de 1995|Toy Story/Shrek/Procurando Nemo/Vida de Inseto
+3|Filmes e séries|Quem dirigiu "Titanic" e "Avatar"?|James Cameron|James Cameron/Steven Spielberg/George Lucas/Peter Jackson
+3|Filmes e séries|Quem dirigiu "E.T." e "Jurassic Park"?|Steven Spielberg|Steven Spielberg/James Cameron/George Lucas/Ridley Scott
+3|Filmes e séries|Que ator fez o papel principal de "Forrest Gump"?|Tom Hanks|Tom Hanks/Tom Cruise/Robin Williams/Brad Pitt
+3|Filmes e séries|Que ator ficou famoso como Mr. Bean?|Rowan Atkinson|Rowan Atkinson/Hugh Grant/Jim Carrey/Charlie Chaplin
+3|Filmes e séries|Que atriz fez a Dora em "Central do Brasil"?|Fernanda Montenegro|Fernanda Montenegro/Fernanda Torres/Regina Casé/Glória Pires
+3|Filmes e séries|Qual filme deu ao Brasil o primeiro Oscar de Melhor Filme Internacional?|Ainda Estou Aqui|Ainda Estou Aqui/Central do Brasil/Cidade de Deus/O Quatrilho
+3|Filmes e séries|Quem escreveu a peça que deu origem ao filme "O Auto da Compadecida"?|Ariano Suassuna|Ariano Suassuna/Jorge Amado/Dias Gomes/Graciliano Ramos
+3|Filmes e séries|Qual é a cena de corrida mais famosa do filme "Ben-Hur"?|Corrida de bigas|Corrida de bigas/Corrida de barcos/Corrida de camelos/Corrida a pé
+3|Filmes e séries|Em qual cafeteria os personagens de "Friends" se encontram?|Central Perk|Central Perk/Monk's Café/Luke's/MacLaren's
+4|Filmes e séries|Que ator fez o papel de Moisés no filme "Os Dez Mandamentos", de 1956?|Charlton Heston|Charlton Heston/Yul Brynner/Kirk Douglas/Gregory Peck
+4|Filmes e séries|Em "Carruagens de Fogo", que corredor se recusa a competir no domingo?|Eric Liddell|Eric Liddell/Harold Abrahams/Jesse Owens/Roger Bannister
+4|Filmes e séries|Qual filme venceu o primeiro Oscar de Melhor Filme?|Asas, premiado em 1929|Asas/Casablanca/Tempos Modernos/Aurora
+4|Filmes e séries|Qual foi o primeiro filme em língua não inglesa a vencer o Oscar de Melhor Filme?|Parasita, da Coreia do Sul, premiado em 2020|Parasita/Roma/A Vida É Bela/O Tigre e o Dragão
+4|Filmes e séries|Qual filme brasileiro ganhou a Palma de Ouro em Cannes?|O Pagador de Promessas, em 1962|O Pagador de Promessas/Cidade de Deus/Central do Brasil/Vidas Secas
+4|Filmes e séries|Quem compôs a música de abertura de "Star Wars"?|John Williams|John Williams/Hans Zimmer/Ennio Morricone/Alan Silvestri
+4|Filmes e séries|Quais irmãos fizeram uma sessão paga de cinema em Paris, em 1895?|Irmãos Lumière|Irmãos Lumière/Irmãos Wright/Irmãos Warner/Irmãos Grimm
+1|Adedonha: frutas|Letra A: diga uma fruta|Vale qualquer resposta certa com A, como abacaxi, abacate ou acerola
+1|Adedonha: frutas|Letra B: diga uma fruta|Vale qualquer resposta certa com B, como banana, bacuri ou bergamota
+1|Adedonha: frutas|Letra C: diga uma fruta|Vale qualquer resposta certa com C, como caju, caqui ou cereja
+1|Adedonha: frutas|Letra F: diga uma fruta|Vale qualquer resposta certa com F, como figo, framboesa ou fruta-do-conde
+1|Adedonha: frutas|Letra G: diga uma fruta|Vale qualquer resposta certa com G, como goiaba, graviola ou groselha
+1|Adedonha: frutas|Letra J: diga uma fruta|Vale qualquer resposta certa com J, como jaca, jabuticaba ou jambo
+1|Adedonha: frutas|Letra L: diga uma fruta|Vale qualquer resposta certa com L, como laranja, limão ou lichia
+1|Adedonha: frutas|Letra M: diga uma fruta|Vale qualquer resposta certa com M, como maçã, manga ou morango
+1|Adedonha: frutas|Letra P: diga uma fruta|Vale qualquer resposta certa com P, como pera, pêssego ou pitanga
+1|Adedonha: frutas|Letra U: diga uma fruta|Vale qualquer resposta certa com U, como uva ou umbu
+2|Adedonha: frutas|Letra K: diga uma fruta|Vale qualquer resposta certa com K, como kiwi ou kinkan
+2|Adedonha: frutas|Letra T: diga uma fruta|Vale qualquer resposta certa com T, como tangerina, tamarindo ou tâmara
+2|Adedonha: frutas|Letra S: diga uma fruta|Vale qualquer resposta certa com S, como seriguela ou sapoti
+2|Adedonha: frutas|Letra N: diga uma fruta|Vale qualquer resposta certa com N, como nectarina ou nêspera
+2|Adedonha: frutas|Letra R: diga uma fruta|Vale qualquer resposta certa com R, como romã ou rambutão
+1|Adedonha: animais|Letra A: diga um animal|Vale qualquer resposta certa com A, como abelha, águia ou anta
+1|Adedonha: animais|Letra B: diga um animal|Vale qualquer resposta certa com B, como baleia, borboleta ou burro
+1|Adedonha: animais|Letra C: diga um animal|Vale qualquer resposta certa com C, como cachorro, cavalo ou coelho
+1|Adedonha: animais|Letra E: diga um animal|Vale qualquer resposta certa com E, como elefante, ema ou esquilo
+1|Adedonha: animais|Letra F: diga um animal|Vale qualquer resposta certa com F, como foca, formiga ou flamingo
+1|Adedonha: animais|Letra G: diga um animal|Vale qualquer resposta certa com G, como gato, girafa ou galinha
+1|Adedonha: animais|Letra J: diga um animal|Vale qualquer resposta certa com J, como jacaré, javali ou joaninha
+1|Adedonha: animais|Letra L: diga um animal|Vale qualquer resposta certa com L, como leão, lobo ou lagarto
+1|Adedonha: animais|Letra M: diga um animal|Vale qualquer resposta certa com M, como macaco, morcego ou mosca
+1|Adedonha: animais|Letra O: diga um animal|Vale qualquer resposta certa com O, como onça, ovelha ou ornitorrinco
+1|Adedonha: animais|Letra P: diga um animal|Vale qualquer resposta certa com P, como pato, peixe ou porco
+1|Adedonha: animais|Letra R: diga um animal|Vale qualquer resposta certa com R, como rato, raposa ou rinoceronte
+1|Adedonha: animais|Letra S: diga um animal|Vale qualquer resposta certa com S, como sapo, siri ou sabiá
+1|Adedonha: animais|Letra T: diga um animal|Vale qualquer resposta certa com T, como tigre, tartaruga ou tubarão
+1|Adedonha: animais|Letra U: diga um animal|Vale qualquer resposta certa com U, como urso ou urubu
+1|Adedonha: animais|Letra V: diga um animal|Vale qualquer resposta certa com V, como vaca, veado ou vaga-lume
+1|Adedonha: animais|Letra Z: diga um animal|Vale qualquer resposta certa com Z, como zebra ou zangão
+2|Adedonha: animais|Letra H: diga um animal|Vale qualquer resposta certa com H, como hipopótamo, hiena ou hamster
+2|Adedonha: animais|Letra I: diga um animal|Vale qualquer resposta certa com I, como iguana ou impala
+2|Adedonha: animais|Letra D: diga um animal|Vale qualquer resposta certa com D, como dromedário, doninha ou dragão-de-komodo
+2|Adedonha: animais|Letra Q: diga um animal|Vale qualquer resposta certa com Q, como quati ou quero-quero
+2|Adedonha: animais|Letra N: diga um animal|Vale qualquer resposta certa com N, como naja ou narval
+1|Adedonha: nomes de pessoas|Letra A: diga um nome de pessoa|Vale qualquer resposta certa com A, como Ana, André ou Amanda
+1|Adedonha: nomes de pessoas|Letra B: diga um nome de pessoa|Vale qualquer resposta certa com B, como Beatriz, Bruno ou Bárbara
+1|Adedonha: nomes de pessoas|Letra C: diga um nome de pessoa|Vale qualquer resposta certa com C, como Carlos, Camila ou Cláudia
+1|Adedonha: nomes de pessoas|Letra D: diga um nome de pessoa|Vale qualquer resposta certa com D, como Daniel, Débora ou Diego
+1|Adedonha: nomes de pessoas|Letra E: diga um nome de pessoa|Vale qualquer resposta certa com E, como Eduardo, Elisa ou Estela
+1|Adedonha: nomes de pessoas|Letra F: diga um nome de pessoa|Vale qualquer resposta certa com F, como Fernanda, Felipe ou Fábio
+1|Adedonha: nomes de pessoas|Letra G: diga um nome de pessoa|Vale qualquer resposta certa com G, como Gabriel, Gustavo ou Giovana
+1|Adedonha: nomes de pessoas|Letra I: diga um nome de pessoa|Vale qualquer resposta certa com I, como Isabela, Igor ou Ivone
+1|Adedonha: nomes de pessoas|Letra J: diga um nome de pessoa|Vale qualquer resposta certa com J, como João, Juliana ou José
+1|Adedonha: nomes de pessoas|Letra L: diga um nome de pessoa|Vale qualquer resposta certa com L, como Lucas, Larissa ou Luiz
+1|Adedonha: nomes de pessoas|Letra M: diga um nome de pessoa|Vale qualquer resposta certa com M, como Maria, Marcos ou Mateus
+1|Adedonha: nomes de pessoas|Letra P: diga um nome de pessoa|Vale qualquer resposta certa com P, como Paulo, Patrícia ou Pedro
+1|Adedonha: nomes de pessoas|Letra R: diga um nome de pessoa|Vale qualquer resposta certa com R, como Rafael, Renata ou Rodrigo
+1|Adedonha: nomes de pessoas|Letra S: diga um nome de pessoa|Vale qualquer resposta certa com S, como Sofia, Sérgio ou Sandra
+1|Adedonha: nomes de pessoas|Letra T: diga um nome de pessoa|Vale qualquer resposta certa com T, como Tiago, Tatiana ou Teresa
+1|Adedonha: nomes de pessoas|Letra V: diga um nome de pessoa|Vale qualquer resposta certa com V, como Vitória, Vinícius ou Vera
+2|Adedonha: nomes de pessoas|Letra H: diga um nome de pessoa|Vale qualquer resposta certa com H, como Helena, Heitor ou Hugo
+2|Adedonha: nomes de pessoas|Letra N: diga um nome de pessoa|Vale qualquer resposta certa com N, como Natália, Nicolas ou Nair
+2|Adedonha: nomes de pessoas|Letra O: diga um nome de pessoa|Vale qualquer resposta certa com O, como Otávio, Olívia ou Osvaldo
+2|Adedonha: nomes de pessoas|Letra W: diga um nome de pessoa|Vale qualquer resposta certa com W, como Wagner, William ou Wanda
+2|Adedonha: nomes de pessoas|Letra Y: diga um nome de pessoa|Vale qualquer resposta certa com Y, como Yasmin, Yuri ou Yara
+1|Adedonha: personagens bíblicos|Letra A: diga um personagem da Bíblia|Vale qualquer resposta certa com A, como Abraão, Adão ou Arão
+1|Adedonha: personagens bíblicos|Letra D: diga um personagem da Bíblia|Vale qualquer resposta certa com D, como Davi, Daniel ou Débora
+1|Adedonha: personagens bíblicos|Letra E: diga um personagem da Bíblia|Vale qualquer resposta certa com E, como Eva, Elias ou Ester
+1|Adedonha: personagens bíblicos|Letra I: diga um personagem da Bíblia|Vale qualquer resposta certa com I, como Isaque, Isaías ou Isabel
+1|Adedonha: personagens bíblicos|Letra J: diga um personagem da Bíblia|Vale qualquer resposta certa com J, como Jesus, José ou Jonas
+1|Adedonha: personagens bíblicos|Letra M: diga um personagem da Bíblia|Vale qualquer resposta certa com M, como Moisés, Maria ou Mateus
+1|Adedonha: personagens bíblicos|Letra N: diga um personagem da Bíblia|Vale qualquer resposta certa com N, como Noé, Neemias ou Natã
+1|Adedonha: personagens bíblicos|Letra P: diga um personagem da Bíblia|Vale qualquer resposta certa com P, como Pedro, Paulo ou Priscila
+1|Adedonha: personagens bíblicos|Letra S: diga um personagem da Bíblia|Vale qualquer resposta certa com S, como Sansão, Salomão ou Sara
+2|Adedonha: personagens bíblicos|Letra B: diga um personagem da Bíblia|Vale qualquer resposta certa com B, como Barnabé, Boaz ou Bartimeu
+2|Adedonha: personagens bíblicos|Letra C: diga um personagem da Bíblia|Vale qualquer resposta certa com C, como Caim, Calebe ou Cornélio
+2|Adedonha: personagens bíblicos|Letra F: diga um personagem da Bíblia|Vale qualquer resposta certa com F, como Filipe, Filemom ou Febe
+2|Adedonha: personagens bíblicos|Letra G: diga um personagem da Bíblia|Vale qualquer resposta certa com G, como Gideão, Golias ou Gabriel
+2|Adedonha: personagens bíblicos|Letra L: diga um personagem da Bíblia|Vale qualquer resposta certa com L, como Lucas, Lázaro ou Lídia
+2|Adedonha: personagens bíblicos|Letra R: diga um personagem da Bíblia|Vale qualquer resposta certa com R, como Rute, Raquel ou Rebeca
+2|Adedonha: personagens bíblicos|Letra T: diga um personagem da Bíblia|Vale qualquer resposta certa com T, como Tiago, Tomé ou Timóteo
+2|Adedonha: personagens bíblicos|Letra Z: diga um personagem da Bíblia|Vale qualquer resposta certa com Z, como Zaqueu, Zacarias ou Zípora
+3|Adedonha: personagens bíblicos|Letra H: diga um personagem da Bíblia|Vale qualquer resposta certa com H, como Herodes, Habacuque ou Hulda
+3|Adedonha: personagens bíblicos|Letra O: diga um personagem da Bíblia|Vale qualquer resposta certa com O, como Oseias, Obadias ou Onésimo
+3|Adedonha: personagens bíblicos|Letra U: diga um personagem da Bíblia|Vale qualquer resposta certa com U, como Urias ou Uzias
+1|Adedonha: lugares|Letra B: diga uma cidade|Vale qualquer resposta certa com B, como Belo Horizonte, Brasília ou Belém
+1|Adedonha: lugares|Letra C: diga uma cidade|Vale qualquer resposta certa com C, como Curitiba, Campinas ou Cuiabá
+1|Adedonha: lugares|Letra F: diga uma cidade|Vale qualquer resposta certa com F, como Fortaleza, Florianópolis ou Franca
+1|Adedonha: lugares|Letra M: diga uma cidade|Vale qualquer resposta certa com M, como Manaus, Maceió ou Maringá
+1|Adedonha: lugares|Letra R: diga uma cidade|Vale qualquer resposta certa com R, como Recife, Rio de Janeiro ou Ribeirão Preto
+1|Adedonha: lugares|Letra S: diga uma cidade|Vale qualquer resposta certa com S, como Salvador, São Paulo ou Santos
+2|Adedonha: lugares|Letra G: diga uma cidade|Vale qualquer resposta certa com G, como Goiânia, Guarulhos ou Gramado
+2|Adedonha: lugares|Letra N: diga uma cidade|Vale qualquer resposta certa com N, como Natal, Niterói ou Nova Iorque
+2|Adedonha: lugares|Letra P: diga uma cidade|Vale qualquer resposta certa com P, como Porto Alegre, Petrópolis ou Palmas
+1|Adedonha: lugares|Letra A: diga um estado do Brasil|Vale qualquer resposta certa com A, como Acre, Alagoas ou Amapá
+1|Adedonha: lugares|Letra M: diga um estado do Brasil|Vale qualquer resposta certa com M, como Maranhão, Mato Grosso ou Minas Gerais
+1|Adedonha: lugares|Letra P: diga um estado do Brasil|Vale qualquer resposta certa com P, como Pará, Paraná ou Pernambuco
+1|Adedonha: lugares|Letra R: diga um estado do Brasil|Vale qualquer resposta certa com R, como Rio de Janeiro, Rondônia ou Roraima
+1|Adedonha: lugares|Letra S: diga um estado do Brasil|Vale qualquer resposta certa com S, como Santa Catarina, São Paulo ou Sergipe
+2|Adedonha: lugares|Letra B: diga um estado do Brasil|Só existe um: Bahia
+2|Adedonha: lugares|Letra C: diga um estado do Brasil|Só existe um: Ceará
+2|Adedonha: lugares|Letra E: diga um estado do Brasil|Só existe um: Espírito Santo
+2|Adedonha: lugares|Letra G: diga um estado do Brasil|Só existe um: Goiás
+2|Adedonha: lugares|Letra T: diga um estado do Brasil|Só existe um: Tocantins
+1|Adedonha: lugares|Letra A: diga um país|Vale qualquer resposta certa com A, como Argentina, Alemanha ou Angola
+1|Adedonha: lugares|Letra B: diga um país|Vale qualquer resposta certa com B, como Brasil, Bolívia ou Bélgica
+1|Adedonha: lugares|Letra C: diga um país|Vale qualquer resposta certa com C, como Chile, Canadá ou Colômbia
+1|Adedonha: lugares|Letra E: diga um país|Vale qualquer resposta certa com E, como Egito, Espanha ou Equador
+1|Adedonha: lugares|Letra I: diga um país|Vale qualquer resposta certa com I, como Itália, Israel ou Índia
+1|Adedonha: lugares|Letra P: diga um país|Vale qualquer resposta certa com P, como Peru, Portugal ou Paraguai
+2|Adedonha: lugares|Letra F: diga um país|Vale qualquer resposta certa com F, como França, Finlândia ou Filipinas
+2|Adedonha: lugares|Letra J: diga um país|Vale qualquer resposta certa com J, como Japão, Jamaica ou Jordânia
+2|Adedonha: lugares|Letra M: diga um país|Vale qualquer resposta certa com M, como México, Marrocos ou Moçambique
+2|Adedonha: lugares|Letra U: diga um país|Vale qualquer resposta certa com U, como Uruguai, Ucrânia ou Uganda
+2|Adedonha: lugares|Letra A: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com A, como a Rua Augusta, em São Paulo
+2|Adedonha: lugares|Letra B: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com B, como a Avenida Brasil, no Rio de Janeiro
+2|Adedonha: lugares|Letra O: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com O, como a Rua Oscar Freire, em São Paulo
+2|Adedonha: lugares|Letra P: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com P, como a Avenida Paulista, em São Paulo
+2|Adedonha: lugares|Letra S: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com S, como a Avenida São João, em São Paulo
+2|Adedonha: lugares|Letra V: diga uma rua ou avenida que exista|Vale qualquer rua ou avenida que exista e comece com V, como a Avenida Vieira Souto, no Rio de Janeiro
+1|Adedonha: marcas de carros|Letra C: diga uma marca de carro|Vale qualquer resposta certa com C, como Chevrolet, Citroën ou Chery
+1|Adedonha: marcas de carros|Letra F: diga uma marca de carro|Vale qualquer resposta certa com F, como Fiat, Ford ou Ferrari
+1|Adedonha: marcas de carros|Letra H: diga uma marca de carro|Vale qualquer resposta certa com H, como Honda ou Hyundai
+1|Adedonha: marcas de carros|Letra J: diga uma marca de carro|Vale qualquer resposta certa com J, como Jeep, Jaguar ou JAC
+1|Adedonha: marcas de carros|Letra R: diga uma marca de carro|Vale qualquer resposta certa com R, como Renault, RAM ou Rolls-Royce
+1|Adedonha: marcas de carros|Letra T: diga uma marca de carro|Vale qualquer resposta certa com T, como Toyota ou Tesla
+1|Adedonha: marcas de carros|Letra V: diga uma marca de carro|Vale qualquer resposta certa com V, como Volkswagen ou Volvo
+2|Adedonha: marcas de carros|Letra A: diga uma marca de carro|Vale qualquer resposta certa com A, como Audi, Alfa Romeo ou Aston Martin
+2|Adedonha: marcas de carros|Letra B: diga uma marca de carro|Vale qualquer resposta certa com B, como BMW, BYD ou Bentley
+2|Adedonha: marcas de carros|Letra K: diga uma marca de carro|Vale qualquer resposta certa com K, como Kia ou Koenigsegg
+2|Adedonha: marcas de carros|Letra L: diga uma marca de carro|Vale qualquer resposta certa com L, como Land Rover, Lamborghini ou Lexus
+2|Adedonha: marcas de carros|Letra M: diga uma marca de carro|Vale qualquer resposta certa com M, como Mercedes-Benz, Mitsubishi ou Mazda
+2|Adedonha: marcas de carros|Letra N: diga uma marca de carro|Vale qualquer resposta certa com N, como Nissan
+2|Adedonha: marcas de carros|Letra P: diga uma marca de carro|Vale qualquer resposta certa com P, como Peugeot ou Porsche
+2|Adedonha: marcas de carros|Letra S: diga uma marca de carro|Vale qualquer resposta certa com S, como Subaru, Suzuki ou Seat
+1|Adedonha: filmes e séries|Letra A: diga um filme ou uma série|Vale qualquer resposta certa com A, como Aladdin, Avatar ou A Era do Gelo
+1|Adedonha: filmes e séries|Letra B: diga um filme ou uma série|Vale qualquer resposta certa com B, como Bambi, Batman ou Branca de Neve e os Sete Anões
+1|Adedonha: filmes e séries|Letra C: diga um filme ou uma série|Vale qualquer resposta certa com C, como Carros, Cinderela ou Chaves
+1|Adedonha: filmes e séries|Letra F: diga um filme ou uma série|Vale qualquer resposta certa com F, como Frozen, Friends ou Forrest Gump
+1|Adedonha: filmes e séries|Letra H: diga um filme ou uma série|Vale qualquer resposta certa com H, como Homem-Aranha, Homem de Ferro ou Hércules
+1|Adedonha: filmes e séries|Letra M: diga um filme ou uma série|Vale qualquer resposta certa com M, como Moana, Mulan ou Madagascar
+1|Adedonha: filmes e séries|Letra O: diga um filme ou uma série|Vale qualquer resposta certa com O, como O Rei Leão, Os Incríveis ou O Príncipe do Egito
+1|Adedonha: filmes e séries|Letra P: diga um filme ou uma série|Vale qualquer resposta certa com P, como Procurando Nemo, Pinóquio ou Pantera Negra
+1|Adedonha: filmes e séries|Letra S: diga um filme ou uma série|Vale qualquer resposta certa com S, como Shrek, Star Wars ou Superman
+1|Adedonha: filmes e séries|Letra T: diga um filme ou uma série|Vale qualquer resposta certa com T, como Toy Story, Titanic ou Tarzan
+2|Adedonha: filmes e séries|Letra D: diga um filme ou uma série|Vale qualquer resposta certa com D, como Dumbo, Divertida Mente ou Detona Ralph
+2|Adedonha: filmes e séries|Letra E: diga um filme ou uma série|Vale qualquer resposta certa com E, como Encanto, E.T. ou Esqueceram de Mim
+2|Adedonha: filmes e séries|Letra G: diga um filme ou uma série|Vale qualquer resposta certa com G, como Garfield, Gladiador ou Gato de Botas
+2|Adedonha: filmes e séries|Letra I: diga um filme ou uma série|Vale qualquer resposta certa com I, como Indiana Jones ou Interestelar
+2|Adedonha: filmes e séries|Letra J: diga um filme ou uma série|Vale qualquer resposta certa com J, como Jurassic Park ou Jumanji
+2|Adedonha: filmes e séries|Letra K: diga um filme ou uma série|Vale qualquer resposta certa com K, como Kung Fu Panda ou Karatê Kid
+2|Adedonha: filmes e séries|Letra L: diga um filme ou uma série|Vale qualquer resposta certa com L, como Lilo & Stitch, Luca ou Lightyear
+2|Adedonha: filmes e séries|Letra R: diga um filme ou uma série|Vale qualquer resposta certa com R, como Ratatouille, Rio ou Rocky
+2|Adedonha: filmes e séries|Letra V: diga um filme ou uma série|Vale qualquer resposta certa com V, como Valente, Velozes e Furiosos ou Vida de Inseto
+2|Adedonha: filmes e séries|Letra Z: diga um filme ou uma série|Vale qualquer resposta certa com Z, como Zootopia
+`.trim().split('\n').map(l=>{const [n,t,q,a,o]=l.split('|'),[c,...e]=o?o.split('/'):[];return o?{n:+n,t,q,a,c,o:e,s:'b'}:{n:+n,t,q,a,s:'b'}});
 
 const NIV=['','Fácil','Intermediária','Difícil','Muito difícil'],PL=['','fáceis','intermediárias','difíceis','muito difíceis'];
 const COR=['','#2ecc71','#f5c542','#ff8a3d','#ff5c6c'],TX='#06122b';
@@ -1850,14 +2181,15 @@ function acertos(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],a=j.
 let rk=null;
 const certo=x=>x.c||x.a,LET='ABCDEFGH',CL=['#ff7b88','#6db3ff','#f5c542','#2ecc71','#c792ff','#ff8a3d','#8fd3ff','#ffffff'];
 const passa=()=>C().modo==='passa',porCel=()=>!!S.sala&&nJogs()>0;
+const adedonha=x=>/^Adedonha/.test(x.t)&&!x.o; // corre contra o relógio em todos os modos
 const usaAlt=x=>!!x.o?.length&&(x.s!=='b'||C().alts||passa()||porCel());
 function abrir(n){pararTempo();const j=S.jogo,x=j.qs[n-1],mesma=j.aberta===n;j.aberta=n;j.rev=!!j.feito[n]||(mesma&&j.rev);j.resp[n]??={};
   if(!x.ord&&x.o?.length)x.ord=x.o.length===1&&/^(Verdadeiro|Falso)$/.test(x.a)?['Verdadeiro','Falso']:mix([certo(x),...x.o]);
   j.vez=0;j.pronto=false;toca('plim');
   $('bigN').textContent=n;const l=$('lvl'),p=j.pt[x.n];l.textContent=`${NIV[x.n]}, ${x.t}, ${p} ${p===1?'ponto':'pontos'}`;l.style.cssText=`--c:${COR[x.n]};--t:${TX}`;
-  $('q').textContent=x.q;salvar();desenhar();sobre('perg');
-  const auto=(usaAlt(x)&&(passa()||porCel()))||(porCel()&&!x.o);j.limite=!j.rev&&auto&&C().tempo?Date.now()+C().tempo*1000+(passa()?0:800):0;
-  questao();if(j.limite&&!passa())correTempo()}
+  $('q').innerHTML=Sala.letra(esc(x.q));salvar();desenhar();sobre('perg');
+  const auto=(usaAlt(x)&&(passa()||porCel()))||(porCel()&&!x.o)||adedonha(x);j.limite=!j.rev&&auto&&C().tempo?Date.now()+C().tempo*1000+(passa()?0:800):0;
+  questao();if(j.limite&&(!passa()||!usaAlt(x)))correTempo()}
 /* A tela da pergunta depende de quem responde: alguém marca, cada um no celular, ou passando o aparelho */
 function questao(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],alt=usaAlt(x),P=passa()&&alt&&!j.rev,vez=P&&j.vez<C().times.length;
   $('vez').hidden=!(vez&&!j.pronto);if(vez){$('vez').firstElementChild.textContent=(j.vez?'Passe para ':'Começa com ')+C().times[j.vez];$('vez').lastElementChild.textContent='Já está comigo'}
@@ -1880,7 +2212,7 @@ function pararTempo(){clearInterval(rTempo);rTempo=0;if(S.jogo)S.jogo.limite=0;$
 function correTempo(){clearInterval(rTempo);ultSeg=-1;$('tmp').hidden=false;rTempo=setInterval(tempo,200);tempo()}
 function tempo(){const j=S.jogo,f=j.limite-Date.now(),s=Math.ceil(f/1000);$('tmp').firstElementChild.style.width=Math.max(0,Math.min(100,f/C().tempo/10))+'%';$('tmp').classList.toggle('fim',s<=5);
   if(s!==ultSeg&&s<=5&&s>0)toca('tique');ultSeg=s;if(f>0)return;
-  if(passa())passou(null);else if(usaAlt(j.qs[j.aberta-1]))revelar();else{pararTempo();if(!$('info').textContent.startsWith('Apertou'))$('info').textContent='Tempo esgotado'}}
+  const alt=usaAlt(j.qs[j.aberta-1]);if(alt&&passa())passou(null);else if(alt)revelar();else{pararTempo();if(!$('info').textContent.startsWith('Apertou'))$('info').textContent='Tempo esgotado'}}
 function escolher(n){const j=S.jogo;if(!j.usados.includes(n)){j.usados.push(n);j.hist.push({i:n});S.vistas=[...S.vistas.filter(k=>k!==norm(j.qs[n-1].q)),norm(j.qs[n-1].q)].slice(-1500)}abrir(n)}
 grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n,u=S.jogo.usados;if(!u.includes(n)||n===u[u.length-1])escolher(n)});
 function sortear(){if(rVenc)return ranking();const j=S.jogo,l=j.qs.map((_,i)=>i+1).filter(i=>!j.usados.includes(i));l.length?escolher(mix(l)[0]):ranking()}
@@ -1890,7 +2222,7 @@ $('last').onclick=()=>{const u=S.jogo.usados;if(u.length)abrir(u[u.length-1])};
 $('showA').onclick=()=>{const j=S.jogo;if(j.rev){j.rev=false;salvar();questao()}else revelar()};
 function pontuar(l,n){for(const i of l)ponto(i,S.jogo.pt[S.jogo.qs[n-1].n],n,true)}
 let rVenc=0;
-function ponto(i,v,n,espera){const j=S.jogo,antes=j.p[i]||0;j.p[i]=Math.max(0,antes+v);if(j.p[i]===antes)return;j.hist.push({t:i,v:j.p[i]-antes,n});if(n)(j.ac[n]??=[]).push(i);
+function ponto(i,v,n,espera){const j=S.jogo,antes=j.p[i]||0;j.p[i]=Math.max(0,antes+v);if(j.p[i]===antes)return;j.hist.push({t:i,v:j.p[i]-antes,n});if(n){(j.ac[n]??=[]).push(i);pararTempo()}
   if(v>0)toca('plim');const venceu=v>0&&antes<C().meta&&j.p[i]>=C().meta;if(venceu)j.venceu=true;salvar();desenhar();
   if(venceu){clearTimeout(rVenc);if(espera)rVenc=setTimeout(()=>{rVenc=0;if(S.jogo===j&&j.venceu)ranking()},3500);else ranking()}}
 $('score').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.dataset.m?ponto(+b.dataset.m,-1):ponto(+b.dataset.a,1)});

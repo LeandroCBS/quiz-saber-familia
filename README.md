@@ -25,7 +25,9 @@ Em pergunta sem alternativas, o celular vira um botão **Eu sei!** e a tela most
 - Pontos para vencer, pontos por nível e tempo para responder
 - Quantidade de perguntas fáceis, intermediárias, difíceis e muito difíceis
 - Temas do jogo, palavras proibidas, palavras obrigatórias e filtro para família
-- Banco oficial com 1.000 perguntas em 21 temas: Bíblia, fé cristã evangélica, estados do Brasil, matérias da escola e cultura geral
+- Banco oficial com 1.329 perguntas em 31 temas: Bíblia, fé cristã evangélica, estados do Brasil, matérias da escola, cultura geral, filmes e séries
+- Perguntas para crianças em dois temas: 5 a 8 anos e 9 a 12 anos
+- **Adedonha** em sete temas (frutas, animais, nomes de pessoas, personagens bíblicos, lugares, marcas de carros, filmes e séries): a tela mostra a letra, o relógio corre e o grupo confere a resposta
 - Sete trilhas, cada uma com música, cores e animação
 
 ## Colocar no ar

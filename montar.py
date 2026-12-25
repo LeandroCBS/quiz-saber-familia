@@ -10,5 +10,5 @@ def troca(ini, fim, novo):
 troca('/* sala.js: copiado por montar.py */\n', '</script>', ler('sala.js'))
 troca('/* exportar.js: copiado por montar.py */\n', '</script>', ler('exportar.js'))
 troca('const BASE=String.raw`\n', '`.trim()', ler('perguntas.txt'))
-open('index.html', 'w', encoding='utf8').write(s)
+open('index.html', 'w', encoding='utf8', newline='\n').write(s)
 print('index.html atualizado.')

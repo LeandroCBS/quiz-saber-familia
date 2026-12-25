@@ -69,6 +69,7 @@ with sync_playwright() as p:
     foto = lambda n: FOTOS and pg.screenshot(path=f'{FOTOS}/{n}.png')
     est = lambda: json.loads(pg.evaluate("localStorage.getItem('dinamicaPerguntas')"))
     num = lambda i, v: (pg.fill('#' + i, str(v)), pg.press('#' + i, 'Tab'))
+    sem_adedonha = lambda: [c.uncheck() for c in pg.query_selector_all('#temas input[value^=Adedonha]') if c.is_checked()]  # só perguntas com alternativas
     pg.goto(URL)
 
     # Configuração
@@ -141,7 +142,7 @@ with sync_playwright() as p:
 
     # Passar o celular
     pg.set_viewport_size({'width': 390, 'height': 800}); pg.evaluate("localStorage.clear()"); pg.reload(); foto('10-modos')
-    pg.check('input[name=modo][value=passa]', force=True); num('total', 4); num('meta', 1); pg.click('#comecar'); pg.click('#grid button:nth-child(1)')
+    pg.check('input[name=modo][value=passa]', force=True); sem_adedonha(); num('total', 4); num('meta', 1); pg.click('#comecar'); pg.click('#grid button:nth-child(1)')
     assert pg.is_hidden('#alt') and 'Começa com Família 1' in pg.text_content('#vez'); foto('11-passa')
     certa = lambda: (lambda x: x['ord'].index(x.get('c') or x['a']))(est()['jogo']['qs'][est()['jogo']['aberta'] - 1])
     for k in range(3):
@@ -161,7 +162,7 @@ with sync_playwright() as p:
     tv = nova('tv.html', 1280, 720); cod = tv.text_content('.cod'); fT = lambda n: FOTOS and tv.screenshot(path=f'{FOTOS}/{n}.png'); tv.wait_for_timeout(400); fT('20-tv')
     pg.evaluate("localStorage.clear()"); pg.goto(URL + '#tv=' + cod)
     pg.wait_for_function("/TV conectada/.test(salaC.textContent)", timeout=15000); foto('21-anfitriao')
-    pg.check('#tP'); num('total', 6); num('meta', 3)
+    pg.check('#tP'); sem_adedonha(); num('total', 6); num('meta', 3)
     cel = [nova('jogar.html#' + cod if k else 'jogar.html', 390, 760) for k in range(3)]
     cel[0].fill('#cod', cod.lower()); cel[0].click('[data-a=cod]')
     for g, n in zip(cel, ('Ana', 'Beto', 'Vovó')):
@@ -196,6 +197,16 @@ with sync_playwright() as p:
     tv.wait_for_selector('text=Apertou primeiro: Beto'); fT('30-apertou'); tv.click('text=Acertou: Beto'); tv.wait_for_timeout(400); assert est()['jogo']['p'][1] == 1
     pg.click('#showA'); tv.wait_for_selector('text=No baile')
     pg.click('#next') ; pg.click('#vConf'); pg.click('[data-fecha]'); pg.click('#dS'); tv.wait_for_selector('text=Aponte a câmera'); fT('31-tv'); cel[0].wait_for_selector('text=A sala foi encerrada')
+
+    # Adedonha espelhando a tela, sem celulares: letra grande, relógio correndo e alguém marca o ponto
+    pg.evaluate("localStorage.clear()"); pg.goto(URL + '?a'); pg.click('#tNada'); pg.check('#temas input[value="Adedonha: frutas"]')
+    for n, v in zip('1234', (2, 0, 0, 0)): num('q' + n, v)
+    num('tempo', 2); pg.click('#comecar'); pg.click('#grid button:nth-child(1)')
+    x = est()['jogo']['qs'][0]; assert 'o' not in x and pg.is_visible('#tmp') and x['q'][6] in pg.text_content('#q .letra'), x; foto('32-adedonha')
+    pg.wait_for_function("info.textContent==='Tempo esgotado'", timeout=6000); assert pg.is_hidden('#tmp'); pg.click('#showA'); assert 'Vale qualquer' in pg.text_content('#ans')
+    pg.click('#next'); pg.click('#pts button:nth-child(2)'); assert pg.is_hidden('#tmp') and est()['jogo']['p'] == [0, 1, 0], 'marcar para o relógio'
+    pg.evaluate("localStorage.clear()"); pg.goto(URL + '?b'); pg.check('input[name=modo][value=passa]', force=True); pg.click('#tNada'); pg.check('#temas input[value="Adedonha: animais"]'); num('total', 1); num('q1', 1); num('q2', 0); num('tempo', 1); pg.click('#comecar'); pg.click('#grid button')
+    pg.wait_for_function("info.textContent==='Tempo esgotado'", timeout=5000); pg.click('#pts button:nth-child(1)'); assert est()['jogo']['p'][0] == 1
 
     # As cópias dentro do index.html estão em dia
     ler = lambda f: open(os.path.join(RAIZ, f), encoding='utf8').read()

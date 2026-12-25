@@ -113,5 +113,7 @@ function Som(){var ax,mestre,rel,passo=0,prox=0,ruido,tri=null,vol=.35;
     plim:function(){if(ax){var t=ax.currentTime;[84,88,91,96].forEach(function(m,i){nota(m,t+i*.08,.4,'triangle',.22)})}},
     tique:function(){if(ax)nota(88,ax.currentTime,.08,'square',.08)},
     fanfarra:function(){if(!liga())return;var t=ax.currentTime+.05;[[67,0],[67,.14],[67,.28],[72,.42],[76,.7],[79,.98],[84,1.26]].forEach(function(p){var f=p[0]===84?1.4:.35;nota(p[0],t+p[1],f,'sawtooth',.12);nota(p[0]-12,t+p[1],f,'triangle',.2)});for(var i=0;i<14;i++)bate(t+1.26+i*.06,.1,3000,.09)}}}
-return{codigo:codigo,limpa:limpa,novoId:novoId,entrar:entrar,qr:qr,qrSvg:qrSvg,avatar:avatar,setas:setas,TV:TV,acordado:acordado,Som:Som}
+/* Adedonha: "Letra M: diga uma fruta" aparece com a letra em destaque. Recebe o texto já escapado */
+function letra(h){return h.replace(/^Letra ([A-Z]): (.)/,function(_,l,c){return'<span class="letra" style="display:block;font-size:2.4em;line-height:1.05;color:#f2c55c"><small style="font-size:.3em;font-weight:600">Letra </small>'+l+'</span>'+c.toUpperCase()})}
+return{letra:letra,codigo:codigo,limpa:limpa,novoId:novoId,entrar:entrar,qr:qr,qrSvg:qrSvg,avatar:avatar,setas:setas,TV:TV,acordado:acordado,Som:Som}
 })();
