@@ -1,0 +1,19 @@
+[
+  {"tema": "Esportes", "nivel": 1, "pergunta": "Quantos jogadores cada time de futebol tem em campo?", "resposta": "11", "erradas": ["10", "9", "12"]},
+  {"tema": "Esportes", "nivel": 1, "pergunta": "Qual jogador é chamado de Rei do Futebol?", "resposta": "Pelé", "erradas": ["Garrincha", "Zico", "Maradona"]},
+  {"tema": "Esportes", "nivel": 1, "pergunta": "Em qual esporte se marca ponto acertando a bola numa cesta alta?", "resposta": "Basquete", "erradas": ["Vôlei", "Handebol", "Tênis"]},
+  {"tema": "Esportes", "nivel": 1, "pergunta": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?", "resposta": "4 anos", "erradas": ["2 anos", "3 anos", "5 anos"]},
+  {"tema": "Esportes", "nivel": 2, "pergunta": "Quantos anéis tem o símbolo olímpico?", "resposta": "5", "erradas": ["4", "6", "7"]},
+  {"tema": "Esportes", "nivel": 2, "pergunta": "Quantos jogadores de cada time ficam em quadra no vôlei?", "resposta": "6", "erradas": ["5", "7", "11"]},
+  {"tema": "Esportes", "nivel": 2, "pergunta": "Qual piloto brasileiro foi campeão da Fórmula 1 em 1988, 1990 e 1991?", "resposta": "Ayrton Senna", "erradas": ["Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"]},
+  {"tema": "Esportes", "nivel": 2, "pergunta": "Qual cidade sediou os Jogos Olímpicos de 2016?", "resposta": "Rio de Janeiro", "erradas": ["Londres", "Tóquio", "São Paulo"]},
+  {"tema": "Esportes", "nivel": 2, "pergunta": "Em que ano a Seleção Brasileira masculina conquistou o pentacampeonato mundial?", "resposta": "2002", "erradas": ["1994", "1998", "2006"]},
+  {"tema": "Esportes", "nivel": 3, "pergunta": "Quantos quilômetros tem uma maratona?", "resposta": "42,195 km", "erradas": ["21,097 km", "50 km", "30,5 km"]},
+  {"tema": "Esportes", "nivel": 3, "pergunta": "Qual país ganhou a primeira Copa do Mundo, em 1930?", "resposta": "Uruguai", "erradas": ["Brasil", "Itália", "Argentina"]},
+  {"tema": "Esportes", "nivel": 3, "pergunta": "Qual ginasta brasileira ganhou o ouro no solo em Paris 2024?", "resposta": "Rebeca Andrade", "erradas": ["Daiane dos Santos", "Flávia Saraiva", "Jade Barbosa"]},
+  {"tema": "Esportes", "nivel": 3, "pergunta": "Qual tenista brasileiro venceu Roland Garros três vezes?", "resposta": "Gustavo Kuerten, o Guga", "curta": "Gustavo Kuerten", "erradas": ["Thomaz Bellucci", "Fernando Meligeni", "João Fonseca"]},
+  {"tema": "Esportes", "nivel": 4, "pergunta": "Em que cidade aconteceram os primeiros Jogos Olímpicos modernos, em 1896?", "resposta": "Atenas", "erradas": ["Paris", "Londres", "Roma"]},
+  {"tema": "Esportes", "nivel": 4, "pergunta": "Quem ganhou a primeira medalha de ouro olímpica do Brasil, em 1920?", "resposta": "Guilherme Paraense, no tiro", "curta": "Guilherme Paraense", "erradas": ["Adhemar Ferreira da Silva", "João do Pulo", "Joaquim Cruz"]},
+  {"tema": "Esportes", "nivel": 4, "pergunta": "Qual jogador fez 13 gols numa única Copa do Mundo, em 1958?", "resposta": "Just Fontaine, da França", "curta": "Just Fontaine", "erradas": ["Pelé", "Gerd Müller", "Ronaldo"]},
+  {"tema": "Esportes", "nivel": 4, "pergunta": "Qual brasileiro foi bicampeão olímpico do salto triplo em 1952 e 1956?", "resposta": "Adhemar Ferreira da Silva", "erradas": ["João do Pulo", "Nelson Prudêncio", "Joaquim Cruz"]}
+]

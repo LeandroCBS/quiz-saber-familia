@@ -1,0 +1,19 @@
+[
+  {"tema": "Ciências", "nivel": 1, "pergunta": "Qual planeta é conhecido como Planeta Vermelho?", "resposta": "Marte", "erradas": ["Vênus", "Júpiter", "Saturno"]},
+  {"tema": "Ciências", "nivel": 1, "pergunta": "Qual é o maior órgão do corpo humano?", "resposta": "A pele", "erradas": ["O fígado", "O coração", "O pulmão"]},
+  {"tema": "Ciências", "nivel": 1, "pergunta": "Quantas patas tem uma aranha?", "resposta": "8", "erradas": ["6", "10", "4"]},
+  {"tema": "Ciências", "nivel": 1, "pergunta": "Qual é a estrela mais próxima da Terra?", "resposta": "O Sol", "erradas": ["Sirius", "Alfa Centauri", "Betelgeuse"]},
+  {"tema": "Ciências", "nivel": 2, "pergunta": "Qual gás as plantas retiram do ar para fazer a fotossíntese?", "resposta": "Gás carbônico (CO2)", "curta": "Gás carbônico", "erradas": ["Oxigênio", "Nitrogênio", "Hélio"]},
+  {"tema": "Ciências", "nivel": 2, "pergunta": "Qual é o maior planeta do Sistema Solar?", "resposta": "Júpiter", "erradas": ["Saturno", "Netuno", "Terra"]},
+  {"tema": "Ciências", "nivel": 2, "pergunta": "Qual é o maior animal do mundo?", "resposta": "A baleia-azul", "curta": "Baleia-azul", "erradas": ["Elefante-africano", "Girafa", "Tubarão-branco"]},
+  {"tema": "Ciências", "nivel": 2, "pergunta": "Qual é o maior osso do corpo humano?", "resposta": "O fêmur, na coxa", "curta": "Fêmur", "erradas": ["Tíbia", "Úmero", "Costela"]},
+  {"tema": "Ciências", "nivel": 2, "pergunta": "Qual cientista criou a teoria da relatividade?", "resposta": "Albert Einstein", "erradas": ["Isaac Newton", "Galileu Galilei", "Charles Darwin"]},
+  {"tema": "Ciências", "nivel": 3, "pergunta": "Qual é o símbolo químico do ouro?", "resposta": "Au", "erradas": ["Ag", "Ou", "Fe"]},
+  {"tema": "Ciências", "nivel": 3, "pergunta": "Quantos ossos tem, em geral, o corpo de um adulto?", "resposta": "206", "erradas": ["106", "306", "412"]},
+  {"tema": "Ciências", "nivel": 3, "pergunta": "Qual é o elemento químico mais abundante do universo?", "resposta": "Hidrogênio", "erradas": ["Oxigênio", "Carbono", "Ferro"]},
+  {"tema": "Ciências", "nivel": 3, "pergunta": "Qual órgão do corpo produz a insulina?", "resposta": "O pâncreas", "curta": "Pâncreas", "erradas": ["Fígado", "Rim", "Baço"]},
+  {"tema": "Ciências", "nivel": 4, "pergunta": "Qual partícula foi detectada em 2012 no acelerador LHC?", "resposta": "O bóson de Higgs", "curta": "Bóson de Higgs", "erradas": ["Elétron", "Nêutron", "Fóton"]},
+  {"tema": "Ciências", "nivel": 4, "pergunta": "Em qual camada da atmosfera fica a maior parte do ozônio?", "resposta": "Na estratosfera", "curta": "Estratosfera", "erradas": ["Troposfera", "Mesosfera", "Termosfera"]},
+  {"tema": "Ciências", "nivel": 4, "pergunta": "Qual elemento químico tem o símbolo W?", "resposta": "Tungstênio", "erradas": ["Titânio", "Vanádio", "Zinco"]},
+  {"tema": "Ciências", "nivel": 4, "pergunta": "Qual é o menor osso do corpo humano, e onde ele fica?", "resposta": "O estribo, no ouvido", "curta": "Estribo, no ouvido", "erradas": ["Falange, no dedo", "Patela, no joelho", "Nasal, no nariz"]}
+]

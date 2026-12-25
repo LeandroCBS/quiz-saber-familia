@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Saber Família na TV</title>
+<meta name="description" content="Tela da TV do Quiz Saber Família. Abra na TV e aponte a câmera do celular para o QR Code.">
+<!-- Página leve, em HTML, CSS e JavaScript antigos, para abrir em TVs com navegador defasado. Evite recursos novos aqui. -->
+<style>
+@font-face{font-family:'Red Hat Display';src:url(fontes/titulo.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'Red Hat Text';src:url(fontes/texto.woff2) format('woff2');font-weight:300 700;font-display:swap}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+html{font-size:10px;font-size:1.05vw}
+body{background:#0b1432;color:#fff;font-family:'Red Hat Text',Arial,sans-serif;font-weight:500;line-height:1.25}
+h1,p,ol,ul{margin:0;padding:0}
+#fx{position:absolute;left:0;top:0;width:100%;height:100%}
+#t{position:absolute;left:0;top:0;right:0;bottom:0;padding:1.8rem 3.4rem;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+button{font:inherit;font-weight:600;font-size:1.9rem;color:#fff;background:#223266;border:.35rem solid transparent;border-radius:1rem;padding:.7rem 1.8rem;margin:.4rem;cursor:pointer}
+button.main{background:#f2c55c;background:linear-gradient(180deg,#ffdf94,#f2c55c 45%,#dda43a);color:#1d1503;font-weight:700}button.ok{background:#2ecc71;color:#06122b;font-weight:700}
+button:focus{outline:0;border-color:#fff;box-shadow:0 0 0 .4rem #ff5c6c}
+button:disabled{opacity:.5}
+.l{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}.m{-webkit-justify-content:center;justify-content:center}.w{-webkit-flex-wrap:wrap;flex-wrap:wrap}
+.x{-webkit-flex:1 1 0%;flex:1 1 0%;min-width:0;min-height:0}
+.au{margin-top:auto;margin-bottom:auto}
+.c{text-align:center}
+h1,.cod,.n,.q,.pd b,#gr button,.pl b{font-family:'Red Hat Display',Arial,sans-serif}h1{font-size:5.6rem;line-height:1.02;font-weight:900;letter-spacing:-.02em}
+.qr{background:#fff;border-radius:1.6rem;padding:1rem}.qr svg{display:block;width:100%;height:100%}
+.cod{font-size:8.4rem;font-weight:700;letter-spacing:.14em;color:#f2c55c;line-height:1}
+.ps{list-style:none;margin-top:3rem}.ps li{font-size:2.9rem;margin-top:1.8rem;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.ps b{-webkit-flex:none;flex:none;width:5rem;height:5rem;line-height:5rem;text-align:center;background:linear-gradient(180deg,#ffdf94,#dda43a);color:#1d1503;border-radius:50%;margin-right:1.8rem}
+.g{display:inline-block;text-align:center;margin:1rem 1.2rem;font-size:2.1rem;max-width:16rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:top}.g svg{width:7rem;height:7rem;display:block;margin:0 auto .4rem}.g small{display:block;font-size:1.6rem;color:#a9b9dc}
+.pl{font-size:2.1rem;font-weight:600;background:#15214a;border:1px solid #33437a;border-radius:1rem;padding:.7rem 1.6rem;margin:.4rem .6rem;position:relative;overflow:hidden;white-space:nowrap}.pl b{color:#f2c55c;font-size:2.8rem;margin-left:1rem}.pl i{position:absolute;left:0;bottom:0;height:.5rem;background:#f2c55c}
+#gr{position:relative;margin-top:1rem}
+#gr button{position:absolute;margin:0;padding:0;background:#1b2a5c;background:linear-gradient(180deg,#22347a,#15214a);font-weight:800;line-height:1}
+#gr button:disabled{background:rgba(7,13,35,.45);color:#51608f;opacity:1;font-weight:600}
+.tg{display:inline-block;font-size:2.4rem;font-weight:700;color:#06122b;border-radius:9rem;padding:.6rem 2rem;margin-left:2rem;vertical-align:middle}
+.n{font-size:7.5rem;font-weight:700;color:#f2c55c;line-height:1;vertical-align:middle}
+.q{font-weight:800;line-height:1.14;letter-spacing:-.015em;text-shadow:0 .2rem 1.2rem #070d23}
+.al{list-style:none;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;width:100%}.al li{width:50%;padding:.5rem}
+.al li>section{background:#d99a2b;background:linear-gradient(90deg,#d99a2b,#ffdf94 50%,#d99a2b);padding:2px}.al li>section,.al div{-webkit-clip-path:polygon(2rem 0,98% 0,100% 50%,98% 100%,2rem 100%,0 50%);clip-path:polygon(2rem 0,calc(100% - 2rem) 0,100% 50%,calc(100% - 2rem) 100%,2rem 100%,0 50%)}.al div{background:#0c1536;background:linear-gradient(180deg,#1a2857,#0c1536);font-weight:600;padding:.7rem 3.4rem .7rem 2.6rem;font-size:2.8rem;line-height:1.15;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:6.4rem}
+.al b{-webkit-flex:none;flex:none;width:3.6rem;font:900 3.8rem/1 'Red Hat Display',Arial,sans-serif;text-align:center;margin-right:1.6rem}
+.al .s section{background:#c9ffe0}.al .s div{background:#2fc673;background:linear-gradient(180deg,#5fe39a,#28b968);color:#04230f;font-weight:700}.al .s b{color:#04230f!important}.al .e{opacity:.4}
+.tm{height:1.3rem;background:#06122b;border-radius:9rem;overflow:hidden;width:70%;margin:.8rem auto}.tm i{display:block;height:100%;width:100%;background:#f2c55c;border-radius:9rem}
+.in{font-size:2.8rem;font-weight:700;min-height:3.6rem;color:#a5dcff}
+.pd{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-justify-content:center;justify-content:center}
+.pd div{width:24rem;margin:0 .7rem;border-radius:1.6rem 1.6rem 0 0;color:#06122b;padding:1.4rem 1rem;font-size:2.4rem;overflow:hidden}.pd b{display:block;font-size:5rem;font-weight:900;line-height:1}
+#av{position:absolute;left:0;right:0;bottom:0;background:#4a2a10;color:#ffe0a8;font-size:2.2rem;padding:1rem;text-align:center;display:none}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div id="t"><h1>Quiz Saber Família</h1><p style="font-size:2.6rem;margin-top:2rem">Abrindo...</p></div>
+<div id="av"></div>
+<script src="sala.js"></script>
+<script>
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)},t=$('t'),E=null,ultMsg=0,html='',som=Sala.Som(),online=false,rel0=0,relFim=0,ultSeg=-1;
+var COR=['','#2ecc71','#f2c55c','#ff8a3d','#ff5c6c'],NIV=['','Fácil','Intermediária','Difícil','Muito difícil'],CL=['#ff7b88','#6db3ff','#f2c55c','#2ecc71','#c792ff','#ff8a3d','#8fd3ff','#ffffff'];
+var base=location.href.replace(/[^\/]*([?#].*)?$/,''),curto=base.replace(/^https?:\/\//,'');
+var ORIG='<p style="font-size:1.8rem;color:#a9b9dc">Desenvolvido por <b style="color:#0fd6be">Original Soluções</b>, empresaoriginal.com.br</p>';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
+var cod=Sala.limpa(location.hash);
+if(cod.length<4)try{cod=Sala.limpa(localStorage.getItem('dqpTV'))}catch(e){}
+if(cod.length<4)cod=Sala.codigo();
+try{localStorage.setItem('dqpTV',cod)}catch(e){}
+var eu=Sala.novoId(),sala=Sala.entrar({codigo:cod,ouvir:['s'],receber:chegou,mudou:function(v){online=v;if(v)diz({t:'oi'});aviso()}});
+function diz(m){m.id=eu;sala.enviar('t',m,false)}
+function cmd(c,x){x=x||{};x.t='cmd';x.c=c;diz(x)}
+function chegou(c,e){if(!e||(E&&e.desde<E.desde))return;if(e.fim){E=null;html='';som.tocar(false);desenha();return}if(E&&e.h===E.h&&e.v<E.v)return;
+  // Um retrato guardado há mais de 12 horas é de uma festa que já acabou
+  if(!E&&Date.now()-e.v>432e5)return;
+  var a=E;E=e;ultMsg=Date.now();aviso();toca(a,e);desenha()}
+/* A TV toca o som, para os celulares ficarem em silêncio */
+function toca(a,e){som.trilha(e.tri);som.volume(e.vol/170);if(a&&a.tri.k===e.tri.k)som.trilha(a.tri),e.tri=a.tri;if(som.pronto())som.tocar(e.mus);else if(!e.mus)som.tocar(false);if(!som.pronto())return;
+  var qa=a&&a.fase==='perg'&&a.q,q=e.fase==='perg'&&e.q;if(q&&(!qa||qa.n!==q.n)||(e.jogs.length>(a?a.jogs.length:0)))som.plim();if(q&&q.ac&&q.ac.length&&!(qa&&qa.ac))som.plim();
+  if(e.fase==='venc'&&e.rk&&e.rk.fim&&!(a&&a.fase==='venc')){som.fanfarra();if(e.voz&&window.speechSynthesis)try{var f=new SpeechSynthesisUtterance('Em primeiro lugar: '+e.rk.top);f.lang='pt-BR';setTimeout(function(){speechSynthesis.speak(f)},1500)}catch(x){}}}
+function ligaSom(){if(som.liga())setTimeout(function(){if(E)som.tocar(E.mus);html='';desenha()},200)}
+document.addEventListener('keydown',function(){if(!som.pronto())ligaSom()});document.addEventListener('click',function(){if(!som.pronto())ligaSom()});
+function aviso(){var a='';if(!online)a='Sem conexão com a internet. Tentando de novo...';else if(E&&Date.now()-ultMsg>26000)a='O celular que comanda o jogo está sem sinal. Abra o app nele para continuar.';$('av').style.display=a?'block':'none';if($('av').textContent!==a)$('av').textContent=a}
+setInterval(function(){if(online)diz({t:'v'});aviso()},8000);
+
+function bt(c,txt,cl,ex){return'<button data-c="'+c+'"'+(cl?' class="'+cl+'"':'')+(ex||'')+'>'+txt+'</button>'}
+function qrB(u,l){return'<div class="qr" style="width:'+l+'rem;height:'+l+'rem">'+Sala.qrSvg(u)+'</div>'}
+function moderno(){try{new Function('var a={};a?.b;a.c??=1');return true}catch(e){return false}}
+function placar(){return'<div class="l w m">'+E.times.map(function(x){return'<div class="pl">'+esc(x[0])+'<b>'+x[1]+'</b><i style="width:'+Math.min(100,x[1]/E.meta*100)+'%"></i></div>'}).join('')+'</div>'}
+function espera(){
+  if(!E)return'<div class="l x"><div class="x"><h1>Quiz Saber Família</h1><ol class="ps"><li><b>1</b><span>Aponte a câmera do celular para o QR Code</span></li><li><b>2</b><span>Monte o jogo no celular</span></li><li><b>3</b><span>As perguntas aparecem aqui na TV</span></li></ol><div style="margin-top:2.6rem">'+ORIG+'</div></div><div class="c" style="margin-left:3rem">'+qrB(base+'#tv='+cod,31)+'<p style="font-size:2rem;margin:1.6rem 0 .6rem">Ou abra '+esc(curto)+' e digite</p><p class="cod">'+cod+'</p></div></div><div class="l">'+(moderno()?bt('solo','Jogar só com o controle da TV'):'')+'</div>';
+  return'<div class="l x"><div class="x" style="max-height:100%;overflow:hidden"><h1>'+esc(E.nome)+'</h1><p style="font-size:2.4rem;color:#a9b9dc;margin:1.2rem 0">Vence quem fizer '+E.meta+' pontos primeiro</p>'+(E.jogs.length?E.jogs.map(function(j){return'<span class="g">'+Sala.avatar(j[2])+esc(j[1])+(E.tipo==='g'?'<small>'+esc((E.times[j[3]]||[''])[0])+'</small>':'')+'</span>'}).join(''):'<p style="font-size:2.9rem;margin-top:3rem">Entre no jogo com o seu celular. Não precisa instalar nem se cadastrar.</p>')+'</div><div class="c" style="margin-left:3rem">'+qrB(E.url+'jogar.html#'+cod,31)+'<p style="font-size:2rem;margin:1.4rem 0 .6rem">'+esc(E.url.replace(/^https?:\/\//,''))+'jogar</p><p class="cod">'+cod+'</p></div></div><div class="l">'+(E.pode?bt('comecar','Começar o jogo','main'):'')+bt('musica',E.mus?'Parar música':'Tocar música')+'</div>'}
+function painel(){return'<div class="l"><h1 class="x" style="font-size:3.4rem">'+esc(E.nome)+'</h1>'+bt('sortear','Sortear','main',E.us.length===E.ns.length?' disabled':'')+bt('musica',E.mus?'Parar música':'Tocar música')+bt('ranking','Ranking')+'</div>'+placar()+'<div class="l x"><div id="gr" class="x" style="height:100%"></div>'+(E.jogs.length||!E.jogs.length&&E.ns.length<=60?'<div class="c" style="margin-left:2rem">'+qrB(E.url+'jogar.html#'+cod,15)+'<p style="font-size:3.4rem;font-weight:700;letter-spacing:.1em;color:#f2c55c;margin-top:.8rem">'+cod+'</p></div>':'')+'</div>'}
+function grade(){var g=$('gr');if(!g)return;var N=E.ns.length,w=g.clientWidth,h=g.clientHeight,m=1,b=0,c,s,o='';for(c=1;c<=Math.min(N,25);c++){s=Math.min(w/c,h/Math.ceil(N/c)*1.3);if(s>b){b=s;m=c}}var L=Math.ceil(N/m);
+  for(c=0;c<N;c++)o+='<button data-c="abrir" data-n="'+(c+1)+'"'+(E.us.indexOf(c+1)>=0?' disabled':'')+' style="left:'+(c%m*100/m+.4)+'%;top:'+(Math.floor(c/m)*100/L+.6)+'%;width:'+(100/m-.8)+'%;height:'+(100/L-1.2)+'%;font-size:'+b*.4+'px;border-bottom:.5rem solid '+(E.us.indexOf(c+1)>=0?'transparent':COR[+E.ns.charAt(c)])+'">'+(c+1)+'</button>';g.innerHTML=o}
+function perg(){var q=E.q,l=q.q.length,f=(l<50?5.6:l<100?4.6:l<180?3.7:3)-(q.o&&q.o.length>4?.6:0)-(q.rev?.7:0),b='';
+  if(!q.rev)b+=bt('resposta','Mostrar resposta',q.auto?'':'main');if(!q.ac&&!q.auto)b+=E.times.map(function(x,i){return bt('ponto','Acertou: '+esc(x[0]),'ok',' data-g="'+i+'"'+(q.mk&&q.mk.indexOf(i)>=0?' disabled':''))}).join('');
+  b+=bt('sortear',q.ult?'Ver ranking':'Próxima',q.rev?'main':'')+bt('painel','Painel');
+  return'<div class="au c"><p><span class="n">'+q.n+'</span><span class="tg" style="background:'+COR[q.nv]+'">'+NIV[q.nv]+', '+esc(q.t)+', '+q.pt+(q.pt===1?' ponto':' pontos')+'</span></p><p class="q" style="font-size:'+f+'rem;margin:1rem 0">'+esc(q.q)+'</p>'+(q.resta?'<div class="tm"><i id="ti"></i></div>':'')+
+    (q.o?'<ul class="al">'+q.o.map(function(a,i){return'<li'+(q.rev?' class="'+(i===q.ok?'s':'e')+'"':'')+'><section><div><b style="color:'+CL[i]+'">'+'ABCDEFGH'.charAt(i)+'</b><span>'+esc(a)+'</span></div></section></li>'}).join('')+'</ul>':'')+
+    (q.rev&&(!q.o||q.a!==q.o[q.ok])?'<p class="q" style="font-size:3.2rem;color:#ffe3a1;margin-top:.6rem">Resposta: '+esc(q.a)+'</p>':'')+'<p class="in" style="margin-top:1rem">'+esc(q.info)+'</p><div class="l w m" style="margin-top:.6rem">'+b+'</div></div>'}
+function venc(){var k=E.rk||{l:[]},p=k.l.slice(0,3),o=p.length===3?[1,0,2]:[0,1],H=[0,22,17,13.5],C=['','linear-gradient(180deg,#ffe49f,#f2c55c 40%,#c98a22)','linear-gradient(180deg,#f4f7fd,#c6d0e4 45%,#8c9abb)','linear-gradient(180deg,#f3c097,#d18a52 45%,#96562a)'],n=String(k.top||'').length;
+  return'<div class="au c"><p style="font-size:3.6rem;font-weight:700">'+esc(k.ti)+'</p><p class="q" style="color:#f2c55c;font-size:'+(n<14?10:n<28?6.5:4)+'rem;margin:1rem 0">'+esc(k.top)+'</p>'+(k.pr?'<p><span class="tg" style="background:#f2c55c;margin:0 0 2rem">Prêmio: '+esc(k.pr)+'</span></p>':'')+
+    (p.length&&p[0][2]?'<div class="pd">'+o.filter(function(i){return p[i]}).map(function(i){var l=Math.min(3,p[i][0]);return'<div style="height:'+H[l]+'rem;background:'+C[l]+'"><b>'+p[i][0]+'º</b>'+esc(p[i][1])+'<br>'+p[i][2]+(p[i][2]===1?' ponto':' pontos')+'</div>'}).join('')+'</div>':'')+
+    '<div class="l w m" style="margin-top:1.4rem">'+k.l.slice(3,11).map(function(x){return'<div class="pl" style="font-size:1.9rem">'+x[0]+'º '+esc(x[1])+'<b style="font-size:2.2rem">'+x[2]+'</b></div>'}).join('')+'</div><div class="l m" style="margin-top:1.4rem">'+bt('nova','Nova partida','main')+bt('painel','Continuar')+'</div><div style="margin-top:.8rem">'+ORIG+'</div></div>'}
+function desenha(){var f=E&&E.fase,h=!E||f==='espera'?espera():f==='painel'?painel():f==='perg'?perg():venc();
+  if(!som.pronto())h+='<p style="position:absolute;right:3rem;bottom:1.4rem;font-size:1.9rem;color:#a9b9dc">Aperte OK no controle para ligar o som</p>';
+  if(f==='perg'&&E.q.resta){rel0=E.q.tot*1000;relFim=Date.now()+E.q.resta}else relFim=0;
+  if(h!==html){var a=document.activeElement,k=a&&a.getAttribute&&a.getAttribute('data-c'),g=a&&a.getAttribute&&a.getAttribute('data-g'),nn=a&&a.getAttribute&&a.getAttribute('data-n');html=h;t.innerHTML=h;if(f==='perg'){var qs=t.querySelector('.q'),tam=parseFloat(qs.style.fontSize),v0=0;while(t.scrollHeight>t.clientHeight+1&&tam>2.2&&v0++<12){tam-=.3;qs.style.fontSize=tam+'rem'}}if(f==='painel')grade();
+    var v=k?t.querySelector('[data-c="'+k+'"]'+(g?'[data-g="'+g+'"]':'')+(nn?'[data-n="'+nn+'"]':'')):null;if(!v||v.disabled||(f==='perg'&&E.q.rev&&k==='resposta'))v=t.querySelector('button.main:not([disabled])')||t.querySelector('button:not([disabled])');if(v)v.focus()}
+  fundo()}
+t.addEventListener('click',function(e){var b=e.target;while(b&&b!==t&&b.tagName!=='BUTTON')b=b.parentNode;if(!b||b===t)return;var c=b.getAttribute('data-c');if(c==='solo'){location.href='./#controle';return}cmd(c,{n:+b.getAttribute('data-n'),g:+b.getAttribute('data-g')})});
+Sala.setas(function(){return t},function(){return true});Sala.acordado();
+document.addEventListener('keydown',function(e){if((e.keyCode===461||e.keyCode===10009||e.keyCode===27)&&E&&(E.fase==='perg'||E.fase==='venc')){e.preventDefault();cmd('painel')}});
+setInterval(function(){var i=$('ti');if(!i||!relFim)return;var f=relFim-Date.now(),s=Math.ceil(f/1000);i.style.width=Math.max(0,Math.min(100,f/rel0*100))+'%';i.style.background=s<=5?'#ff5c6c':'#f2c55c';if(s!==ultSeg&&s<=5&&s>0&&som.pronto())som.tique();ultSeg=s},200);
+var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){html='';desenha()},200)});
+
+/* Animação leve: poucos desenhos, metade da resolução, e desliga sozinha se a TV não acompanhar */
+var fx=$('fx'),cx=fx.getContext('2d'),P=[],modo='',lenta=false,ant=0,soma=0,qd=0,W,H,PAL=['#f2c55c','#ff5c6c','#2ecc71','#8fd3ff','#ffffff','#ff8a3d'];
+try{lenta=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+function fundo(){var c=E?E.tri.cor:['#0b1432','#0b1432','#22347a'],k=E?E.tri.fx+(E.fase==='venc'?'!':''):'estrelas',bg='linear-gradient(135deg,'+c.join(',')+')';if(document.body.getAttribute('data-b')!==bg){document.body.setAttribute('data-b',bg);document.body.style.background=bg}if(k!==modo){modo=k;P=[];W=fx.width=Math.round(innerWidth/2);H=fx.height=Math.round(innerHeight/2);var n=k.slice(-1)==='!'?50:/baloes|bolhas/.test(k)?12:36;for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,s:Math.random(),w:Math.random()*6.28,c:PAL[i%6]});if(lenta)quadro(0)}}
+function quadro(ts){if(!lenta)requestAnimationFrame(quadro);if(ts&&ts-ant<33)return;var d=Math.min(120,ts-ant);ant=ts;if(!W)return;
+  if(ts&&!lenta&&!document.hidden){soma+=d;if(++qd===60){if(soma/60>85){lenta=true}soma=qd=0}}
+  cx.clearRect(0,0,W,H);if(lenta&&ts)return;var sobe=/baloes|bolhas/.test(modo),est=/estrelas|luzes/.test(modo)&&modo.slice(-1)!=='!';
+  for(var i=0;i<P.length;i++){var p=P[i],r;if(!est)p.y+=(sobe?-1:1)*(15+p.s*30)*d/1000;p.x+=Math.sin(ts/1000+p.w)*.25;if(p.y>H+20)p.y=-10;if(p.y<-20)p.y=H+15;cx.globalAlpha=est?.25+.6*Math.abs(Math.sin(ts/900+p.w)):.6;cx.fillStyle=/neve|estrelas/.test(modo)?'#fff':p.c;
+    if(/confete|bandeiras|!/.test(modo))cx.fillRect(p.x,p.y,3+p.s*4,(2+p.s*3)*Math.abs(Math.cos(ts/300+p.w))+.5);else{r=sobe?6+p.s*9:.8+p.s*1.8;cx.beginPath();cx.arc(p.x,p.y,r,0,6.3);if(/bolhas/.test(modo)){cx.strokeStyle=p.c;cx.stroke()}else cx.fill()}}cx.globalAlpha=1}
+desenha();if(!lenta)requestAnimationFrame(quadro);
+})();
+</script>
+</body>
+</html>

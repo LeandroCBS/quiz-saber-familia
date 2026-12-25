@@ -1,0 +1,18 @@
+[
+  {"tema": "Conhecimentos gerais", "nivel": 1, "pergunta": "Quantos dias tem um ano bissexto?", "resposta": "366", "erradas": ["365", "364", "360"]},
+  {"tema": "Conhecimentos gerais", "nivel": 1, "pergunta": "Quantos minutos tem uma hora e meia?", "resposta": "90", "erradas": ["80", "100", "75"]},
+  {"tema": "Conhecimentos gerais", "nivel": 1, "pergunta": "Quais são as cores da bandeira do Brasil?", "resposta": "Verde, amarelo, azul e branco", "erradas": ["Verde, vermelho e branco", "Azul, amarelo e vermelho", "Verde, amarelo e preto"]},
+  {"tema": "Conhecimentos gerais", "nivel": 1, "pergunta": "Qual animal é chamado de rei da selva?", "resposta": "O leão", "erradas": ["O tigre", "O elefante", "O gorila"]},
+  {"tema": "Conhecimentos gerais", "nivel": 2, "pergunta": "Quantos lados tem um hexágono?", "resposta": "6", "erradas": ["5", "7", "8"]},
+  {"tema": "Conhecimentos gerais", "nivel": 2, "pergunta": "Quantos segundos tem uma hora?", "resposta": "3.600", "erradas": ["360", "6.000", "1.440"]},
+  {"tema": "Conhecimentos gerais", "nivel": 2, "pergunta": "Qual é a capital da Argentina?", "resposta": "Buenos Aires", "erradas": ["Córdoba", "Montevidéu", "Santiago"]},
+  {"tema": "Conhecimentos gerais", "nivel": 2, "pergunta": "Qual é a moeda do Japão?", "resposta": "Iene", "erradas": ["Yuan", "Won", "Dólar"]},
+  {"tema": "Conhecimentos gerais", "nivel": 3, "pergunta": "Qual é a capital da Austrália?", "resposta": "Camberra", "erradas": ["Sydney", "Melbourne", "Perth"]},
+  {"tema": "Conhecimentos gerais", "nivel": 3, "pergunta": "Qual é o menor país do mundo?", "resposta": "Vaticano", "erradas": ["Mônaco", "San Marino", "Malta"]},
+  {"tema": "Conhecimentos gerais", "nivel": 3, "pergunta": "Quantas estrelas tem a bandeira do Brasil?", "resposta": "27", "erradas": ["26", "21", "23"]},
+  {"tema": "Conhecimentos gerais", "nivel": 3, "pergunta": "Quanto vale o número romano XC?", "resposta": "90", "erradas": ["110", "40", "60"]},
+  {"tema": "Conhecimentos gerais", "nivel": 4, "pergunta": "Qual frase em latim está na bandeira de Minas Gerais, e o que ela quer dizer?", "resposta": "Libertas quae sera tamen: liberdade, ainda que tardia", "curta": "Libertas quae sera tamen", "erradas": ["Ordem e Progresso", "Carpe diem", "Non ducor, duco"]},
+  {"tema": "Conhecimentos gerais", "nivel": 4, "pergunta": "Qual é a capital do Cazaquistão?", "resposta": "Astana", "erradas": ["Almaty", "Tashkent", "Baku"]},
+  {"tema": "Conhecimentos gerais", "nivel": 4, "pergunta": "Qual país tem o maior número de línguas faladas?", "resposta": "Papua-Nova Guiné", "erradas": ["Índia", "China", "Brasil"]},
+  {"tema": "Conhecimentos gerais", "nivel": 4, "pergunta": "Qual é o primeiro número primo depois de 89?", "resposta": "97", "erradas": ["91", "93", "95"]}
+]

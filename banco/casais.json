@@ -1,0 +1,18 @@
+[
+  {"tema": "Casais", "nivel": 1, "pergunta": "Em que data se comemora o Dia dos Namorados no Brasil?", "resposta": "12 de junho", "erradas": ["14 de fevereiro", "8 de março", "25 de dezembro"]},
+  {"tema": "Casais", "nivel": 1, "pergunta": "Qual foi o primeiro casal da Bíblia?", "resposta": "Adão e Eva", "erradas": ["Abraão e Sara", "Isaque e Rebeca", "José e Maria"]},
+  {"tema": "Casais", "nivel": 1, "pergunta": "No Brasil, em qual mão se costuma usar a aliança de casamento?", "resposta": "Na mão esquerda", "curta": "Na esquerda", "erradas": ["Na direita", "Em qualquer uma", "Nas duas"]},
+  {"tema": "Casais", "nivel": 1, "pergunta": "Em qual cidade fica a Torre Eiffel, cartão-postal dos apaixonados?", "resposta": "Paris", "erradas": ["Roma", "Veneza", "Lisboa"]},
+  {"tema": "Casais", "nivel": 2, "pergunta": "Qual casal de Shakespeare era das famílias rivais Montéquio e Capuleto?", "resposta": "Romeu e Julieta", "erradas": ["Tristão e Isolda", "Hamlet e Ofélia", "Otelo e Desdêmona"]},
+  {"tema": "Casais", "nivel": 2, "pergunta": "Quantos anos de casamento se comemoram nas bodas de prata?", "resposta": "25 anos", "erradas": ["10 anos", "30 anos", "50 anos"]},
+  {"tema": "Casais", "nivel": 2, "pergunta": "Quantos anos de casamento se comemoram nas bodas de ouro?", "resposta": "50 anos", "erradas": ["25 anos", "60 anos", "75 anos"]},
+  {"tema": "Casais", "nivel": 2, "pergunta": "Por amor a quem Jacó trabalhou 14 anos para Labão?", "resposta": "Raquel (Gênesis 29:18-30)", "curta": "Raquel", "erradas": ["Lia", "Rebeca", "Sara"]},
+  {"tema": "Casais", "nivel": 3, "pergunta": "Qual capítulo da Bíblia diz que o amor é paciente e bondoso?", "resposta": "1 Coríntios 13", "erradas": ["Salmo 23", "João 3", "Romanos 8"]},
+  {"tema": "Casais", "nivel": 3, "pergunta": "Quantos anos de casamento se comemoram nas bodas de diamante?", "resposta": "60 anos", "erradas": ["40 anos", "50 anos", "70 anos"]},
+  {"tema": "Casais", "nivel": 3, "pergunta": "Qual monumento da Índia foi construído por um imperador em memória da esposa?", "resposta": "Taj Mahal", "erradas": ["Templo Dourado", "Angkor Wat", "Forte Vermelho"]},
+  {"tema": "Casais", "nivel": 3, "pergunta": "Em qual cidade italiana se passa a história de Romeu e Julieta?", "resposta": "Verona", "erradas": ["Veneza", "Florença", "Roma"]},
+  {"tema": "Casais", "nivel": 4, "pergunta": "Quantos anos de casamento se comemoram nas bodas de pérola?", "resposta": "30 anos", "erradas": ["15 anos", "20 anos", "35 anos"]},
+  {"tema": "Casais", "nivel": 4, "pergunta": "Qual casal fabricava tendas e trabalhou com o apóstolo Paulo?", "resposta": "Áquila e Priscila (Atos 18:2-3)", "curta": "Áquila e Priscila", "erradas": ["Ananias e Safira", "Simeão e Ana", "Zacarias e Isabel"]},
+  {"tema": "Casais", "nivel": 4, "pergunta": "Qual imperador mandou construir o Taj Mahal?", "resposta": "Shah Jahan", "erradas": ["Akbar", "Gengis Khan", "Aurangzeb"]},
+  {"tema": "Casais", "nivel": 4, "pergunta": "Quem se casou com Rute e foi bisavô do rei Davi?", "resposta": "Boaz (Rute 4:13-17)", "curta": "Boaz", "erradas": ["Obede", "Jessé", "Elimeleque"]}
+]

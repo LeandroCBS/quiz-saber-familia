@@ -1,0 +1,18 @@
+[
+  {"tema": "Arte e cultura", "nivel": 1, "pergunta": "Quem criou a Turma da Mônica?", "resposta": "Mauricio de Sousa", "erradas": ["Ziraldo", "Monteiro Lobato", "Walt Disney"]},
+  {"tema": "Arte e cultura", "nivel": 1, "pergunta": "Quantas cordas tem um violão comum?", "resposta": "6", "erradas": ["4", "5", "12"]},
+  {"tema": "Arte e cultura", "nivel": 1, "pergunta": "Qual personagem da Turma da Mônica adora melancia?", "resposta": "Magali", "erradas": ["Mônica", "Cebolinha", "Cascão"]},
+  {"tema": "Arte e cultura", "nivel": 1, "pergunta": "Qual festa brasileira tem quadrilha, fogueira e comidas de milho?", "resposta": "Festa junina", "erradas": ["Carnaval", "Páscoa", "Folia de Reis"]},
+  {"tema": "Arte e cultura", "nivel": 2, "pergunta": "Quem pintou a Mona Lisa?", "resposta": "Leonardo da Vinci", "erradas": ["Michelangelo", "Rafael", "Van Gogh"]},
+  {"tema": "Arte e cultura", "nivel": 2, "pergunta": "Quem escreveu as histórias do Sítio do Picapau Amarelo?", "resposta": "Monteiro Lobato", "erradas": ["Ziraldo", "Ruth Rocha", "Machado de Assis"]},
+  {"tema": "Arte e cultura", "nivel": 2, "pergunta": "Qual cantor é chamado de Rei do Baião?", "resposta": "Luiz Gonzaga", "erradas": ["Dominguinhos", "Jackson do Pandeiro", "Alceu Valença"]},
+  {"tema": "Arte e cultura", "nivel": 2, "pergunta": "Quem escreveu Dom Casmurro?", "resposta": "Machado de Assis", "erradas": ["José de Alencar", "Eça de Queirós", "Jorge Amado"]},
+  {"tema": "Arte e cultura", "nivel": 3, "pergunta": "Quem pintou o quadro Abaporu?", "resposta": "Tarsila do Amaral", "erradas": ["Anita Malfatti", "Candido Portinari", "Di Cavalcanti"]},
+  {"tema": "Arte e cultura", "nivel": 3, "pergunta": "Qual escritor mineiro escreveu Grande Sertão: Veredas?", "resposta": "João Guimarães Rosa", "erradas": ["Carlos Drummond de Andrade", "Fernando Sabino", "Euclides da Cunha"]},
+  {"tema": "Arte e cultura", "nivel": 3, "pergunta": "Quem pintou o teto da Capela Sistina?", "resposta": "Michelangelo", "erradas": ["Leonardo da Vinci", "Botticelli", "Caravaggio"]},
+  {"tema": "Arte e cultura", "nivel": 3, "pergunta": "Quem escreveu Vidas Secas?", "resposta": "Graciliano Ramos", "erradas": ["Jorge Amado", "Rachel de Queiroz", "José Lins do Rego"]},
+  {"tema": "Arte e cultura", "nivel": 4, "pergunta": "Qual compositor brasileiro criou as Bachianas Brasileiras?", "resposta": "Heitor Villa-Lobos", "erradas": ["Carlos Gomes", "Tom Jobim", "Ernesto Nazareth"]},
+  {"tema": "Arte e cultura", "nivel": 4, "pergunta": "Quem escreveu A Divina Comédia?", "resposta": "Dante Alighieri", "erradas": ["Boccaccio", "Petrarca", "Maquiavel"]},
+  {"tema": "Arte e cultura", "nivel": 4, "pergunta": "Qual pintor brasileiro fez os painéis Guerra e Paz, na sede da ONU?", "resposta": "Candido Portinari", "erradas": ["Di Cavalcanti", "Alfredo Volpi", "Tarsila do Amaral"]},
+  {"tema": "Arte e cultura", "nivel": 4, "pergunta": "Qual ópera de Carlos Gomes se baseia num romance de José de Alencar?", "resposta": "O Guarani", "erradas": ["Iracema", "Aida", "Fosca"]}
+]

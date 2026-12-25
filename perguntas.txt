@@ -1,0 +1,1000 @@
+1|Bíblia|Em que cidade Jesus nasceu?|Belém da Judeia (Mateus 2:1; Lucas 2:4-7)|Belém da Judeia/Nazaré/Jerusalém/Jericó
+1|Geografia|Qual é a capital de Minas Gerais?|Belo Horizonte|Belo Horizonte/Ouro Preto/Uberlândia/Juiz de Fora
+1|Bíblia|Quem construiu a arca, a pedido de Deus?|Noé (Gênesis 6:13-14)|Noé/Moisés/Abraão/Davi
+1|Geografia|Qual é a capital do Brasil?|Brasília|Brasília/Rio de Janeiro/São Paulo/Salvador
+1|Bíblia|Quem foi a mãe de Jesus?|Maria (Lucas 1:30-31)|Maria/Marta/Isabel/Sara
+1|Geografia|Quantos estados formam a Região Sudeste? Diga quais são.|4: Minas Gerais, São Paulo, Rio de Janeiro e Espírito Santo|4 estados/3 estados/5 estados/7 estados
+1|Bíblia|Quem foi engolido por um grande peixe?|Jonas (Jonas 1:17)|Jonas/Daniel/Elias/Pedro
+1|Geografia|Qual é o maior país da América do Sul?|Brasil|Brasil/Argentina/Peru/Colômbia
+1|Bíblia|Qual é o primeiro livro da Bíblia?|Gênesis|Gênesis/Êxodo/Mateus/Salmos
+1|Bíblia|Onde o menino Jesus foi deitado logo depois de nascer?|Numa manjedoura (Lucas 2:7)|Numa manjedoura/Num barco/Num palácio/Numa caverna de leões
+1|Geografia|Qual oceano banha o litoral do Brasil?|Oceano Atlântico|Atlântico/Pacífico/Índico/Ártico
+1|Bíblia|Quem venceu o gigante Golias?|Davi (1 Samuel 17:49-50)|Davi/Saul/Sansão/Josué
+1|Geografia|Qual é a capital do estado do Rio de Janeiro?|Rio de Janeiro|Rio de Janeiro/Niterói/Petrópolis/Búzios
+1|Bíblia|Quantos apóstolos Jesus escolheu?|12 (Lucas 6:13)|12/7/10/40
+1|Geografia|Qual estado do Sudeste não é banhado pelo mar?|Minas Gerais|Minas Gerais/São Paulo/Espírito Santo/Rio de Janeiro
+1|Bíblia|Complete João 3:16: Deus deu o seu Filho para que todo aquele que nele crê não pereça, mas tenha...|A vida eterna (João 3:16)|A vida eterna/Muitas riquezas/Um reino na terra/Muitos filhos
+1|Geografia|Qual é a capital do estado de São Paulo?|São Paulo|São Paulo/Campinas/Santos/Guarulhos
+1|Bíblia|Quem foi lançado na cova dos leões e Deus o livrou?|Daniel (Daniel 6:16-22)|Daniel/José/Jeremias/Paulo
+1|Bíblia|Qual anjo anunciou a Maria que ela seria a mãe de Jesus?|O anjo Gabriel (Lucas 1:26-31)|Gabriel/Miguel/Rafael/Lúcifer
+1|Geografia|Qual é o maior estado do Brasil em tamanho (área)?|Amazonas|Amazonas/Pará/Bahia/Mato Grosso
+1|Bíblia|Quem foi o primeiro homem criado por Deus?|Adão (Gênesis 2:7)|Adão/Abel/Noé/Caim
+1|Bíblia|Em quantos dias Deus fez a criação, e em qual dia Ele descansou?|Em seis dias; descansou no sétimo dia (Gênesis 2:2)|Em seis dias, e descansou no sétimo/Em sete dias, e descansou no oitavo/Em três dias, e descansou no quarto/Em dez dias, e descansou no último
+1|Bíblia|Quem traiu Jesus por 30 moedas de prata?|Judas Iscariotes (Mateus 26:14-15)|Judas Iscariotes/Pedro/Tomé/Barrabás
+1|Bíblia|Em que dia depois da sua morte Jesus ressuscitou?|No terceiro dia (1 Coríntios 15:4)|No terceiro dia/No primeiro dia/No sétimo dia/No quadragésimo dia
+1|Bíblia|Qual é o último livro da Bíblia?|Apocalipse|Apocalipse/Malaquias/Atos/Judas
+1|Bíblia|O que guiou os magos do Oriente até o menino Jesus?|Uma estrela (Mateus 2:2,9)|Uma estrela/Um anjo/Uma nuvem/Um pastor
+1|Estados do Brasil|Qual quitute típico de Minas é feito com polvilho e queijo?|Pão de queijo|Pão de queijo/Acarajé/Tapioca/Coxinha
+1|Estados do Brasil|Qual é o famoso estádio de futebol de Belo Horizonte, o Gigante da Pampulha?|Mineirão|Mineirão/Maracanã/Morumbi/Beira-Rio
+1|Geografia|Em quantas regiões o Brasil é dividido?|5: Norte, Nordeste, Centro-Oeste, Sudeste e Sul|5/4/6/7
+1|Estados do Brasil|Qual time de futebol mineiro tem o apelido de Galo?|Atlético Mineiro|Atlético Mineiro/Cruzeiro/América Mineiro/Uberlândia
+2|Bíblia|Quem visitou o menino Jesus levando ouro, incenso e mirra?|Os magos do Oriente (Mateus 2:1,11)|Os magos do Oriente/Os pastores/Os discípulos/Os romanos
+2|Geografia|Qual grande rio, chamado de rio da integração nacional, nasce em Minas Gerais?|Rio São Francisco (o Velho Chico)|Rio São Francisco/Rio Amazonas/Rio Paraná/Rio Tocantins
+2|Bíblia|Qual rei mandou matar os meninos de Belém?|O rei Herodes (Mateus 2:16)|Herodes/Davi/Salomão/Nabucodonosor
+2|Geografia|Qual é a capital do Espírito Santo?|Vitória|Vitória/Vila Velha/Serra/Linhares
+2|Bíblia|Em qual rio Jesus foi batizado?|Rio Jordão (Mateus 3:13)|Rio Jordão/Rio Nilo/Rio Eufrates/Rio Tigre
+2|Geografia|Antes de Belo Horizonte, qual cidade era a capital de Minas Gerais?|Ouro Preto, a antiga Vila Rica (foi capital até 1897)|Ouro Preto/Tiradentes/Diamantina/Sabará
+2|Bíblia|Qual discípulo negou Jesus três vezes?|Pedro (Lucas 22:54-62)|Pedro/João/Tiago/André
+2|Bíblia|Quantos livros tem a Bíblia usada pelos evangélicos?|66 livros (39 no Antigo e 27 no Novo Testamento)|66/73/39/27
+2|Geografia|Qual é o estado mais populoso da Região Sudeste?|São Paulo|São Paulo/Minas Gerais/Rio de Janeiro/Espírito Santo
+2|Bíblia|Quem Deus usou para tirar o povo de Israel do Egito?|Moisés (Êxodo 3:10)|Moisés/Arão/Josué/José
+2|Geografia|Quem é o herói mineiro da Inconfidência Mineira?|Tiradentes (Joaquim José da Silva Xavier)|Tiradentes/Dom Pedro I/Zumbi/Duque de Caxias
+2|Bíblia|Qual é o nome de Jesus em hebraico, que quer dizer "o Senhor salva"?|Yeshua. Ele salvaria o seu povo dos seus pecados (Mateus 1:21)|Yeshua/Elias/Emaús/Yosef
+2|Geografia|Qual bioma cobre a maior parte do território de Minas Gerais?|O Cerrado|Cerrado/Caatinga/Pantanal/Pampa
+2|Bíblia|Qual foi o primeiro milagre de Jesus?|Transformou água em vinho nas bodas de Caná (João 2:1-11)|Transformar água em vinho/Andar sobre as águas/Curar um cego/Multiplicar os pães
+2|Geografia|Em qual estado fica o Cristo Redentor?|Rio de Janeiro|Rio de Janeiro/São Paulo/Bahia/Minas Gerais
+2|Bíblia|Qual foi o homem que mais viveu na Bíblia?|Matusalém, 969 anos (Gênesis 5:27)|Matusalém/Noé/Adão/Abraão
+2|Bíblia|Durante quantos dias e noites choveu no dilúvio?|40 dias e 40 noites (Gênesis 7:12)|40/7/12/100
+2|Bíblia|Para qual país José e Maria fugiram com o menino Jesus, para escapar de Herodes?|Egito (Mateus 2:13-15)|Egito/Síria/Babilônia/Roma
+2|Bíblia|A quem os anjos anunciaram primeiro o nascimento de Jesus?|Aos pastores que guardavam o rebanho no campo (Lucas 2:8-11)|Aos pastores/Aos magos/Aos sacerdotes/Aos soldados
+2|Geografia|Qual estado é o maior produtor de café do Brasil?|Minas Gerais|Minas Gerais/São Paulo/Bahia/Paraná
+2|Geografia|Qual cidade histórica mineira tem a Maria-fumaça que vai até Tiradentes?|São João del-Rei|São João del-Rei/Ouro Preto/Congonhas/Diamantina
+2|Geografia|Qual grande lago artificial é chamado de "Mar de Minas"?|Lago de Furnas|Lago de Furnas/Lagoa da Pampulha/Represa do Funil/Lago de Itaipu
+2|Geografia|Qual rio corta a cidade de São Paulo e dá nome a uma das marginais?|Rio Tietê (a outra marginal é a do Pinheiros)|Rio Tietê/Rio Doce/Rio Paraíba do Sul/Rio Grande
+2|Atualidades|Em qual cidade brasileira aconteceu a COP30, a conferência do clima da ONU, em 2025?|Belém, no Pará|Belém/Manaus/Recife/Brasília
+2|Atualidades|Quais três países sediaram a Copa do Mundo de 2026?|Estados Unidos, México e Canadá|Estados Unidos, México e Canadá/Brasil, Argentina e Uruguai/Espanha, Portugal e Marrocos/Japão, China e Coreia do Sul
+3|Bíblia|Qual profeta anunciou que o Messias nasceria em Belém?|Miqueias (Miqueias 5:2)|Miqueias/Jonas/Ageu/Oseias
+3|Geografia|Qual é o ponto mais alto da Região Sudeste, e em que divisa ele fica?|Pico da Bandeira, na divisa de Minas Gerais com o Espírito Santo (cerca de 2.892 m)|Pico da Bandeira, entre MG e ES/Pico das Agulhas Negras, entre RJ e MG/Pedra da Mina, entre SP e MG/Pico do Itacolomi, em MG
+3|Bíblia|Quem era o governador da Síria quando houve o recenseamento do nascimento de Jesus?|Quirino (Lucas 2:2)|Quirino/Pilatos/Félix/Festo
+3|Geografia|Qual cidade mineira guarda os 12 profetas esculpidos por Aleijadinho?|Congonhas|Congonhas/Ouro Preto/Tiradentes/Sabará
+3|Bíblia|Quem era o imperador romano quando Jesus nasceu?|César Augusto (Lucas 2:1)|César Augusto/Nero/Tibério/Cláudio
+3|Geografia|Em qual serra mineira nasce o Rio São Francisco?|Serra da Canastra|Serra da Canastra/Serra do Espinhaço/Serra da Mantiqueira/Serra do Cipó
+3|Bíblia|Quantos anos Jesus tinha quando começou o seu ministério?|Cerca de 30 anos (Lucas 3:23)|Cerca de 30/Cerca de 12/Cerca de 20/Cerca de 40
+3|Geografia|Qual é a segunda cidade mais populosa de Minas Gerais?|Uberlândia|Uberlândia/Contagem/Juiz de Fora/Montes Claros
+3|Bíblia|Quais dois idosos reconheceram o menino Jesus como o Salvador, no templo?|Simeão e Ana (Lucas 2:25-38)|Simeão e Ana/Zacarias e Isabel/Áquila e Priscila/Marta e Lázaro
+3|Geografia|Qual cidade foi capital do Brasil antes de Brasília?|Rio de Janeiro (de 1763 a 1960)|Rio de Janeiro/Salvador/São Paulo/Ouro Preto
+3|Bíblia|Isaías 9:6 dá nomes ao Menino que nos nasceu. Diga pelo menos dois.|Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz (Isaías 9:6)|Maravilhoso Conselheiro e Príncipe da Paz/Bom Pastor e Pão da Vida/Cordeiro de Deus e Luz do Mundo/Filho de Davi e Rei dos Judeus
+3|Geografia|Quantos municípios tem Minas Gerais?|853, o estado com mais municípios do Brasil|853/645/417/399
+3|Bíblia|De qual tribo de Israel veio Jesus?|Da tribo de Judá (Hebreus 7:14; Apocalipse 5:5)|Judá/Levi/Benjamim/Dã
+3|Geografia|O Rio Doce nasce em Minas Gerais. Em qual estado ele deságua no mar?|Espírito Santo (em Linhares)|Espírito Santo/Bahia/Rio de Janeiro/São Paulo
+3|Bíblia|Em Ezequiel 37, o que representavam as duas varas que o profeta uniu em sua mão?|Judá e José (Efraim), unidos num só reino sob um só rei (Ezequiel 37:16-22)|Judá e José (Efraim)/Levi e Benjamim/Caim e Abel/Egito e Babilônia
+3|Bíblia|Quais foram os dois filhos de José do Egito que deram nome a tribos de Israel?|Manassés e Efraim (Gênesis 41:50-52)|Manassés e Efraim/Jacó e Esaú/Rúben e Simeão/Perez e Zerá
+3|Bíblia|Qual sumo sacerdote disse que convinha que um só homem morresse pelo povo?|Caifás (João 11:49-51)|Caifás/Anás/Arão/Eli
+3|Bíblia|Em qual cidade os discípulos foram chamados de cristãos pela primeira vez?|Antioquia (Atos 11:26)|Antioquia/Jerusalém/Roma/Corinto
+3|Bíblia|Qual era o nome do pai de João Batista?|Zacarias (Lucas 1:13)|Zacarias/José/Simeão/Eli
+3|Bíblia|Segundo Isaías 7:14, qual seria o nome do filho da virgem, que quer dizer "Deus conosco"?|Emanuel (Isaías 7:14; Mateus 1:23)|Emanuel/Isaías/Samuel/Messias
+3|Bíblia|Na genealogia de Mateus 1, quantas gerações há de Abraão até Cristo?|42 gerações: 14 + 14 + 14 (Mateus 1:17)|42/12/40/70
+3|Bíblia|O que Deus respondeu a Moisés na sarça quando ele perguntou o seu nome?|EU SOU O QUE SOU (Êxodo 3:14)|EU SOU O QUE SOU/EU SOU O BOM PASTOR/EU SOU O ALFA E O ÔMEGA/EU SOU O REI DOS REIS
+3|Bíblia|Qual mulher moabita, bisavó do rei Davi, aparece na genealogia de Jesus?|Rute (Rute 4:13-17; Mateus 1:5)|Rute/Ester/Raabe/Noemi
+3|Geografia|Qual conjunto de Belo Horizonte, projetado por Oscar Niemeyer, é Patrimônio Mundial da UNESCO?|Conjunto Moderno da Pampulha (desde 2016)|Conjunto Moderno da Pampulha/Praça da Liberdade/Mercado Central/Cidade Administrativa
+3|Geografia|Qual foi a primeira cidade do Brasil declarada Patrimônio Mundial pela UNESCO?|Ouro Preto (em 1980)|Ouro Preto/Olinda/Salvador/Brasília
+3|Geografia|Em qual cidade mineira fica o Instituto Inhotim, um dos maiores museus a céu aberto do mundo?|Brumadinho|Brumadinho/Nova Lima/Ouro Preto/Betim
+3|Geografia|Qual vale do nordeste de Minas é famoso pelo artesanato em barro e leva o nome de um rio?|Vale do Jequitinhonha|Vale do Jequitinhonha/Vale do Aço/Vale do Mucuri/Vale do Rio Doce
+3|Geografia|Qual é o nome do fóssil humano, um dos mais antigos das Américas, achado na região de Lagoa Santa (MG)?|Luzia|Luzia/Lucy/Zuzu/Iracema
+3|Geografia|Qual é a única capital da Região Sudeste que fica numa ilha?|Vitória (ES)|Vitória/Rio de Janeiro/São Paulo/Belo Horizonte
+3|Atualidades|Qual filme brasileiro ganhou o Oscar de Melhor Filme Internacional em 2025?|Ainda Estou Aqui|Ainda Estou Aqui/Central do Brasil/Cidade de Deus/O Auto da Compadecida
+4|Bíblia|Quem foi o pai de Matusalém?|Enoque (Gênesis 5:21)|Enoque/Noé/Lameque/Sete
+4|Bíblia|Qual era o nome do servo que teve a orelha cortada por Pedro?|Malco (João 18:10)|Malco/Barrabás/Cornélio/Demétrio
+4|Bíblia|Quem foi escolhido para ocupar o lugar de Judas entre os apóstolos?|Matias (Atos 1:26)|Matias/Barnabé/Silas/Timóteo
+4|Bíblia|Em qual ilha João estava quando recebeu a revelação do Apocalipse?|Patmos (Apocalipse 1:9)|Patmos/Creta/Malta/Chipre
+4|Bíblia|Qual juiz de Israel era canhoto?|Eúde (Juízes 3:15)|Eúde/Gideão/Sansão/Jefté
+4|Bíblia|Qual rei recebeu mais 15 anos de vida depois de orar?|Ezequias (2 Reis 20:5-6)|Ezequias/Josias/Acabe/Salomão
+4|Bíblia|Qual rei viu uma mão escrever na parede durante um banquete?|Belsazar (Daniel 5:1-5)|Belsazar/Dario/Ciro/Nabucodonosor
+4|Bíblia|Qual profetisa foi juíza de Israel?|Débora (Juízes 4:4)|Débora/Miriã/Ester/Hulda
+4|Geografia|Qual é o ponto mais alto do Brasil?|Pico da Neblina, no Amazonas|Pico da Neblina/Pico da Bandeira/Monte Roraima/Pico 31 de Março
+4|Geografia|Quais são os dois países da América do Sul que não fazem fronteira com o Brasil?|Chile e Equador|Chile e Equador/Uruguai e Paraguai/Peru e Colômbia/Suriname e Guiana
+4|Geografia|Qual é o lago mais profundo do mundo?|Lago Baikal, na Rússia|Lago Baikal/Lago Titicaca/Lago Vitória/Mar Cáspio
+4|Geografia|Qual é a capital brasileira mais ao norte?|Boa Vista, em Roraima|Boa Vista/Macapá/Manaus/Belém
+4|Geografia|Qual estreito separa a Ásia da América do Norte?|Estreito de Bering|Estreito de Bering/Estreito de Gibraltar/Estreito de Magalhães/Estreito de Ormuz
+4|Geografia|Em qual oceano fica a Fossa das Marianas, o ponto mais fundo dos mares?|Oceano Pacífico|Pacífico/Atlântico/Índico/Ártico
+3|Geografia|Qual é o menor estado do Brasil em área?|Sergipe|Sergipe/Alagoas/Rio de Janeiro/Espírito Santo
+1|Ciências|Qual planeta é conhecido como Planeta Vermelho?|Marte|Marte/Vênus/Júpiter/Saturno
+1|Ciências|Qual é o maior órgão do corpo humano?|A pele|A pele/O fígado/O coração/O pulmão
+1|Ciências|Quantas patas tem uma aranha?|8|8/6/10/4
+1|Ciências|Qual é a estrela mais próxima da Terra?|O Sol|O Sol/Sirius/Alfa Centauri/Betelgeuse
+2|Ciências|Qual gás as plantas retiram do ar para fazer a fotossíntese?|Gás carbônico (CO2)|Gás carbônico/Oxigênio/Nitrogênio/Hélio
+2|Ciências|Qual é o maior planeta do Sistema Solar?|Júpiter|Júpiter/Saturno/Netuno/Terra
+2|Ciências|Qual é o maior animal do mundo?|A baleia-azul|Baleia-azul/Elefante-africano/Girafa/Tubarão-branco
+2|Ciências|Qual é o maior osso do corpo humano?|O fêmur, na coxa|Fêmur/Tíbia/Úmero/Costela
+2|Ciências|Qual cientista criou a teoria da relatividade?|Albert Einstein|Albert Einstein/Isaac Newton/Galileu Galilei/Charles Darwin
+3|Ciências|Qual é o símbolo químico do ouro?|Au|Au/Ag/Ou/Fe
+3|Ciências|Quantos ossos tem, em geral, o corpo de um adulto?|206|206/106/306/412
+3|Ciências|Qual é o elemento químico mais abundante do universo?|Hidrogênio|Hidrogênio/Oxigênio/Carbono/Ferro
+3|Ciências|Qual órgão do corpo produz a insulina?|O pâncreas|Pâncreas/Fígado/Rim/Baço
+4|Ciências|Qual partícula foi detectada em 2012 no acelerador LHC?|O bóson de Higgs|Bóson de Higgs/Elétron/Nêutron/Fóton
+4|Ciências|Em qual camada da atmosfera fica a maior parte do ozônio?|Na estratosfera|Estratosfera/Troposfera/Mesosfera/Termosfera
+4|Ciências|Qual elemento químico tem o símbolo W?|Tungstênio|Tungstênio/Titânio/Vanádio/Zinco
+4|Ciências|Qual é o menor osso do corpo humano, e onde ele fica?|O estribo, no ouvido|Estribo, no ouvido/Falange, no dedo/Patela, no joelho/Nasal, no nariz
+1|História|Em que ano os portugueses chegaram ao Brasil?|1500|1500/1492/1822/1600
+1|História|Quem comandava a esquadra portuguesa que chegou ao Brasil?|Pedro Álvares Cabral|Pedro Álvares Cabral/Vasco da Gama/Cristóvão Colombo/Bartolomeu Dias
+1|História|Em que dia se comemora a Independência do Brasil?|7 de setembro|7 de setembro/15 de novembro/21 de abril/12 de outubro
+1|História|Qual povo antigo construiu as pirâmides de Gizé?|Os egípcios|Os egípcios/Os romanos/Os gregos/Os maias
+2|História|Quem proclamou a Independência do Brasil?|Dom Pedro I|Dom Pedro I/Dom Pedro II/Dom João VI/Tiradentes
+2|História|Quem assinou a Lei Áurea, em 1888?|Princesa Isabel|Princesa Isabel/Dom Pedro II/Princesa Leopoldina/Joaquim Nabuco
+2|História|Quem foi o primeiro ser humano a pisar na Lua?|Neil Armstrong|Neil Armstrong/Yuri Gagarin/Buzz Aldrin/Marcos Pontes
+2|História|Qual foi a primeira capital do Brasil?|Salvador|Salvador/Rio de Janeiro/Brasília/Olinda
+2|História|Qual muro, símbolo da divisão da Alemanha, caiu em 1989?|O Muro de Berlim|Muro de Berlim/Muralha da China/Muro das Lamentações/Muralha de Adriano
+3|História|Quem foi o primeiro presidente do Brasil?|Marechal Deodoro da Fonseca|Deodoro da Fonseca/Floriano Peixoto/Prudente de Morais/Getúlio Vargas
+3|História|Em que ano foi proclamada a República no Brasil?|1889|1889/1822/1888/1930
+3|História|Em que ano terminou a Segunda Guerra Mundial?|1945|1945/1918/1939/1950
+3|História|Quem escreveu a carta ao rei de Portugal contando a chegada ao Brasil?|Pero Vaz de Caminha|Pero Vaz de Caminha/Fernão de Magalhães/Luís de Camões/José de Anchieta
+3|História|Qual tratado de 1494 dividiu as novas terras entre Portugal e Espanha?|Tratado de Tordesilhas|Tratado de Tordesilhas/Tratado de Madri/Tratado de Versalhes/Tratado de Petrópolis
+4|História|Em qual batalha Napoleão foi derrotado de vez, em 1815?|Batalha de Waterloo|Waterloo/Austerlitz/Trafalgar/Verdun
+4|História|Qual imperador romano é ligado ao Édito de Milão, que deu liberdade aos cristãos em 313?|Constantino (junto com Licínio)|Constantino/Nero/Trajano/Diocleciano
+4|História|Qual rei inglês aceitou a Magna Carta, em 1215?|João, conhecido como João Sem Terra|João Sem Terra/Ricardo Coração de Leão/Henrique VIII/Eduardo I
+4|História|Em que ano Constantinopla caiu nas mãos dos turcos otomanos?|1453|1453/1066/1492/1517
+1|Esportes|Quantos jogadores cada time de futebol tem em campo?|11|11/10/9/12
+1|Esportes|Qual jogador é chamado de Rei do Futebol?|Pelé|Pelé/Garrincha/Zico/Maradona
+1|Esportes|Em qual esporte se marca ponto acertando a bola numa cesta alta?|Basquete|Basquete/Vôlei/Handebol/Tênis
+1|Esportes|De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?|4 anos|4 anos/2 anos/3 anos/5 anos
+2|Esportes|Quantos anéis tem o símbolo olímpico?|5|5/4/6/7
+2|Esportes|Quantos jogadores de cada time ficam em quadra no vôlei?|6|6/5/7/11
+2|Esportes|Qual piloto brasileiro foi campeão da Fórmula 1 em 1988, 1990 e 1991?|Ayrton Senna|Ayrton Senna/Nelson Piquet/Emerson Fittipaldi/Rubens Barrichello
+2|Esportes|Qual cidade sediou os Jogos Olímpicos de 2016?|Rio de Janeiro|Rio de Janeiro/Londres/Tóquio/São Paulo
+2|Esportes|Em que ano a Seleção Brasileira masculina conquistou o pentacampeonato mundial?|2002|2002/1994/1998/2006
+3|Esportes|Quantos quilômetros tem uma maratona?|42,195 km|42,195 km/21,097 km/50 km/30,5 km
+3|Esportes|Qual país ganhou a primeira Copa do Mundo, em 1930?|Uruguai|Uruguai/Brasil/Itália/Argentina
+3|Esportes|Qual ginasta brasileira ganhou o ouro no solo em Paris 2024?|Rebeca Andrade|Rebeca Andrade/Daiane dos Santos/Flávia Saraiva/Jade Barbosa
+3|Esportes|Qual tenista brasileiro venceu Roland Garros três vezes?|Gustavo Kuerten, o Guga|Gustavo Kuerten/Thomaz Bellucci/Fernando Meligeni/João Fonseca
+4|Esportes|Em que cidade aconteceram os primeiros Jogos Olímpicos modernos, em 1896?|Atenas|Atenas/Paris/Londres/Roma
+4|Esportes|Quem ganhou a primeira medalha de ouro olímpica do Brasil, em 1920?|Guilherme Paraense, no tiro|Guilherme Paraense/Adhemar Ferreira da Silva/João do Pulo/Joaquim Cruz
+4|Esportes|Qual jogador fez 13 gols numa única Copa do Mundo, em 1958?|Just Fontaine, da França|Just Fontaine/Pelé/Gerd Müller/Ronaldo
+4|Esportes|Qual brasileiro foi bicampeão olímpico do salto triplo em 1952 e 1956?|Adhemar Ferreira da Silva|Adhemar Ferreira da Silva/João do Pulo/Nelson Prudêncio/Joaquim Cruz
+1|Arte e cultura|Quem criou a Turma da Mônica?|Mauricio de Sousa|Mauricio de Sousa/Ziraldo/Monteiro Lobato/Walt Disney
+1|Arte e cultura|Quantas cordas tem um violão comum?|6|6/4/5/12
+1|Arte e cultura|Qual personagem da Turma da Mônica adora melancia?|Magali|Magali/Mônica/Cebolinha/Cascão
+1|Arte e cultura|Qual festa brasileira tem quadrilha, fogueira e comidas de milho?|Festa junina|Festa junina/Carnaval/Páscoa/Folia de Reis
+2|Arte e cultura|Quem pintou a Mona Lisa?|Leonardo da Vinci|Leonardo da Vinci/Michelangelo/Rafael/Van Gogh
+2|Arte e cultura|Quem escreveu as histórias do Sítio do Picapau Amarelo?|Monteiro Lobato|Monteiro Lobato/Ziraldo/Ruth Rocha/Machado de Assis
+2|Arte e cultura|Qual cantor é chamado de Rei do Baião?|Luiz Gonzaga|Luiz Gonzaga/Dominguinhos/Jackson do Pandeiro/Alceu Valença
+2|Arte e cultura|Quem escreveu Dom Casmurro?|Machado de Assis|Machado de Assis/José de Alencar/Eça de Queirós/Jorge Amado
+3|Arte e cultura|Quem pintou o quadro Abaporu?|Tarsila do Amaral|Tarsila do Amaral/Anita Malfatti/Candido Portinari/Di Cavalcanti
+3|Arte e cultura|Qual escritor mineiro escreveu Grande Sertão: Veredas?|João Guimarães Rosa|João Guimarães Rosa/Carlos Drummond de Andrade/Fernando Sabino/Euclides da Cunha
+3|Arte e cultura|Quem pintou o teto da Capela Sistina?|Michelangelo|Michelangelo/Leonardo da Vinci/Botticelli/Caravaggio
+3|Arte e cultura|Quem escreveu Vidas Secas?|Graciliano Ramos|Graciliano Ramos/Jorge Amado/Rachel de Queiroz/José Lins do Rego
+4|Arte e cultura|Qual compositor brasileiro criou as Bachianas Brasileiras?|Heitor Villa-Lobos|Heitor Villa-Lobos/Carlos Gomes/Tom Jobim/Ernesto Nazareth
+4|Arte e cultura|Quem escreveu A Divina Comédia?|Dante Alighieri|Dante Alighieri/Boccaccio/Petrarca/Maquiavel
+4|Arte e cultura|Qual pintor brasileiro fez os painéis Guerra e Paz, na sede da ONU?|Candido Portinari|Candido Portinari/Di Cavalcanti/Alfredo Volpi/Tarsila do Amaral
+4|Arte e cultura|Qual ópera de Carlos Gomes se baseia num romance de José de Alencar?|O Guarani|O Guarani/Iracema/Aida/Fosca
+1|Português|Quantas letras tem o nosso alfabeto?|26|26/23/24/28
+1|Português|Qual é o plural de pão?|Pães|Pães/Pãos/Pões/Pãeses
+1|Português|Qual é o feminino de ator?|Atriz|Atriz/Atora/Atoresa/Atriza
+1|Português|Complete o ditado: Água mole em pedra dura...|Tanto bate até que fura|Tanto bate até que fura/Um dia vira areia/Molha mas não quebra/Faz barulho a noite inteira
+2|Português|Complete o ditado: De grão em grão...|A galinha enche o papo|A galinha enche o papo/O celeiro fica cheio/O galo canta mais cedo/A espiga fica vazia
+2|Português|Qual é o coletivo de abelhas?|Enxame|Enxame/Cardume/Alcateia/Matilha
+2|Português|Qual é o plural de cidadão?|Cidadãos|Cidadãos/Cidadões/Cidadães/Cidadans
+2|Português|Mas ou mais? Eu queria ir, ... choveu.|Mas|Mas/Mais/Más/Mais que
+3|Português|Qual é o coletivo de lobos?|Alcateia|Alcateia/Cáfila/Manada/Vara
+3|Português|Qual é o plural de guarda-chuva?|Guarda-chuvas|Guarda-chuvas/Guardas-chuva/Guardas-chuvas/Guarda-chuva
+3|Português|Como se chama a palavra com a sílaba forte na antepenúltima sílaba?|Proparoxítona|Proparoxítona/Paroxítona/Oxítona/Monossílaba
+3|Português|Qual figura de linguagem aparece em "chorei rios de lágrimas"?|Hipérbole (exagero)|Hipérbole/Metonímia/Ironia/Eufemismo
+4|Português|Qual é o superlativo erudito de pobre?|Paupérrimo|Paupérrimo/Pobrérrimo/Pobríssimo/Paupíssimo
+4|Português|Qual é o coletivo de borboletas?|Panapaná|Panapaná/Enxame/Cardume/Cáfila
+4|Português|Como se chama a palavra que se lê igual de trás para a frente?|Palíndromo|Palíndromo/Sinônimo/Anagrama/Homônimo
+4|Português|Qual é o feminino de cavaleiro?|Amazona|Amazona/Cavalheira/Cavala/Dama
+1|Casais|Em que data se comemora o Dia dos Namorados no Brasil?|12 de junho|12 de junho/14 de fevereiro/8 de março/25 de dezembro
+1|Casais|Qual foi o primeiro casal da Bíblia?|Adão e Eva|Adão e Eva/Abraão e Sara/Isaque e Rebeca/José e Maria
+1|Casais|No Brasil, em qual mão se costuma usar a aliança de casamento?|Na mão esquerda|Na esquerda/Na direita/Em qualquer uma/Nas duas
+1|Casais|Em qual cidade fica a Torre Eiffel, cartão-postal dos apaixonados?|Paris|Paris/Roma/Veneza/Lisboa
+2|Casais|Qual casal de Shakespeare era das famílias rivais Montéquio e Capuleto?|Romeu e Julieta|Romeu e Julieta/Tristão e Isolda/Hamlet e Ofélia/Otelo e Desdêmona
+2|Casais|Quantos anos de casamento se comemoram nas bodas de prata?|25 anos|25 anos/10 anos/30 anos/50 anos
+2|Casais|Quantos anos de casamento se comemoram nas bodas de ouro?|50 anos|50 anos/25 anos/60 anos/75 anos
+2|Casais|Por amor a quem Jacó trabalhou 14 anos para Labão?|Raquel (Gênesis 29:18-30)|Raquel/Lia/Rebeca/Sara
+3|Casais|Qual capítulo da Bíblia diz que o amor é paciente e bondoso?|1 Coríntios 13|1 Coríntios 13/Salmo 23/João 3/Romanos 8
+3|Casais|Quantos anos de casamento se comemoram nas bodas de diamante?|60 anos|60 anos/40 anos/50 anos/70 anos
+3|Casais|Qual monumento da Índia foi construído por um imperador em memória da esposa?|Taj Mahal|Taj Mahal/Templo Dourado/Angkor Wat/Forte Vermelho
+3|Casais|Em qual cidade italiana se passa a história de Romeu e Julieta?|Verona|Verona/Veneza/Florença/Roma
+4|Casais|Quantos anos de casamento se comemoram nas bodas de pérola?|30 anos|30 anos/15 anos/20 anos/35 anos
+4|Casais|Qual casal fabricava tendas e trabalhou com o apóstolo Paulo?|Áquila e Priscila (Atos 18:2-3)|Áquila e Priscila/Ananias e Safira/Simeão e Ana/Zacarias e Isabel
+4|Casais|Qual imperador mandou construir o Taj Mahal?|Shah Jahan|Shah Jahan/Akbar/Gengis Khan/Aurangzeb
+4|Casais|Quem se casou com Rute e foi bisavô do rei Davi?|Boaz (Rute 4:13-17)|Boaz/Obede/Jessé/Elimeleque
+1|Conhecimentos gerais|Quantos dias tem um ano bissexto?|366|366/365/364/360
+1|Conhecimentos gerais|Quantos minutos tem uma hora e meia?|90|90/80/100/75
+1|Conhecimentos gerais|Quais são as cores da bandeira do Brasil?|Verde, amarelo, azul e branco|Verde, amarelo, azul e branco/Verde, vermelho e branco/Azul, amarelo e vermelho/Verde, amarelo e preto
+1|Conhecimentos gerais|Qual animal é chamado de rei da selva?|O leão|O leão/O tigre/O elefante/O gorila
+2|Conhecimentos gerais|Quantos lados tem um hexágono?|6|6/5/7/8
+2|Conhecimentos gerais|Quantos segundos tem uma hora?|3.600|3.600/360/6.000/1.440
+2|Conhecimentos gerais|Qual é a capital da Argentina?|Buenos Aires|Buenos Aires/Córdoba/Montevidéu/Santiago
+2|Conhecimentos gerais|Qual é a moeda do Japão?|Iene|Iene/Yuan/Won/Dólar
+3|Conhecimentos gerais|Qual é a capital da Austrália?|Camberra|Camberra/Sydney/Melbourne/Perth
+3|Conhecimentos gerais|Qual é o menor país do mundo?|Vaticano|Vaticano/Mônaco/San Marino/Malta
+3|Conhecimentos gerais|Quantas estrelas tem a bandeira do Brasil?|27|27/26/21/23
+3|Conhecimentos gerais|Quanto vale o número romano XC?|90|90/110/40/60
+4|Conhecimentos gerais|Qual frase em latim está na bandeira de Minas Gerais, e o que ela quer dizer?|Libertas quae sera tamen: liberdade, ainda que tardia|Libertas quae sera tamen/Ordem e Progresso/Carpe diem/Non ducor, duco
+4|Conhecimentos gerais|Qual é a capital do Cazaquistão?|Astana|Astana/Almaty/Tashkent/Baku
+4|Conhecimentos gerais|Qual país tem o maior número de línguas faladas?|Papua-Nova Guiné|Papua-Nova Guiné/Índia/China/Brasil
+4|Conhecimentos gerais|Qual é o primeiro número primo depois de 89?|97|97/91/93/95
+1|Bíblia: Antigo Testamento|Quem foi a primeira mulher criada por Deus?|Eva (Gênesis 3:20)|Eva/Sara/Maria/Rute
+1|Bíblia: Antigo Testamento|Em qual jardim Adão e Eva viviam?|Éden (Gênesis 2:15)|Éden/Getsêmani/Babel/Canaã
+1|Bíblia: Antigo Testamento|Qual animal enganou Eva no jardim?|A serpente (Gênesis 3:1-4)|A serpente/O leão/A raposa/O lobo
+1|Bíblia: Antigo Testamento|O que Deus colocou no céu como sinal da aliança com Noé?|O arco-íris (Gênesis 9:13)|O arco-íris/Uma estrela/A lua cheia/Uma nuvem de fogo
+1|Bíblia: Antigo Testamento|Quem ganhou do pai uma túnica colorida?|José (Gênesis 37:3)|José/Benjamim/Davi/Isaque
+1|Bíblia: Antigo Testamento|Qual mar Deus abriu para o povo de Israel passar?|Mar Vermelho (Êxodo 14:21-22)|Mar Vermelho/Mar da Galileia/Mar Morto/Mar Mediterrâneo
+1|Bíblia: Antigo Testamento|Quantos mandamentos Deus deu a Moisés no monte Sinai?|10 (Êxodo 34:28)|10/7/12/40
+1|Bíblia: Antigo Testamento|O que Deus mandou do céu para alimentar Israel no deserto?|Maná (Êxodo 16:14-15)|Maná/Mel/Trigo/Uvas
+1|Bíblia: Antigo Testamento|Qual homem muito forte perdeu a força quando cortaram seu cabelo?|Sansão (Juízes 16:17-19)|Sansão/Golias/Saul/Gideão
+1|Bíblia: Antigo Testamento|Com o que Davi derrubou Golias?|Uma funda e uma pedra (1 Samuel 17:49-50)|Uma funda e uma pedra/Uma espada/Um arco e flecha/Uma lança
+1|Bíblia: Antigo Testamento|Qual rei pediu sabedoria a Deus?|Salomão (1 Reis 3:9-12)|Salomão/Saul/Acabe/Herodes
+1|Bíblia: Antigo Testamento|Em que Deus transformou a mulher de Ló?|Estátua de sal (Gênesis 19:26)|Estátua de sal/Pedra/Areia/Árvore
+1|Bíblia: Antigo Testamento|Quem foi o irmão de Moisés que falou com ele diante do faraó?|Arão (Êxodo 4:14-16)|Arão/Josué/Calebe/Hur
+1|Bíblia: Antigo Testamento|Qual salmo começa com "O Senhor é o meu pastor"?|Salmo 23|Salmo 23/Salmo 1/Salmo 91/Salmo 119
+1|Bíblia: Antigo Testamento|Quem matou o irmão Abel?|Caim (Gênesis 4:8)|Caim/Sete/Esaú/Cam
+1|Bíblia: Antigo Testamento|O que caiu quando o povo rodeou a cidade de Jericó?|As muralhas (Josué 6:20)|As muralhas/As estrelas/As torres do templo/As árvores
+1|Bíblia: Antigo Testamento|Que bebê foi colocado num cesto no rio Nilo?|Moisés (Êxodo 2:3)|Moisés/Samuel/José/Isaque
+1|Bíblia: Antigo Testamento|Qual rainha arriscou a vida para salvar o seu povo na Pérsia?|Ester (Ester 4:16)|Ester/Jezabel/A rainha de Sabá/Vasti
+2|Bíblia: Antigo Testamento|Quem foi o pai de Isaque?|Abraão (Gênesis 21:3)|Abraão/Jacó/Noé/Ló
+2|Bíblia: Antigo Testamento|Quem vendeu o direito de primogenitura por um prato de lentilhas?|Esaú (Gênesis 25:33-34)|Esaú/Jacó/Rúben/Ismael
+2|Bíblia: Antigo Testamento|Quantos filhos homens teve Jacó?|12 (Gênesis 35:22)|12/7/10/14
+2|Bíblia: Antigo Testamento|Que nome Deus deu a Jacó depois da luta em Peniel?|Israel (Gênesis 32:28)|Israel/Judá/Efraim/Abraão
+2|Bíblia: Antigo Testamento|Quantas pragas Deus enviou sobre o Egito?|10 (Êxodo 7 a 12)|10/7/9/12
+2|Bíblia: Antigo Testamento|Qual foi a primeira praga do Egito?|A água virou sangue (Êxodo 7:20)|A água virou sangue/Rãs/Gafanhotos/Trevas
+2|Bíblia: Antigo Testamento|Quem liderou Israel depois da morte de Moisés?|Josué (Josué 1:1-2)|Josué/Calebe/Arão/Gideão
+2|Bíblia: Antigo Testamento|Quem foi o primeiro rei de Israel?|Saul (1 Samuel 10:1, 24)|Saul/Davi/Salomão/Samuel
+2|Bíblia: Antigo Testamento|Qual profeta ungiu Davi como rei?|Samuel (1 Samuel 16:13)|Samuel/Natã/Elias/Isaías
+2|Bíblia: Antigo Testamento|Quem foi o grande amigo de Davi, filho do rei Saul?|Jônatas (1 Samuel 18:1)|Jônatas/Absalão/Joabe/Abner
+2|Bíblia: Antigo Testamento|Quem construiu o primeiro templo em Jerusalém?|Salomão (1 Reis 6:1)|Salomão/Davi/Herodes/Josias
+2|Bíblia: Antigo Testamento|Qual profeta subiu ao céu num redemoinho?|Elias (2 Reis 2:11)|Elias/Eliseu/Jeremias/Moisés
+2|Bíblia: Antigo Testamento|Quem foi o sucessor do profeta Elias?|Eliseu (2 Reis 2:9-15)|Eliseu/Isaías/Amós/Natã
+2|Bíblia: Antigo Testamento|Que aves levavam pão e carne para Elias?|Corvos (1 Reis 17:6)|Corvos/Pombas/Águias/Pardais
+2|Bíblia: Antigo Testamento|Para qual cidade Deus mandou Jonas pregar?|Nínive (Jonas 1:2)|Nínive/Társis/Babilônia/Jope
+2|Bíblia: Antigo Testamento|Quantos amigos de Daniel foram lançados na fornalha?|3 (Daniel 3:19-23)|3/2/4/7
+2|Bíblia: Antigo Testamento|Qual mulher escondeu os espias em Jericó?|Raabe (Josué 2:1-4)|Raabe/Rute/Débora/Dalila
+2|Bíblia: Antigo Testamento|Quem foi a sogra de Rute?|Noemi (Rute 1:4-6)|Noemi/Orfa/Ana/Lia
+2|Bíblia: Antigo Testamento|Qual homem perdeu tudo, mas não deixou de confiar em Deus?|Jó (Jó 1:20-22)|Jó/Ló/Joel/Esdras
+2|Bíblia: Antigo Testamento|Quem foi a mãe do profeta Samuel?|Ana (1 Samuel 1:20)|Ana/Penina/Isabel/Sara
+2|Bíblia: Antigo Testamento|Quem fez cair a força de Sansão, contando o segredo aos filisteus?|Dalila (Juízes 16:18)|Dalila/Jezabel/Mical/Jael
+2|Bíblia: Antigo Testamento|Qual foi o filho que Deus prometeu a Abraão e Sara?|Isaque (Gênesis 17:19)|Isaque/Ismael/Jacó/Esaú
+2|Bíblia: Antigo Testamento|O que Moisés viu queimar sem se consumir?|Uma sarça (Êxodo 3:2)|Uma sarça/Um altar/Uma oliveira/Uma tenda
+2|Bíblia: Antigo Testamento|Qual livro da Bíblia tem 150 capítulos?|Salmos|Salmos/Provérbios/Isaías/Gênesis
+2|Bíblia: Antigo Testamento|Quem interpretou os sonhos do faraó sobre vacas gordas e magras?|José (Gênesis 41:25-27)|José/Daniel/Moisés/Samuel
+2|Bíblia: Antigo Testamento|Quantos anos Israel andou pelo deserto?|40 (Números 14:33-34)|40/7/20/70
+2|Bíblia: Antigo Testamento|Complete Provérbios 3:5: "Confia no Senhor de todo o teu..."|Coração|Coração/Pensamento/Caminho/Tesouro
+2|Bíblia: Antigo Testamento|Quem foi o filho mais novo de Jacó?|Benjamim (Gênesis 35:18)|Benjamim/José/Judá/Dã
+2|Bíblia: Antigo Testamento|Em qual monte Moisés recebeu a Lei?|Sinai (Êxodo 19:20)|Sinai/Carmelo/Moriá/Hermom
+2|Bíblia: Antigo Testamento|Qual torre foi abandonada quando Deus confundiu as línguas?|Torre de Babel (Gênesis 11:7-9)|Torre de Babel/Torre de Siloé/Torre de Davi/Torre de Siquém
+3|Bíblia: Antigo Testamento|Como se chamava o pai de Abraão?|Terá (Gênesis 11:27)|Terá/Naor/Harã/Lameque
+3|Bíblia: Antigo Testamento|De qual cidade dos caldeus Abraão saiu?|Ur (Gênesis 11:31)|Ur/Nínive/Damasco/Hebrom
+3|Bíblia: Antigo Testamento|Quais eram os três filhos de Noé?|Sem, Cam e Jafé (Gênesis 9:18)|Sem, Cam e Jafé/Caim, Abel e Sete/Hofni, Fineias e Eli/Gérson, Coate e Merari
+3|Bíblia: Antigo Testamento|Em qual monte Abraão foi oferecer Isaque?|Moriá (Gênesis 22:2)|Moriá/Sinai/Horebe/Gerizim
+3|Bíblia: Antigo Testamento|Quem era a serva egípcia de Sara, mãe de Ismael?|Agar (Gênesis 16:1, 15)|Agar/Zilpa/Bila/Quetura
+3|Bíblia: Antigo Testamento|Para qual oficial egípcio José trabalhou como escravo?|Potifar (Gênesis 39:1)|Potifar/Putífera/Amenemés/Naamã
+3|Bíblia: Antigo Testamento|Como se chamava a irmã de Moisés e Arão?|Miriã (Êxodo 15:20)|Miriã/Zípora/Joquebede/Diná
+3|Bíblia: Antigo Testamento|Quem foi o sogro de Moisés?|Jetro (Êxodo 3:1)|Jetro/Labão/Balaão/Eli
+3|Bíblia: Antigo Testamento|Quais dois espias confiaram que Deus daria a terra a Israel?|Josué e Calebe (Números 14:6-9)|Josué e Calebe/Moisés e Arão/Eldade e Medade/Nadabe e Abiú
+3|Bíblia: Antigo Testamento|Com quantos homens Gideão venceu os midianitas?|300 (Juízes 7:7)|300/100/1.000/3.000
+3|Bíblia: Antigo Testamento|Quem falou com Balaão no caminho, antes do anjo?|A jumenta (Números 22:28)|A jumenta/Um corvo/Uma serpente/Um leão
+3|Bíblia: Antigo Testamento|Quem matou Sísera com uma estaca de tenda?|Jael (Juízes 4:21)|Jael/Débora/Dalila/Atalia
+3|Bíblia: Antigo Testamento|Qual sacerdote criou o menino Samuel no tabernáculo?|Eli (1 Samuel 3:1)|Eli/Zadoque/Aimeleque/Abiatar
+3|Bíblia: Antigo Testamento|Qual profeta repreendeu Davi com a história da cordeirinha?|Natã (2 Samuel 12:1-7)|Natã/Gade/Samuel/Aías
+3|Bíblia: Antigo Testamento|Qual filho de Davi se rebelou contra o pai?|Absalão (2 Samuel 15:10)|Absalão/Amnom/Salomão/Jônatas
+3|Bíblia: Antigo Testamento|Em qual monte Elias enfrentou os profetas de Baal?|Carmelo (1 Reis 18:19-20)|Carmelo/Sinai/Tabor/Sião
+3|Bíblia: Antigo Testamento|Qual general sírio foi curado da lepra no Jordão?|Naamã (2 Reis 5:1, 14)|Naamã/Hazael/Senaqueribe/Geazi
+3|Bíblia: Antigo Testamento|Quantas vezes Naamã mergulhou no rio Jordão?|7 (2 Reis 5:14)|7/3/10/12
+3|Bíblia: Antigo Testamento|Qual rei mandou construir uma estátua de ouro e exigiu adoração?|Nabucodonosor (Daniel 3:1-5)|Nabucodonosor/Dario/Ciro/Faraó
+3|Bíblia: Antigo Testamento|Quem reconstruiu os muros de Jerusalém?|Neemias (Neemias 2:17)|Neemias/Esdras/Zorobabel/Ageu
+3|Bíblia: Antigo Testamento|Quem queria destruir os judeus no livro de Ester?|Hamã (Ester 3:5-6)|Hamã/Mardoqueu/Assuero/Sambalate
+3|Bíblia: Antigo Testamento|Qual profeta viu um vale de ossos secos?|Ezequiel (Ezequiel 37:1-3)|Ezequiel/Jeremias/Daniel/Zacarias
+3|Bíblia: Antigo Testamento|Qual profeta é lembrado como autor de Lamentações?|Jeremias|Jeremias/Isaías/Oseias/Joel
+3|Bíblia: Antigo Testamento|O que Isaías disse que os que esperam no Senhor renovam?|As forças (Isaías 40:31)|As forças/As vestes/As promessas/As riquezas
+3|Bíblia: Antigo Testamento|Quem foi a esposa de Isaque?|Rebeca (Gênesis 24:67)|Rebeca/Raquel/Lia/Quetura
+3|Bíblia: Antigo Testamento|Em qual cidade Davi reinou antes de Jerusalém?|Hebrom (2 Samuel 5:5)|Hebrom/Belém/Siquém/Gibeá
+3|Bíblia: Antigo Testamento|Qual reino levou Judá para o cativeiro de 70 anos?|Babilônia (Jeremias 25:11)|Babilônia/Assíria/Egito/Pérsia
+3|Bíblia: Antigo Testamento|Quem disse "Fala, Senhor, porque o teu servo ouve"?|Samuel (1 Samuel 3:9-10)|Samuel/Davi/Isaías/Gideão
+3|Bíblia: Antigo Testamento|Qual profeta disse "Eis-me aqui, envia-me a mim"?|Isaías (Isaías 6:8)|Isaías/Jonas/Amós/Miqueias
+3|Bíblia: Antigo Testamento|Qual livro vem logo depois de Provérbios?|Eclesiastes|Eclesiastes/Cânticos/Isaías/Jó
+3|Bíblia: Antigo Testamento|Qual é o menor livro do Antigo Testamento?|Obadias|Obadias/Ageu/Naum/Rute
+3|Bíblia: Antigo Testamento|Quantos anos José tinha quando começou a governar o Egito?|30 (Gênesis 41:46)|30/17/25/40
+4|Bíblia: Antigo Testamento|Quem foi o rei de Salém que abençoou Abraão?|Melquisedeque (Gênesis 14:18-19)|Melquisedeque/Abimeleque/Quedorlaomer/Adonizedeque
+4|Bíblia: Antigo Testamento|Como se chamava a mãe de Moisés?|Joquebede (Êxodo 6:20)|Joquebede/Miriã/Zípora/Eliseba
+4|Bíblia: Antigo Testamento|Quem foram os artesãos escolhidos para fazer o tabernáculo?|Bezalel e Aoliabe (Êxodo 31:2-6)|Bezalel e Aoliabe/Hirão e Adonirão/Nadabe e Abiú/Eldade e Medade
+4|Bíblia: Antigo Testamento|Quem foi o avô de Davi?|Obede (Rute 4:17)|Obede/Jessé/Boaz/Salmom
+4|Bíblia: Antigo Testamento|Quem foi o pai de Davi?|Jessé (1 Samuel 16:1)|Jessé/Obede/Quis/Eliabe
+4|Bíblia: Antigo Testamento|Qual juiz fez um voto precipitado a respeito da filha?|Jefté (Juízes 11:30-31)|Jefté/Sansão/Otniel/Tola
+4|Bíblia: Antigo Testamento|Quem foi o primeiro juiz de Israel?|Otniel (Juízes 3:9)|Otniel/Gideão/Eúde/Sangar
+4|Bíblia: Antigo Testamento|Quantos anos levou a construção do templo de Salomão?|7 (1 Reis 6:38)|7/3/20/40
+4|Bíblia: Antigo Testamento|Quem foi o filho de Salomão que reinou quando o reino se dividiu?|Roboão (1 Reis 12:1-19)|Roboão/Jeroboão/Asa/Abias
+4|Bíblia: Antigo Testamento|Qual rei encontrou o Livro da Lei durante a reforma do templo?|Josias (2 Reis 22:8-11)|Josias/Ezequias/Manassés/Joás
+4|Bíblia: Antigo Testamento|Com que idade Joás começou a reinar em Judá?|7 anos (2 Reis 11:21)|7 anos/12 anos/16 anos/21 anos
+4|Bíblia: Antigo Testamento|Qual rei persa permitiu a volta dos judeus para reconstruir o templo?|Ciro (Esdras 1:1-3)|Ciro/Xerxes/Dario/Belsazar
+4|Bíblia: Antigo Testamento|Qual era o nome babilônico de Daniel?|Beltessazar (Daniel 1:7)|Beltessazar/Belsazar/Sadraque/Mesaque
+4|Bíblia: Antigo Testamento|Qual era o nome hebraico de Sadraque, amigo de Daniel?|Hananias (Daniel 1:7)|Hananias/Misael/Azarias/Joaquim
+4|Bíblia: Antigo Testamento|Qual profeta se casou com Gômer?|Oseias (Oseias 1:3)|Oseias/Amós/Joel/Habacuque
+4|Bíblia: Antigo Testamento|Qual profeta disse que era boiadeiro e colhia sicômoros?|Amós (Amós 7:14)|Amós/Oseias/Miqueias/Naum
+4|Bíblia: Antigo Testamento|Qual profeta escreveu "o justo viverá pela sua fé"?|Habacuque (Habacuque 2:4)|Habacuque/Sofonias/Ageu/Malaquias
+4|Bíblia: Antigo Testamento|Qual profeta anunciou que Deus derramaria o seu Espírito sobre toda a carne?|Joel (Joel 2:28)|Joel/Naum/Obadias/Ageu
+4|Bíblia: Antigo Testamento|Qual profeta disse que o Rei viria montado num jumentinho?|Zacarias (Zacarias 9:9)|Zacarias/Malaquias/Miqueias/Sofonias
+4|Bíblia: Antigo Testamento|Quem escreveu as palavras do capítulo 31 de Provérbios?|Rei Lemuel (Provérbios 31:1)|Rei Lemuel/Agur/Asafe/Etã
+4|Bíblia: Antigo Testamento|Qual cantor de Davi é autor de vários salmos, como o 73?|Asafe (Salmo 73)|Asafe/Hemã/Jedutum/Quenanias
+4|Bíblia: Antigo Testamento|Quem foi o copeiro do rei Artaxerxes?|Neemias (Neemias 1:11)|Neemias/Esdras/Mardoqueu/Daniel
+4|Bíblia: Antigo Testamento|Quem ajudou a sustentar os braços de Moisés, junto com Arão?|Hur (Êxodo 17:12)|Hur/Josué/Calebe/Eleazar
+4|Bíblia: Antigo Testamento|Qual capítulo é o mais longo da Bíblia?|Salmo 119|Salmo 119/Salmo 78/Números 7/Isaías 40
+4|Bíblia: Antigo Testamento|Quantos anos Ezequias tinha a mais quando Deus lhe respondeu a oração?|15 (Isaías 38:5)|15/5/10/20
+1|Bíblia: vida de Jesus|Quem batizou Jesus?|João Batista (Mateus 3:13)|João Batista/Pedro/André/Zacarias
+1|Bíblia: vida de Jesus|Qual era a profissão de José, marido de Maria?|Carpinteiro (Mateus 13:55)|Carpinteiro/Pescador/Pastor/Ferreiro
+1|Bíblia: vida de Jesus|Em que cidade Jesus cresceu?|Nazaré (Lucas 2:39-40)|Nazaré/Belém/Jericó/Betânia
+1|Bíblia: vida de Jesus|Que oração Jesus ensinou aos discípulos?|O Pai Nosso (Mateus 6:9-13)|O Pai Nosso/O Salmo 23/O cântico de Maria/A bênção de Arão
+1|Bíblia: vida de Jesus|Com quantos pães e peixes Jesus alimentou a multidão?|5 pães e 2 peixes (João 6:9)|5 pães e 2 peixes/3 pães e 3 peixes/2 pães e 5 peixes/12 pães e 7 peixes
+1|Bíblia: vida de Jesus|Sobre o que Jesus andou para encontrar os discípulos?|As águas (Mateus 14:25)|As águas/O fogo/As nuvens/A areia do deserto
+1|Bíblia: vida de Jesus|Quem subiu numa árvore para ver Jesus passar?|Zaqueu (Lucas 19:4)|Zaqueu/Bartimeu/Nicodemos/Mateus
+1|Bíblia: vida de Jesus|Qual amigo Jesus ressuscitou depois de quatro dias?|Lázaro (João 11:39-44)|Lázaro/Jairo/Tomé/Barnabé
+1|Bíblia: vida de Jesus|Em que animal Jesus entrou em Jerusalém?|Um jumentinho (João 12:14)|Um jumentinho/Um cavalo/Um camelo/Um boi
+1|Bíblia: vida de Jesus|O que colocaram na cabeça de Jesus antes da cruz?|Uma coroa de espinhos (Mateus 27:29)|Uma coroa de espinhos/Uma coroa de ouro/Um turbante/Um capacete
+1|Bíblia: vida de Jesus|O que Jesus fez com a tempestade no mar?|Acalmou o vento e as ondas (Marcos 4:39)|Acalmou o vento e as ondas/Voltou para a praia/Mudou o barco de rumo/Esperou ela passar
+1|Bíblia: vida de Jesus|Jesus disse: "Eu sou o caminho, a verdade e a..."|Vida (João 14:6)|Vida/Luz/Paz/Porta
+1|Bíblia: vida de Jesus|O que pastores e magos vieram ver em Belém?|O menino Jesus (Lucas 2:16; Mateus 2:11)|O menino Jesus/O rei Herodes/O templo/O rio Jordão
+1|Bíblia: vida de Jesus|Quantos dias Jesus jejuou no deserto?|40 (Mateus 4:2)|40/7/12/30
+1|Bíblia: vida de Jesus|Quem lavou os pés dos discípulos?|Jesus (João 13:5)|Jesus/Pedro/Maria/João Batista
+2|Bíblia: vida de Jesus|Quais discípulos eram irmãos e pescadores, filhos de Zebedeu?|Tiago e João (Mateus 4:21)|Tiago e João/Pedro e Paulo/Filipe e Tomé/Judas e Simão
+2|Bíblia: vida de Jesus|Quem era irmão de Pedro?|André (Mateus 4:18)|André/João/Filipe/Natanael
+2|Bíblia: vida de Jesus|Qual discípulo era cobrador de impostos?|Mateus (Mateus 9:9)|Mateus/Tomé/Filipe/André
+2|Bíblia: vida de Jesus|Qual discípulo só acreditou depois de ver as marcas em Jesus?|Tomé (João 20:24-28)|Tomé/Pedro/Bartolomeu/Tadeu
+2|Bíblia: vida de Jesus|Qual líder visitou Jesus à noite e ouviu sobre nascer de novo?|Nicodemos (João 3:1-3)|Nicodemos/Caifás/Gamaliel/José de Arimateia
+2|Bíblia: vida de Jesus|Quais eram as duas irmãs de Lázaro?|Marta e Maria (João 11:1)|Marta e Maria/Ana e Isabel/Joana e Suzana/Lia e Raquel
+2|Bíblia: vida de Jesus|Na parábola, quem ajudou o homem ferido na estrada?|O samaritano (Lucas 10:33-34)|O samaritano/O sacerdote/O levita/O soldado
+2|Bíblia: vida de Jesus|Na parábola, o que fez o pai quando o filho pródigo voltou?|Correu, abraçou e fez uma festa (Lucas 15:20-24)|Correu, abraçou e fez uma festa/Mandou que fosse embora/Fez dele um escravo/Cobrou o que ele gastou
+2|Bíblia: vida de Jesus|Quantas ovelhas o pastor deixou para buscar a perdida?|99 (Lucas 15:4)|99/10/50/12
+2|Bíblia: vida de Jesus|Qual governador romano entregou Jesus para ser crucificado?|Pôncio Pilatos (Mateus 27:24-26)|Pôncio Pilatos/Herodes Agripa/Félix/Quirino
+2|Bíblia: vida de Jesus|Quem foi solto no lugar de Jesus?|Barrabás (Mateus 27:26)|Barrabás/Dimas/Judas/Simão
+2|Bíblia: vida de Jesus|Em qual jardim Jesus orou antes de ser preso?|Getsêmani (Mateus 26:36)|Getsêmani/Éden/Gólgota/Betesda
+2|Bíblia: vida de Jesus|O que significa Gólgota?|Lugar da Caveira (Mateus 27:33)|Lugar da Caveira/Lugar de Oração/Casa do Pão/Monte da Paz
+2|Bíblia: vida de Jesus|Qual cego de Jericó gritou "Filho de Davi, tem compaixão de mim"?|Bartimeu (Marcos 10:46-47)|Bartimeu/Zaqueu/Malco/Jairo
+2|Bíblia: vida de Jesus|A quem Jesus contou que daria água viva?|À mulher samaritana (João 4:10)|À mulher samaritana/A Marta/A Maria Madalena/À sogra de Pedro
+2|Bíblia: vida de Jesus|Que sinal desceu sobre Jesus no batismo?|O Espírito Santo como pomba (Mateus 3:16)|O Espírito Santo como pomba/Uma chama de fogo/Um arco-íris/Um anjo com trombeta
+2|Bíblia: vida de Jesus|Quantos discípulos estavam na última ceia com Jesus?|12 (Mateus 26:20)|12/7/10/70
+2|Bíblia: vida de Jesus|Quem viu Jesus ressuscitado primeiro, segundo João?|Maria Madalena (João 20:14-18)|Maria Madalena/Pedro/João/Marta
+2|Bíblia: vida de Jesus|Com que idade Jesus foi encontrado no templo entre os mestres?|12 anos (Lucas 2:42-46)|12 anos/7 anos/10 anos/18 anos
+2|Bíblia: vida de Jesus|Jesus disse: "Deixai vir a mim as..."|Criancinhas (Marcos 10:14)|Criancinhas/Multidões/Nações/Ovelhas
+2|Bíblia: vida de Jesus|Quantos cestos sobraram na multiplicação dos cinco pães?|12 (João 6:13)|12/5/7/40
+2|Bíblia: vida de Jesus|Que pássaro cantou depois de Pedro negar Jesus?|O galo (Lucas 22:60)|O galo/A pomba/O corvo/A águia
+2|Bíblia: vida de Jesus|Quais dois personagens apareceram com Jesus na transfiguração?|Moisés e Elias (Mateus 17:3)|Moisés e Elias/Abraão e Davi/Isaías e Jeremias/Noé e Enoque
+3|Bíblia: vida de Jesus|Quem ajudou Jesus a carregar a cruz?|Simão de Cirene (Lucas 23:26)|Simão de Cirene/José de Arimateia/Nicodemos/Barrabás
+3|Bíblia: vida de Jesus|Quem pediu o corpo de Jesus para sepultar?|José de Arimateia (Mateus 27:57-58)|José de Arimateia/Nicodemos/Pedro/Simão de Cirene
+3|Bíblia: vida de Jesus|Em quais línguas estava escrita a placa na cruz?|Hebraico, latim e grego (João 19:20)|Hebraico, latim e grego/Aramaico, persa e grego/Latim, egípcio e grego/Hebraico, sírio e latim
+3|Bíblia: vida de Jesus|Quem era o líder da sinagoga cuja filha Jesus ressuscitou?|Jairo (Marcos 5:22, 41-42)|Jairo/Cornélio/Nicodemos/Crispo
+3|Bíblia: vida de Jesus|Em qual tanque Jesus curou o paralítico de 38 anos?|Betesda (João 5:2-9)|Betesda/Siloé/Gibeão/Hebrom
+3|Bíblia: vida de Jesus|Em qual tanque o cego de nascença se lavou e voltou vendo?|Siloé (João 9:7)|Siloé/Betesda/Jacó/Samaria
+3|Bíblia: vida de Jesus|De qual cidade eram Marta, Maria e Lázaro?|Betânia (João 11:1)|Betânia/Betsaida/Cafarnaum/Emaús
+3|Bíblia: vida de Jesus|Para onde iam os dois discípulos que andaram com Jesus ressuscitado?|Emaús (Lucas 24:13)|Emaús/Jericó/Damasco/Betânia
+3|Bíblia: vida de Jesus|De qual monte Jesus subiu ao céu?|Monte das Oliveiras (Atos 1:9-12)|Monte das Oliveiras/Monte Carmelo/Monte Sinai/Monte Tabor
+3|Bíblia: vida de Jesus|Quantos dias depois da ressurreição Jesus subiu ao céu?|40 (Atos 1:3)|40/3/7/50
+3|Bíblia: vida de Jesus|Qual foi a primeira das bem-aventuranças?|Bem-aventurados os pobres de espírito (Mateus 5:3)|Bem-aventurados os pobres de espírito/Bem-aventurados os mansos/Bem-aventurados os que choram/Bem-aventurados os pacificadores
+3|Bíblia: vida de Jesus|O que o anjo mandou José fazer sobre Maria?|Recebê-la como esposa (Mateus 1:20)|Recebê-la como esposa/Voltar para Belém sozinho/Falar com Herodes/Esperar 3 anos
+3|Bíblia: vida de Jesus|Na parábola do semeador, o que é a semente?|A palavra de Deus (Lucas 8:11)|A palavra de Deus/A fé das pessoas/O dinheiro/As boas obras
+3|Bíblia: vida de Jesus|Quantas virgens eram prudentes na parábola?|5 (Mateus 25:2)|5/3/7/10
+3|Bíblia: vida de Jesus|Quantas moedas a viúva pobre ofertou?|Duas (Marcos 12:42)|Duas/Uma/Cinco/Trinta
+3|Bíblia: vida de Jesus|Qual cidade era a base do ministério de Jesus na Galileia?|Cafarnaum (Mateus 4:13)|Cafarnaum/Nazaré/Tiberíades/Caná
+3|Bíblia: vida de Jesus|A quem Jesus confiou sua mãe na cruz?|Ao discípulo amado (João 19:26-27)|Ao discípulo amado/A Pedro/A José de Arimateia/A Tiago, filho de Alfeu
+3|Bíblia: vida de Jesus|Qual dos quatro evangelhos tem mais capítulos?|Mateus|Mateus/Marcos/Lucas/João
+3|Bíblia: vida de Jesus|Quais são os três evangelhos chamados sinóticos?|Mateus, Marcos e Lucas|Mateus, Marcos e Lucas/Marcos, Lucas e João/Mateus, Marcos e João/Mateus, Lucas e João
+3|Bíblia: vida de Jesus|O que aconteceu com o véu do templo quando Jesus morreu?|Rasgou de alto a baixo (Mateus 27:51)|Rasgou de alto a baixo/Pegou fogo/Desapareceu/Ficou branco
+3|Bíblia: vida de Jesus|Quem disse "Verdadeiramente este era o Filho de Deus" junto à cruz?|O centurião (Mateus 27:54)|O centurião/Pilatos/Caifás/O ladrão
+4|Bíblia: vida de Jesus|Quantos denários o bom samaritano deu ao hospedeiro?|Dois (Lucas 10:35)|Dois/Um/Dez/Trinta
+4|Bíblia: vida de Jesus|Qual sogro de Caifás interrogou Jesus primeiro?|Anás (João 18:13)|Anás/Gamaliel/Eli/Zadoque
+4|Bíblia: vida de Jesus|Quais mulheres foram ao túmulo com Maria Madalena, segundo Marcos?|Maria, mãe de Tiago, e Salomé (Marcos 16:1)|Maria, mãe de Tiago, e Salomé/Marta e Isabel/Joana e Lídia/Ana e Febe
+4|Bíblia: vida de Jesus|Como se chamava um dos dois discípulos no caminho de Emaús?|Cleopas (Lucas 24:18)|Cleopas/Natanael/Estéfanas/Aristarco
+4|Bíblia: vida de Jesus|O que significa "Talita cumi"?|Menina, levanta-te (Marcos 5:41)|Menina, levanta-te/Deus meu, Deus meu/Abre-te/Vem, Senhor
+4|Bíblia: vida de Jesus|O que significa "Efatá"?|Abre-te (Marcos 7:34)|Abre-te/Levanta-te/Vai em paz/Está consumado
+4|Bíblia: vida de Jesus|Que apelido Jesus deu a Tiago e João?|Filhos do trovão (Marcos 3:17)|Filhos do trovão/Filhos da luz/Pescadores de homens/Filhos da paz
+4|Bíblia: vida de Jesus|Qual profeta Jesus leu na sinagoga de Nazaré?|Isaías (Lucas 4:17)|Isaías/Jeremias/Malaquias/Daniel
+4|Bíblia: vida de Jesus|De qual livro Jesus citou as respostas ao tentador no deserto?|Deuteronômio (Mateus 4:4-10)|Deuteronômio/Levítico/Provérbios/Gênesis
+4|Bíblia: vida de Jesus|De qual salmo é a frase "Deus meu, Deus meu, por que me desamparaste"?|Salmo 22 (Mateus 27:46)|Salmo 22/Salmo 23/Salmo 51/Salmo 110
+4|Bíblia: vida de Jesus|Quantos leprosos foram curados, e quantos voltaram para agradecer?|Dez, e um voltou (Lucas 17:12-19)|Dez, e um voltou/Sete, e dois voltaram/Doze, e um voltou/Dez, e cinco voltaram
+4|Bíblia: vida de Jesus|Quantos peixes havia na rede puxada por Pedro depois da ressurreição?|153 (João 21:11)|153/120/200/276
+4|Bíblia: vida de Jesus|Onde Jesus curou, num sábado, o homem da mão ressequida?|Na sinagoga (Marcos 3:1-5)|Na sinagoga/No templo/Na casa de Pedro/À beira do mar
+4|Bíblia: vida de Jesus|Qual discípulo perguntou "Pode vir alguma coisa boa de Nazaré?"|Natanael (João 1:46)|Natanael/Filipe/Tomé/Judas Tadeu
+4|Bíblia: vida de Jesus|Qual mulher era esposa de Cuza, procurador de Herodes, e seguia Jesus?|Joana (Lucas 8:3)|Joana/Suzana/Salomé/Lídia
+4|Bíblia: vida de Jesus|Qual filha pediu a cabeça de João Batista?|A filha de Herodias (Mateus 14:6-8)|A filha de Herodias/A filha de Jairo/A filha de Pilatos/A filha de Caifás
+1|Bíblia: igreja primitiva e cartas|Quem era o perseguidor da igreja que se tornou apóstolo?|Paulo (Atos 9:1-6)|Paulo/Pedro/Timóteo/Lucas
+1|Bíblia: igreja primitiva e cartas|O que desceu sobre os discípulos no dia de Pentecostes?|O Espírito Santo (Atos 2:4)|O Espírito Santo/O maná/Uma nuvem escura/Uma chuva de pedras
+1|Bíblia: igreja primitiva e cartas|Quem pregou no dia de Pentecostes, e quase três mil creram?|Pedro (Atos 2:14, 41)|Pedro/João/Paulo/Estêvão
+1|Bíblia: igreja primitiva e cartas|Quem escreveu a maior parte das cartas do Novo Testamento?|Paulo|Paulo/Pedro/João/Tiago
+1|Bíblia: igreja primitiva e cartas|Complete: "Posso todas as coisas naquele que me..."|Fortalece (Filipenses 4:13)|Fortalece/Ama/Chama/Guarda
+1|Bíblia: igreja primitiva e cartas|Complete: "Porque pela graça sois salvos, por meio da..."|Fé (Efésios 2:8)|Fé/Lei/Paz/Força
+2|Bíblia: igreja primitiva e cartas|Qual era o outro nome de Paulo?|Saulo (Atos 13:9)|Saulo/Silas/Simão/Barnabé
+2|Bíblia: igreja primitiva e cartas|Para qual cidade Saulo ia quando Jesus falou com ele?|Damasco (Atos 9:3)|Damasco/Roma/Antioquia/Corinto
+2|Bíblia: igreja primitiva e cartas|Quem foi o primeiro mártir cristão?|Estêvão (Atos 7:59-60)|Estêvão/Tiago/Filipe/Barnabé
+2|Bíblia: igreja primitiva e cartas|Quais missionários cantavam na prisão em Filipos?|Paulo e Silas (Atos 16:25)|Paulo e Silas/Pedro e João/Barnabé e Marcos/Timóteo e Tito
+2|Bíblia: igreja primitiva e cartas|Quem mentiu sobre o valor de um terreno e caiu morto com a esposa?|Ananias (Atos 5:1-10)|Ananias/Simão/Demétrio/Apolo
+2|Bíblia: igreja primitiva e cartas|Quem batizou o oficial etíope no caminho?|Filipe (Atos 8:38)|Filipe/Pedro/Paulo/Estêvão
+2|Bíblia: igreja primitiva e cartas|Qual centurião romano recebeu Pedro em sua casa?|Cornélio (Atos 10:24-25)|Cornélio/Júlio/Lísias/Félix
+2|Bíblia: igreja primitiva e cartas|Quem escreveu o livro de Atos?|Lucas (Atos 1:1; Lucas 1:3)|Lucas/Paulo/Pedro/Marcos
+2|Bíblia: igreja primitiva e cartas|Qual era a profissão de Lucas?|Médico (Colossenses 4:14)|Médico/Advogado/Pescador/Soldado
+2|Bíblia: igreja primitiva e cartas|Qual carta fala da armadura de Deus?|Efésios (Efésios 6:11-17)|Efésios/Gálatas/Romanos/Tito
+2|Bíblia: igreja primitiva e cartas|Quantos aspectos do fruto do Espírito aparecem em Gálatas 5?|9 (Gálatas 5:22-23)|9/7/10/12
+2|Bíblia: igreja primitiva e cartas|Qual destes faz parte do fruto do Espírito?|Mansidão (Gálatas 5:23)|Mansidão/Riqueza/Fama/Eloquência
+2|Bíblia: igreja primitiva e cartas|Na armadura de Deus, o que é o escudo?|A fé (Efésios 6:16)|A fé/A salvação/A verdade/A justiça
+2|Bíblia: igreja primitiva e cartas|Na armadura de Deus, o que é a espada?|A palavra de Deus (Efésios 6:17)|A palavra de Deus/A oração/A esperança/A paz
+2|Bíblia: igreja primitiva e cartas|Complete: "O salário do pecado é a..."|Morte (Romanos 6:23)|Morte/Tristeza/Culpa/Pobreza
+2|Bíblia: igreja primitiva e cartas|Complete Hebreus 13:8: "Jesus Cristo é o mesmo ontem, hoje e..."|Eternamente|Eternamente/Amanhã/Na terra e no céu/Em toda parte
+2|Bíblia: igreja primitiva e cartas|Quem vendia púrpura e creu ouvindo Paulo?|Lídia (Atos 16:14)|Lídia/Priscila/Febe/Dorcas
+2|Bíblia: igreja primitiva e cartas|Quem dormiu na janela enquanto Paulo pregava?|Êutico (Atos 20:9)|Êutico/Tíquico/Trófimo/Onésimo
+3|Bíblia: igreja primitiva e cartas|Quem apresentou Paulo aos apóstolos em Jerusalém?|Barnabé (Atos 9:27)|Barnabé/Silas/Ananias/Timóteo
+3|Bíblia: igreja primitiva e cartas|Qual discípula de Jope Pedro ressuscitou?|Tabita, ou Dorcas (Atos 9:36-40)|Tabita, ou Dorcas/Lídia/Rode/Febe
+3|Bíblia: igreja primitiva e cartas|Em qual ilha Paulo naufragou a caminho de Roma?|Malta (Atos 28:1)|Malta/Creta/Chipre/Patmos
+3|Bíblia: igreja primitiva e cartas|O que picou a mão de Paulo na ilha de Malta?|Uma víbora (Atos 28:3)|Uma víbora/Um escorpião/Uma aranha/Um cão
+3|Bíblia: igreja primitiva e cartas|Como se chamava a mãe de Timóteo?|Eunice (2 Timóteo 1:5)|Eunice/Loide/Priscila/Evódia
+3|Bíblia: igreja primitiva e cartas|Em qual cidade Paulo falou no Areópago?|Atenas (Atos 17:22)|Atenas/Corinto/Éfeso/Roma
+3|Bíblia: igreja primitiva e cartas|Em qual cidade os artesãos se revoltaram em nome da deusa Diana?|Éfeso (Atos 19:28)|Éfeso/Corinto/Tessalônica/Listra
+3|Bíblia: igreja primitiva e cartas|Qual carta Paulo escreveu sobre o escravo Onésimo?|Filemom (Filemom 10)|Filemom/Tito/Filipenses/Colossenses
+3|Bíblia: igreja primitiva e cartas|Qual carta diz que a fé sem obras é morta?|Tiago (Tiago 2:26)|Tiago/Hebreus/Judas/1 Pedro
+3|Bíblia: igreja primitiva e cartas|Qual carta define a fé como a certeza das coisas que se esperam?|Hebreus (Hebreus 11:1)|Hebreus/Romanos/1 João/Efésios
+3|Bíblia: igreja primitiva e cartas|Onde está escrito "Deus é amor"?|1 João (1 João 4:8)|1 João/Romanos/Judas/Colossenses
+3|Bíblia: igreja primitiva e cartas|Quantas igrejas da Ásia recebem mensagens no Apocalipse?|7 (Apocalipse 1:11)|7/3/10/12
+3|Bíblia: igreja primitiva e cartas|Qual igreja do Apocalipse foi chamada de morna?|Laodiceia (Apocalipse 3:14-16)|Laodiceia/Filadélfia/Esmirna/Sardes
+3|Bíblia: igreja primitiva e cartas|Qual número é o da besta, segundo o Apocalipse?|666 (Apocalipse 13:18)|666/777/144/1.000
+3|Bíblia: igreja primitiva e cartas|Quantos diáconos foram escolhidos para servir às mesas?|7 (Atos 6:3-5)|7/3/10/12
+3|Bíblia: igreja primitiva e cartas|O que Pedro disse ao coxo na Porta Formosa que não tinha?|Prata nem ouro (Atos 3:6)|Prata nem ouro/Pão nem peixe/Tempo nem força/Espada nem alforje
+3|Bíblia: igreja primitiva e cartas|Quem abriu as portas da prisão para Pedro sair?|Um anjo (Atos 12:7-10)|Um anjo/Um soldado/Um terremoto/João Marcos
+3|Bíblia: igreja primitiva e cartas|Qual povo é elogiado por conferir nas Escrituras o que Paulo dizia?|Os bereanos (Atos 17:10-11)|Os bereanos/Os coríntios/Os gálatas/Os atenienses
+3|Bíblia: igreja primitiva e cartas|Quem disse "Para mim o viver é Cristo, e o morrer é lucro"?|Paulo (Filipenses 1:21)|Paulo/Pedro/João/Estêvão
+3|Bíblia: igreja primitiva e cartas|Complete Romanos 8:28: "Todas as coisas cooperam para o bem daqueles que..."|Amam a Deus|Amam a Deus/Têm riquezas/Vivem muitos anos/Moram em paz
+4|Bíblia: igreja primitiva e cartas|Quem foi o mestre de Paulo na Lei?|Gamaliel (Atos 22:3)|Gamaliel/Nicodemos/Hilel/Caifás
+4|Bíblia: igreja primitiva e cartas|De qual tribo era o apóstolo Paulo?|Benjamim (Filipenses 3:5)|Benjamim/Judá/Levi/Efraim
+4|Bíblia: igreja primitiva e cartas|Em qual cidade Paulo nasceu?|Tarso (Atos 22:3)|Tarso/Antioquia/Damasco/Éfeso
+4|Bíblia: igreja primitiva e cartas|Quem levou a carta aos Romanos, diaconisa em Cencreia?|Febe (Romanos 16:1)|Febe/Priscila/Lídia/Júnia
+4|Bíblia: igreja primitiva e cartas|Qual jovem criada foi à porta quando Pedro bateu?|Rode (Atos 12:13)|Rode/Dorcas/Eunice/Safira
+4|Bíblia: igreja primitiva e cartas|Quem escreveu a carta aos Romanos, ditada por Paulo?|Tércio (Romanos 16:22)|Tércio/Silvano/Tíquico/Lucas
+4|Bíblia: igreja primitiva e cartas|Qual mágico cego por um tempo se opôs a Paulo em Chipre?|Elimas (Atos 13:8-11)|Elimas/Simão/Demétrio/Janes
+4|Bíblia: igreja primitiva e cartas|Com quais deuses a multidão de Listra confundiu Barnabé e Paulo?|Júpiter e Mercúrio (Atos 14:12)|Júpiter e Mercúrio/Marte e Apolo/Netuno e Vulcano/Saturno e Baco
+4|Bíblia: igreja primitiva e cartas|Quantas pessoas estavam no navio que naufragou com Paulo?|276 (Atos 27:37)|276/120/153/500
+4|Bíblia: igreja primitiva e cartas|Em qual rua de Damasco Saulo estava hospedado?|Rua Direita (Atos 9:11)|Rua Direita/Rua do Templo/Rua dos Padeiros/Rua Nova
+4|Bíblia: igreja primitiva e cartas|Complete João 11:35, um dos versículos mais curtos da Bíblia: "Jesus..."|Chorou|Chorou/Orou/Sorriu/Dormiu
+4|Bíblia: igreja primitiva e cartas|Quantos anciãos aparecem ao redor do trono no Apocalipse?|24 (Apocalipse 4:4)|24/7/12/70
+4|Bíblia: igreja primitiva e cartas|O que João comeu no Apocalipse, doce na boca e amargo no ventre?|Um livrinho (Apocalipse 10:9-10)|Um livrinho/Um favo de mel/Um pão/Uma romã
+4|Bíblia: igreja primitiva e cartas|Quais as três coisas que permanecem, segundo 1 Coríntios 13?|Fé, esperança e amor (1 Coríntios 13:13)|Fé, esperança e amor/Paz, justiça e alegria/Graça, verdade e vida/Amor, bondade e perdão
+4|Bíblia: igreja primitiva e cartas|Em qual cidade morava o carcereiro que creu com toda a sua casa?|Filipos (Atos 16:12, 30-34)|Filipos/Corinto/Bereia/Éfeso
+4|Bíblia: igreja primitiva e cartas|Quantos selos tinha o livro que só o Cordeiro pôde abrir?|7 (Apocalipse 5:1-5)|7/3/10/12
+1|Bíblia: raízes judaicas|O que quer dizer a palavra hebraica shalom?|Paz|Paz/Amor/Força/Luz
+1|Bíblia: raízes judaicas|O que quer dizer a palavra hebraica aleluia?|Louvai ao Senhor|Louvai ao Senhor/Assim seja/Vem, Senhor/Paz a todos
+1|Bíblia: raízes judaicas|O que quer dizer amém?|Assim seja, é verdade|Assim seja, é verdade/Muito obrigado/Vai em paz/Até logo
+1|Bíblia: raízes judaicas|Qual instrumento de sopro bíblico é feito de chifre de carneiro?|Shofar|Shofar/Harpa/Címbalo/Lira
+2|Bíblia: raízes judaicas|O que quer dizer a palavra Messias, em hebraico?|Ungido|Ungido/Profeta/Mestre/Sacerdote
+2|Bíblia: raízes judaicas|Qual palavra grega tem o mesmo sentido de Messias?|Cristo (João 1:41)|Cristo/Apóstolo/Evangelho/Igreja
+2|Bíblia: raízes judaicas|Qual festa lembra a saída de Israel do Egito?|Páscoa (Êxodo 12:27)|Páscoa/Pentecostes/Tabernáculos/Purim
+2|Bíblia: raízes judaicas|O que os israelitas passaram nas portas na primeira Páscoa?|Sangue de um cordeiro (Êxodo 12:7)|Sangue de um cordeiro/Azeite/Vinho/Água do rio
+2|Bíblia: raízes judaicas|Qual dia da semana Deus separou para o descanso de Israel?|O sétimo, o sábado (Êxodo 20:10)|O sétimo, o sábado/O primeiro, o domingo/O sexto, a sexta/O quinto, a quinta
+2|Bíblia: raízes judaicas|Quantas lâmpadas tinha o candelabro do tabernáculo, a menorá?|7 (Êxodo 25:37)|7/5/9/12
+2|Bíblia: raízes judaicas|Que tipo de pão se come na Páscoa bíblica?|Pão sem fermento (Êxodo 12:8)|Pão sem fermento/Pão de mel/Pão de cevada com uvas/Pão com azeitonas
+2|Bíblia: raízes judaicas|O que era guardado dentro da arca da aliança?|As tábuas da Lei (1 Reis 8:9)|As tábuas da Lei/A coroa de Davi/O ouro do templo/A espada de Golias
+2|Bíblia: raízes judaicas|Com quantos dias os meninos de Israel eram circuncidados?|8 (Lucas 2:21)|8/3/12/40
+2|Bíblia: raízes judaicas|Segundo Paulo, quem é o nosso Cordeiro da Páscoa?|Cristo (1 Coríntios 5:7)|Cristo/Moisés/João Batista/Isaque
+2|Bíblia: raízes judaicas|Como se chamam os cinco primeiros livros da Bíblia em hebraico?|Torá|Torá/Tehilim/Shofar/Menorá
+3|Bíblia: raízes judaicas|Qual festa os judeus celebravam quando o Espírito Santo desceu?|Pentecostes (Atos 2:1)|Pentecostes/Páscoa/Tabernáculos/Dedicação
+3|Bíblia: raízes judaicas|Qual é o nome hebraico da festa de Pentecostes, a Festa das Semanas?|Shavuot|Shavuot/Sucot/Pessach/Purim
+3|Bíblia: raízes judaicas|Qual é o nome hebraico da festa da Páscoa?|Pessach|Pessach/Sucot/Shavuot/Shabat
+3|Bíblia: raízes judaicas|Em qual festa Israel morava em cabanas por sete dias?|Tabernáculos (Levítico 23:42)|Tabernáculos/Páscoa/Primícias/Trombetas
+3|Bíblia: raízes judaicas|Como se chama o Dia da Expiação em hebraico?|Yom Kippur (Levítico 23:27)|Yom Kippur/Rosh Hashaná/Shavuot/Purim
+3|Bíblia: raízes judaicas|Qual festa lembra o livramento dos judeus no tempo de Ester?|Purim (Ester 9:26)|Purim/Pessach/Sucot/Shavuot
+3|Bíblia: raízes judaicas|Em qual festa Jesus disse "Se alguém tem sede, venha a mim e beba"?|Tabernáculos (João 7:2, 37)|Tabernáculos/Páscoa/Purim/Pentecostes
+3|Bíblia: raízes judaicas|Como começa o Shemá, em Deuteronômio 6:4?|Ouve, Israel|Ouve, Israel/Bendize, ó minha alma/No princípio/Louvai ao Senhor
+3|Bíblia: raízes judaicas|O que quer dizer Betel?|Casa de Deus (Gênesis 28:17-19)|Casa de Deus/Casa do Pão/Porta da Paz/Monte Santo
+3|Bíblia: raízes judaicas|O que quer dizer Belém, em hebraico?|Casa do Pão|Casa do Pão/Casa de Deus/Cidade da Paz/Terra Santa
+3|Bíblia: raízes judaicas|O que quer dizer Eben-Ézer?|Pedra de ajuda (1 Samuel 7:12)|Pedra de ajuda/Pedra de fogo/Monte da bênção/Fonte de vida
+3|Bíblia: raízes judaicas|Quem podia entrar no Santo dos Santos, uma vez por ano?|O sumo sacerdote (Hebreus 9:7)|O sumo sacerdote/O rei/Qualquer levita/O profeta
+3|Bíblia: raízes judaicas|De qual tribo eram os sacerdotes de Israel?|Levi (Deuteronômio 10:8)|Levi/Judá/Benjamim/Dã
+3|Bíblia: raízes judaicas|Como era chamado o lugar onde os judeus se reuniam para ler as Escrituras?|Sinagoga (Lucas 4:16)|Sinagoga/Pretório/Areópago/Cenáculo
+3|Bíblia: raízes judaicas|Em Romanos 11, com qual árvore Paulo compara Israel?|Oliveira (Romanos 11:17)|Oliveira/Figueira/Videira/Cedro
+4|Bíblia: raízes judaicas|Como é chamado o conjunto das Escrituras hebraicas, o Antigo Testamento?|Tanakh|Tanakh/Septuaginta/Vulgata/Peshitta
+4|Bíblia: raízes judaicas|Como se chama a tradução grega do Antigo Testamento?|Septuaginta|Septuaginta/Vulgata/Tanakh/Peshitta
+4|Bíblia: raízes judaicas|O que quer dizer Jeová-Jiré?|O Senhor proverá (Gênesis 22:14)|O Senhor proverá/O Senhor é paz/O Senhor é a minha bandeira/O Senhor cura
+4|Bíblia: raízes judaicas|O que quer dizer Jeová-Shalom?|O Senhor é paz (Juízes 6:24)|O Senhor é paz/O Senhor proverá/O Senhor está ali/O Senhor é justiça
+4|Bíblia: raízes judaicas|O que quer dizer Jeová-Nissi?|O Senhor é a minha bandeira (Êxodo 17:15)|O Senhor é a minha bandeira/O Senhor é o meu pastor/O Senhor é paz/O Senhor proverá
+4|Bíblia: raízes judaicas|O que quer dizer Ruach, em hebraico?|Espírito, vento ou sopro|Espírito, vento ou sopro/Palavra ou voz/Fogo ou luz/Água ou fonte
+4|Bíblia: raízes judaicas|Em qual mês Israel celebrava a Páscoa, também chamado de abibe?|Nisã (Ester 3:7; Êxodo 13:4)|Nisã/Tisri/Adar/Quisleu
+4|Bíblia: raízes judaicas|Qual capítulo de Isaías descreve o Servo sofredor, cumprido em Jesus?|Isaías 53 (Atos 8:32-35)|Isaías 53/Isaías 6/Isaías 11/Isaías 40
+4|Bíblia: raízes judaicas|Qual festa se celebrava no inverno, quando Jesus andava no templo?|Dedicação (João 10:22-23)|Dedicação/Purim/Tabernáculos/Trombetas
+4|Bíblia: raízes judaicas|Perto de qual cidade Raquel foi sepultada?|Belém (Gênesis 35:19)|Belém/Hebrom/Siquém/Jericó
+1|Fé cristã evangélica|Quem é o único mediador entre Deus e os homens?|Jesus Cristo (1 Timóteo 2:5)|Jesus Cristo/Moisés/Pedro/O anjo Gabriel
+1|Fé cristã evangélica|O que os cristãos comemoram no domingo de Páscoa?|A ressurreição de Jesus|A ressurreição de Jesus/O nascimento de Jesus/O batismo de Jesus/A criação do mundo
+1|Fé cristã evangélica|Em quantas grandes partes a Bíblia é dividida?|Duas: Antigo e Novo Testamento|Duas: Antigo e Novo Testamento/Três: Lei, Reis e Atos/Quatro: os evangelhos/Cinco: os livros de Moisés
+1|Fé cristã evangélica|Quais são os elementos da Ceia do Senhor?|Pão e vinho, ou suco de uva (1 Coríntios 11:23-26)|Pão e vinho, ou suco de uva/Mel e leite/Água e sal/Azeite e trigo
+2|Fé cristã evangélica|Como se chama o batismo por mergulho nas águas?|Imersão|Imersão/Aspersão/Unção/Confirmação
+2|Fé cristã evangélica|Quem publicou as 95 teses em 1517?|Martinho Lutero|Martinho Lutero/João Calvino/John Wesley/William Carey
+2|Fé cristã evangélica|Em qual país começou a Reforma de Lutero, no século 16?|Alemanha|Alemanha/Inglaterra/França/Espanha
+2|Fé cristã evangélica|Quem traduziu a Bíblia mais conhecida em português?|João Ferreira de Almeida|João Ferreira de Almeida/José Manuel da Conceição/Robert Kalley/Machado de Assis
+2|Fé cristã evangélica|Quantos livros tem o Novo Testamento?|27|27/39/21/66
+2|Fé cristã evangélica|Quantos livros tem o Antigo Testamento na Bíblia evangélica?|39|39/27/46/66
+2|Fé cristã evangélica|Qual foi o primeiro grande livro impresso por Gutenberg?|A Bíblia|A Bíblia/Dom Quixote/A Divina Comédia/Os Lusíadas
+2|Fé cristã evangélica|O que quer dizer a palavra evangelho?|Boa notícia|Boa notícia/Livro santo/Vida longa/Lei antiga
+2|Fé cristã evangélica|Segundo Romanos 10:9, o que confessamos com a boca?|Que Jesus é Senhor|Que Jesus é Senhor/Que somos perfeitos/Que a Lei salva/Que conhecemos os profetas
+3|Fé cristã evangélica|Em qual cidade Lutero publicou as 95 teses?|Wittenberg|Wittenberg/Genebra/Worms/Roma
+3|Fé cristã evangélica|O que quer dizer Sola Scriptura?|Somente a Escritura|Somente a Escritura/Somente a fé/Somente a graça/Somente Cristo
+3|Fé cristã evangélica|O que quer dizer Sola Fide?|Somente a fé|Somente a fé/Somente a Escritura/Somente Cristo/Somente a graça
+3|Fé cristã evangélica|O que quer dizer Sola Gratia?|Somente a graça|Somente a graça/Somente a fé/Somente a glória/Somente a lei
+3|Fé cristã evangélica|Quem escreveu O Peregrino?|John Bunyan|John Bunyan/C. S. Lewis/John Wesley/John Milton
+3|Fé cristã evangélica|Quem escreveu As Crônicas de Nárnia?|C. S. Lewis|C. S. Lewis/J. R. R. Tolkien/John Bunyan/Charles Dickens
+3|Fé cristã evangélica|Quem escreveu o hino Amazing Grace, um ex-traficante de escravos?|John Newton|John Newton/Charles Wesley/Isaac Watts/Fanny Crosby
+3|Fé cristã evangélica|Em quais línguas a Bíblia foi escrita originalmente?|Hebraico, aramaico e grego|Hebraico, aramaico e grego/Latim, grego e hebraico/Hebraico, latim e árabe/Grego, latim e siríaco
+3|Fé cristã evangélica|Qual pregador inglês ficou conhecido como o príncipe dos pregadores?|Charles Spurgeon|Charles Spurgeon/George Whitefield/Dwight Moody/John Knox
+3|Fé cristã evangélica|Qual evangelista americano pregou em estádios do mundo inteiro no século 20?|Billy Graham|Billy Graham/Jonathan Edwards/William Carey/John Wesley
+3|Fé cristã evangélica|Qual pastor batista liderou a luta por direitos civis nos Estados Unidos?|Martin Luther King Jr.|Martin Luther King Jr./Billy Graham/Charles Finney/Dwight Moody
+3|Fé cristã evangélica|Quem escreveu o hino Castelo Forte?|Martinho Lutero|Martinho Lutero/João Calvino/Charles Wesley/Isaac Watts
+3|Fé cristã evangélica|Qual é a grande comissão que Jesus deu em Mateus 28?|Fazer discípulos de todas as nações (Mateus 28:19)|Fazer discípulos de todas as nações/Construir um templo em Roma/Guardar as festas/Escrever os evangelhos
+4|Fé cristã evangélica|Quais missionários suecos fundaram a Assembleia de Deus no Brasil?|Daniel Berg e Gunnar Vingren|Daniel Berg e Gunnar Vingren/Robert e Sarah Kalley/William e Dorothy Carey/Hudson e Maria Taylor
+4|Fé cristã evangélica|Em qual cidade nasceu a Assembleia de Deus no Brasil, em 1911?|Belém, no Pará|Belém, no Pará/São Paulo/Recife/Rio de Janeiro
+4|Fé cristã evangélica|Qual missionário fundou a Igreja Presbiteriana do Brasil?|Ashbel Green Simonton|Ashbel Green Simonton/Daniel Berg/Robert Kalley/William Bagby
+4|Fé cristã evangélica|Quem é chamado de pai das missões modernas e serviu na Índia?|William Carey|William Carey/Hudson Taylor/David Livingstone/Adoniram Judson
+4|Fé cristã evangélica|Qual missionário fundou a Missão para o Interior da China?|Hudson Taylor|Hudson Taylor/William Carey/Jim Elliot/Robert Morrison
+4|Fé cristã evangélica|Quem cuidou de milhares de órfãos em Bristol, confiando em oração?|George Müller|George Müller/George Whitefield/John Newton/Charles Spurgeon
+4|Fé cristã evangélica|Qual reformador trabalhou em Genebra e escreveu as Institutas?|João Calvino|João Calvino/Martinho Lutero/Ulrico Zuínglio/John Knox
+4|Fé cristã evangélica|Qual reformador é ligado à Escócia?|John Knox|John Knox/João Calvino/Jan Hus/Filipe Melâncton
+4|Fé cristã evangélica|Qual irmão de John Wesley escreveu milhares de hinos?|Charles Wesley|Charles Wesley/Samuel Wesley/Isaac Watts/George Whitefield
+4|Fé cristã evangélica|Qual cristã holandesa escondeu judeus na Segunda Guerra e escreveu O Refúgio Secreto?|Corrie ten Boom|Corrie ten Boom/Anne Frank/Elisabeth Elliot/Amy Carmichael
+4|Fé cristã evangélica|Qual reformador da Boêmia foi morto em 1415, um século antes de Lutero?|Jan Hus|Jan Hus/John Wycliffe/John Knox/Ulrico Zuínglio
+4|Fé cristã evangélica|Quem traduziu a Bíblia para o inglês e foi morto em 1536?|William Tyndale|William Tyndale/John Bunyan/John Wesley/Thomas Cranmer
+3|Estados do Brasil|Em qual estado nasceu o seringueiro e ambientalista Chico Mendes?|Acre (em Xapuri)|Acre/Rondônia/Amazonas/Pará
+4|Estados do Brasil|Qual tratado de 1903 incorporou o Acre ao Brasil?|Tratado de Petrópolis|Tratado de Petrópolis/Tratado de Madri/Tratado de Tordesilhas/Tratado de Santo Ildefonso
+3|Estados do Brasil|De qual país o Acre fazia parte antes de ser do Brasil?|Bolívia|Bolívia/Peru/Colômbia/Venezuela
+2|Estados do Brasil|Em qual estado ficam as praias de Maragogi?|Alagoas|Alagoas/Sergipe/Ceará/Bahia
+3|Estados do Brasil|Em qual estado nasceu o escritor Graciliano Ramos?|Alagoas (em Quebrangulo)|Alagoas/Pernambuco/Paraíba/Ceará
+4|Estados do Brasil|O Quilombo dos Palmares ficava na Serra da Barriga, hoje em qual estado?|Alagoas|Alagoas/Bahia/Sergipe/Maranhão
+3|Estados do Brasil|Qual capital brasileira é cortada pela linha do Equador?|Macapá|Macapá/Belém/Boa Vista/Manaus
+3|Estados do Brasil|Qual estado do Norte faz fronteira com a Guiana Francesa?|Amapá|Amapá/Acre/Rondônia/Tocantins
+4|Estados do Brasil|A Fortaleza de São José, do século 18, fica em qual capital?|Macapá|Macapá/Natal/Belém/São Luís
+1|Estados do Brasil|Em qual cidade fica o Teatro Amazonas?|Manaus|Manaus/Belém/Macapá/Porto Velho
+2|Estados do Brasil|Em qual cidade do Amazonas acontece a festa dos bois Garantido e Caprichoso?|Parintins|Parintins/Tefé/Itacoatiara/Manacapuru
+3|Estados do Brasil|No Encontro das Águas, o rio Negro se junta a qual rio?|Solimões|Solimões/Madeira/Tapajós/Xingu
+1|Estados do Brasil|Em qual capital fica o Pelourinho?|Salvador|Salvador/Recife/São Luís/Aracaju
+2|Estados do Brasil|Em qual estado fica a Chapada Diamantina?|Bahia|Bahia/Goiás/Mato Grosso/Piauí
+2|Estados do Brasil|Em qual estado fica Porto Seguro, região onde os portugueses chegaram em 1500?|Bahia|Bahia/Pernambuco/Rio de Janeiro/Espírito Santo
+4|Estados do Brasil|Quem foi o primeiro governador-geral do Brasil e fundou Salvador?|Tomé de Sousa|Tomé de Sousa/Mem de Sá/Duarte da Costa/Martim Afonso de Sousa
+2|Estados do Brasil|Em qual estado fica a praia de Jericoacoara?|Ceará|Ceará/Rio Grande do Norte/Maranhão/Piauí
+3|Estados do Brasil|Em qual estado nasceu o escritor José de Alencar?|Ceará|Ceará/Bahia/Rio de Janeiro/Maranhão
+4|Estados do Brasil|Qual foi a primeira província a abolir a escravidão, em 1884?|Ceará|Ceará/Pernambuco/Minas Gerais/São Paulo
+1|Estados do Brasil|Quem foi o arquiteto dos principais palácios de Brasília?|Oscar Niemeyer|Oscar Niemeyer/Aleijadinho/Lina Bo Bardi/Burle Marx
+2|Estados do Brasil|Qual presidente inaugurou Brasília, em 1960?|Juscelino Kubitschek|Juscelino Kubitschek/Getúlio Vargas/Jânio Quadros/João Goulart
+3|Estados do Brasil|Quem fez o Plano Piloto, o projeto urbanístico de Brasília?|Lúcio Costa|Lúcio Costa/Oscar Niemeyer/Burle Marx/Paulo Mendes da Rocha
+2|Estados do Brasil|Qual prato típico do Espírito Santo é feito em panela de barro?|Moqueca capixaba|Moqueca capixaba/Barreado/Tacacá/Feijão tropeiro
+3|Estados do Brasil|Em qual estado fica a formação rochosa Pedra Azul, em Domingos Martins?|Espírito Santo|Espírito Santo/Minas Gerais/Rio de Janeiro/Santa Catarina
+3|Estados do Brasil|Qual fábrica de chocolates nasceu em Vila Velha, no Espírito Santo?|Garoto|Garoto/Lacta/Neugebauer/Cacau Show
+2|Estados do Brasil|Qual cidade de Goiás é famosa pelas águas quentes?|Caldas Novas|Caldas Novas/Anápolis/Catalão/Formosa
+2|Estados do Brasil|Qual fruto com espinhos no caroço é tradicional na comida goiana?|Pequi|Pequi/Cupuaçu/Umbu/Pitanga
+2|Estados do Brasil|Em qual estado fica a Chapada dos Veadeiros?|Goiás|Goiás/Bahia/Mato Grosso/Tocantins
+3|Estados do Brasil|Em qual estado nasceu a poetisa Cora Coralina?|Goiás|Goiás/Minas Gerais/Mato Grosso/São Paulo
+2|Estados do Brasil|Qual parque nacional tem dunas brancas com lagoas de água da chuva?|Lençóis Maranhenses|Lençóis Maranhenses/Jalapão/Chapada Diamantina/Itatiaia
+3|Estados do Brasil|Qual capital brasileira foi fundada por franceses, em 1612?|São Luís|São Luís/Rio de Janeiro/Fortaleza/Belém
+3|Estados do Brasil|Qual refrigerante cor-de-rosa é símbolo do Maranhão?|Guaraná Jesus|Guaraná Jesus/Cajuína/Tubaína/Mineirinho
+2|Estados do Brasil|Em qual estado fica a Chapada dos Guimarães?|Mato Grosso|Mato Grosso/Mato Grosso do Sul/Goiás/Rondônia
+2|Estados do Brasil|Qual estado é o maior produtor de soja do Brasil?|Mato Grosso|Mato Grosso/Paraná/Bahia/Minas Gerais
+4|Estados do Brasil|Qual cidade foi a primeira capital de Mato Grosso?|Vila Bela da Santíssima Trindade|Vila Bela da Santíssima Trindade/Cáceres/Rondonópolis/Corumbá
+2|Estados do Brasil|Bonito, famosa pelos rios transparentes, fica em qual estado?|Mato Grosso do Sul|Mato Grosso do Sul/Goiás/Paraná/Tocantins
+3|Estados do Brasil|Mato Grosso do Sul foi criado a partir da divisão de qual estado?|Mato Grosso|Mato Grosso/Goiás/Paraná/São Paulo
+2|Estados do Brasil|Qual bebida gelada de erva-mate é típica de Mato Grosso do Sul?|Tereré|Tereré/Chimarrão/Cajuína/Aluá
+3|Estados do Brasil|Qual cidade sul-mato-grossense é chamada de Capital do Pantanal?|Corumbá|Corumbá/Dourados/Três Lagoas/Ponta Porã
+1|Estados do Brasil|O doce mineiro Romeu e Julieta junta queijo com o quê?|Goiabada|Goiabada/Doce de leite/Rapadura/Banana
+2|Estados do Brasil|Qual serra mineira dá nome a um queijo famoso?|Canastra|Canastra/Caraça/Mantiqueira/Moeda
+2|Estados do Brasil|Em qual capital fica o mercado Ver-o-Peso?|Belém|Belém/Manaus/São Luís/Macapá
+1|Estados do Brasil|Qual fruta roxa é muito consumida no Pará, até com peixe?|Açaí|Açaí/Jabuticaba/Uva/Amora
+3|Estados do Brasil|Em qual estado fica Alter do Chão, com suas praias de rio?|Pará|Pará/Amazonas/Tocantins/Amapá
+3|Estados do Brasil|Qual grande ilha do Pará é famosa pela criação de búfalos?|Ilha do Marajó|Ilha do Marajó/Ilha do Bananal/Ilha do Mel/Ilha de Itaparica
+3|Estados do Brasil|Em qual estado fica a Ponta do Seixas, o ponto mais oriental das Américas?|Paraíba|Paraíba/Rio Grande do Norte/Pernambuco/Alagoas
+2|Estados do Brasil|Qual cidade da Paraíba é conhecida pelo Maior São João do Mundo?|Campina Grande|Campina Grande/Patos/Sousa/Cajazeiras
+4|Estados do Brasil|Em qual estado nasceu Ariano Suassuna, autor de O Auto da Compadecida?|Paraíba|Paraíba/Pernambuco/Ceará/Alagoas
+1|Estados do Brasil|As Cataratas do Iguaçu, no lado brasileiro, ficam em qual estado?|Paraná|Paraná/Santa Catarina/São Paulo/Mato Grosso do Sul
+2|Estados do Brasil|Qual usina hidrelétrica fica na fronteira do Paraná com o Paraguai?|Itaipu|Itaipu/Belo Monte/Tucuruí/Furnas
+2|Estados do Brasil|Qual árvore é símbolo do Paraná?|Araucária|Araucária/Ipê-amarelo/Pau-brasil/Buriti
+2|Estados do Brasil|Em qual capital fica o Jardim Botânico com uma grande estufa de vidro?|Curitiba|Curitiba/Porto Alegre/Florianópolis/Campo Grande
+1|Estados do Brasil|Qual ritmo pernambucano é dançado com uma sombrinha colorida?|Frevo|Frevo/Samba/Carimbó/Fandango
+2|Estados do Brasil|Fernando de Noronha pertence a qual estado?|Pernambuco|Pernambuco/Rio Grande do Norte/Bahia/Ceará
+2|Estados do Brasil|Qual cidade histórica fica ao lado do Recife?|Olinda|Olinda/Paraty/Penedo/Cachoeira
+4|Estados do Brasil|Qual conde governou o Recife no tempo dos holandeses?|Maurício de Nassau|Maurício de Nassau/Conde d'Eu/Conde de Assumar/Conde da Cunha
+3|Estados do Brasil|Em qual estado fica a Serra da Capivara, com pinturas rupestres?|Piauí|Piauí/Ceará/Bahia/Maranhão
+2|Estados do Brasil|Qual é a única capital do Nordeste que não fica no litoral?|Teresina|Teresina/Aracaju/Natal/Maceió
+3|Estados do Brasil|O rio Parnaíba separa o Piauí de qual estado?|Maranhão|Maranhão/Ceará/Bahia/Tocantins
+1|Estados do Brasil|O bondinho mais famoso do Rio de Janeiro leva a qual morro?|Pão de Açúcar|Pão de Açúcar/Corcovado/Pedra da Gávea/Dois Irmãos
+2|Estados do Brasil|Em qual cidade fluminense fica o Museu Imperial?|Petrópolis|Petrópolis/Niterói/Paraty/Teresópolis
+1|Estados do Brasil|Qual é o estádio de futebol mais famoso do Rio de Janeiro?|Maracanã|Maracanã/Mineirão/Morumbi/Arena Fonte Nova
+3|Estados do Brasil|Em qual estado fica o maior cajueiro do mundo?|Rio Grande do Norte (em Pirangi)|Rio Grande do Norte/Ceará/Piauí/Paraíba
+2|Estados do Brasil|Natal é conhecida como a Cidade do...|Sol|Sol/Vento/Mar/Sal
+3|Estados do Brasil|Qual estado é o maior produtor de sal marinho do Brasil?|Rio Grande do Norte|Rio Grande do Norte/Rio de Janeiro/Ceará/Bahia
+1|Estados do Brasil|Qual bebida quente os gaúchos tomam na cuia?|Chimarrão|Chimarrão/Tereré/Quentão/Café
+2|Estados do Brasil|Qual cidade gaúcha é famosa pelo Festival de Cinema?|Gramado|Gramado/Pelotas/Bagé/Caxias do Sul
+3|Estados do Brasil|Qual revolta gaúcha durou de 1835 a 1845?|Revolução Farroupilha|Revolução Farroupilha/Cabanagem/Sabinada/Balaiada
+3|Estados do Brasil|Em qual estado do Brasil fica o bioma Pampa?|Rio Grande do Sul|Rio Grande do Sul/Santa Catarina/Paraná/Mato Grosso do Sul
+2|Estados do Brasil|O nome do estado de Rondônia homenageia qual marechal?|Cândido Rondon|Cândido Rondon/Deodoro da Fonseca/Floriano Peixoto/Eurico Dutra
+3|Estados do Brasil|A antiga ferrovia Madeira-Mamoré fica em qual estado?|Rondônia|Rondônia/Acre/Pará/Amazonas
+4|Estados do Brasil|Qual rio banha a cidade de Porto Velho?|Rio Madeira|Rio Madeira/Rio Negro/Rio Branco/Rio Acre
+3|Estados do Brasil|Qual é o estado menos populoso do Brasil?|Roraima|Roraima/Acre/Amapá/Tocantins
+4|Estados do Brasil|O Monte Roraima fica na divisa do Brasil com a Venezuela e qual outro país?|Guiana|Guiana/Suriname/Colômbia/Bolívia
+2|Estados do Brasil|Qual cidade catarinense faz a Oktoberfest mais famosa do Brasil?|Blumenau|Blumenau/Joinville/Chapecó/Lages
+2|Estados do Brasil|Qual capital da Região Sul fica quase toda numa ilha?|Florianópolis|Florianópolis/Porto Alegre/Curitiba/Vitória
+3|Estados do Brasil|Em qual cidade catarinense fica o parque Beto Carrero World?|Penha|Penha/Balneário Camboriú/Itajaí/Bombinhas
+1|Estados do Brasil|Qual é a cidade mais populosa do Brasil?|São Paulo|São Paulo/Rio de Janeiro/Brasília/Salvador
+2|Estados do Brasil|Qual cidade paulista tem o maior porto do Brasil?|Santos|Santos/São Sebastião/Ubatuba/Guarujá
+2|Estados do Brasil|Em qual avenida de São Paulo fica o museu MASP?|Avenida Paulista|Avenida Paulista/Avenida Ipiranga/Avenida Faria Lima/Avenida São João
+3|Estados do Brasil|O cânion do Xingó, em Sergipe, é formado por qual rio?|São Francisco|São Francisco/Parnaíba/Jequitinhonha/Tocantins
+2|Estados do Brasil|O Projeto Tamar, presente em Sergipe, protege qual animal?|Tartaruga marinha|Tartaruga marinha/Peixe-boi/Baleia-jubarte/Arara-azul
+4|Estados do Brasil|Qual foi a primeira capital de Sergipe?|São Cristóvão|São Cristóvão/Laranjeiras/Estância/Itabaiana
+2|Estados do Brasil|Qual é o estado mais novo do Brasil, criado em 1988?|Tocantins|Tocantins/Mato Grosso do Sul/Roraima/Rondônia
+2|Estados do Brasil|Em qual estado fica o Jalapão, famoso pelos fervedouros?|Tocantins|Tocantins/Goiás/Piauí/Pará
+3|Estados do Brasil|Qual capim brilhante vira artesanato no Tocantins?|Capim-dourado|Capim-dourado/Capim-santo/Capim-gordura/Capim-elefante
+4|Estados do Brasil|Qual ilha do Tocantins é considerada a maior ilha fluvial do mundo?|Ilha do Bananal|Ilha do Bananal/Ilha do Marajó/Ilha Grande/Ilha de Tinharé
+1|Biologia|O que as abelhas produzem?|Mel|Mel/Leite/Seda/Azeite
+1|Biologia|Qual parte da planta fica embaixo da terra e absorve água?|Raiz|Raiz/Folha/Flor/Fruto
+1|Biologia|Qual órgão bombeia o sangue pelo corpo?|Coração|Coração/Pulmão/Fígado/Estômago
+1|Biologia|Quantos sentidos principais o ser humano tem, na classificação tradicional?|5|5/3/4/8
+1|Biologia|Em que a lagarta se transforma?|Borboleta|Borboleta/Abelha/Aranha/Minhoca
+1|Biologia|Qual destes animais é mamífero?|Baleia|Baleia/Tubarão/Pinguim/Jacaré
+1|Biologia|Com qual órgão os peixes respiram na água?|Brânquias|Brânquias/Pulmões/Pele/Nadadeiras
+1|Biologia|O que os animais herbívoros comem?|Plantas|Plantas/Carne/Insetos/Peixes
+2|Biologia|Qual é a menor unidade viva do corpo?|Célula|Célula/Átomo/Tecido/Órgão
+2|Biologia|Como se chamam os animais que não têm coluna vertebral?|Invertebrados|Invertebrados/Mamíferos/Répteis/Vertebrados
+2|Biologia|Qual pigmento dá a cor verde às plantas?|Clorofila|Clorofila/Melanina/Hemoglobina/Caroteno
+2|Biologia|Qual órgão filtra o sangue e produz a urina?|Rim|Rim/Fígado/Baço/Pâncreas
+2|Biologia|Quantos dentes, em geral, tem um adulto com todos os sisos?|32|32/20/28/36
+2|Biologia|A que grupo de animais pertence o sapo?|Anfíbios|Anfíbios/Répteis/Peixes/Mamíferos
+2|Biologia|Qual célula do sangue transporta oxigênio?|Glóbulo vermelho|Glóbulo vermelho/Glóbulo branco/Plaqueta/Neurônio
+2|Biologia|Qual vitamina o corpo produz com a ajuda do sol?|Vitamina D|Vitamina D/Vitamina C/Vitamina A/Vitamina K
+2|Biologia|Qual vitamina é abundante na laranja e na acerola?|Vitamina C|Vitamina C/Vitamina D/Vitamina B12/Vitamina K
+2|Biologia|Como se chama a parte da flor que costuma ser colorida?|Pétala|Pétala/Caule/Raiz/Semente
+2|Biologia|Qual inseto transmite a dengue?|Aedes aegypti|Aedes aegypti/Barbeiro/Pulga/Formiga
+2|Biologia|Quantas patas têm os insetos?|6|6/4/8/10
+2|Biologia|Qual é o único mamífero que voa de verdade?|Morcego|Morcego/Esquilo-voador/Avestruz/Gambá
+2|Biologia|Em que órgão a maior parte dos nutrientes é absorvida?|Intestino delgado|Intestino delgado/Estômago/Esôfago/Intestino grosso
+3|Biologia|Qual parte da célula produz energia?|Mitocôndria|Mitocôndria/Ribossomo/Núcleo/Vacúolo
+3|Biologia|Onde fica guardado o DNA nas células humanas, em sua maior parte?|No núcleo|No núcleo/Na membrana/No citoplasma/No ribossomo
+3|Biologia|Quantos cromossomos tem, em geral, uma célula do corpo humano?|46|46/23/44/48
+3|Biologia|Como se chama a divisão celular que gera duas células iguais?|Mitose|Mitose/Meiose/Osmose/Simbiose
+3|Biologia|Qual proteína do sangue transporta o oxigênio?|Hemoglobina|Hemoglobina/Insulina/Queratina/Colágeno
+3|Biologia|Qual proteína forma os cabelos e as unhas?|Queratina|Queratina/Colágeno/Hemoglobina/Miosina
+3|Biologia|Como se chama o vaso que leva o sangue do coração para o corpo?|Artéria|Artéria/Veia/Traqueia/Capilar linfático
+3|Biologia|Quais tipos sanguíneos formam o sistema ABO?|A, B, AB e O|A, B, AB e O/A, B, C e D/A, O, P e Q/AB, BC, CD e O
+3|Biologia|Qual tipo sanguíneo é chamado de doador universal?|O negativo|O negativo/AB positivo/A positivo/B negativo
+3|Biologia|Como se chama o processo em que as plantas perdem água pelas folhas?|Transpiração|Transpiração/Germinação/Polinização/Fermentação
+3|Biologia|Como se chama a relação em que um ser vivo prejudica o outro para viver?|Parasitismo|Parasitismo/Mutualismo/Comensalismo/Cooperação
+3|Biologia|A que reino pertencem os cogumelos?|Fungos|Fungos/Plantas/Animais/Bactérias
+3|Biologia|Quem descreveu as leis da hereditariedade com ervilhas?|Gregor Mendel|Gregor Mendel/Charles Darwin/Louis Pasteur/Robert Hooke
+3|Biologia|Quem descobriu a penicilina?|Alexander Fleming|Alexander Fleming/Louis Pasteur/Marie Curie/Edward Jenner
+3|Biologia|Qual parte do cérebro ajuda a controlar o equilíbrio?|Cerebelo|Cerebelo/Bulbo/Hipotálamo/Córtex visual
+3|Biologia|Como se chama o conjunto de seres da mesma espécie que vivem num lugar?|População|População/Comunidade/Ecossistema/Biosfera
+4|Biologia|Qual base nitrogenada forma par com a adenina no DNA?|Timina|Timina/Citosina/Guanina/Uracila
+4|Biologia|Qual organela faz a fotossíntese?|Cloroplasto|Cloroplasto/Mitocôndria/Lisossomo/Complexo golgiense
+4|Biologia|Qual organela produz as proteínas?|Ribossomo|Ribossomo/Lisossomo/Centríolo/Vacúolo
+4|Biologia|Qual hormônio é ligado à reação de susto e perigo?|Adrenalina|Adrenalina/Insulina/Melatonina/Tiroxina
+4|Biologia|Como se chama a menor estrutura funcional do rim?|Néfron|Néfron/Neurônio/Alvéolo/Axônio
+4|Biologia|Em quais estruturas do pulmão acontece a troca de gases?|Alvéolos|Alvéolos/Brônquios/Néfrons/Pleuras
+4|Biologia|A que grupo de plantas pertencem os pinheiros?|Gimnospermas|Gimnospermas/Angiospermas/Briófitas/Pteridófitas
+4|Biologia|A que grupo de plantas pertencem os musgos?|Briófitas|Briófitas/Pteridófitas/Gimnospermas/Angiospermas
+4|Biologia|Como se chama a divisão celular que forma os gametas?|Meiose|Meiose/Mitose/Clonagem/Brotamento
+4|Biologia|Quem criou o sistema de dois nomes em latim para as espécies?|Carlos Lineu|Carlos Lineu/Aristóteles/Gregor Mendel/Robert Hooke
+4|Biologia|Qual é o nome científico do ser humano?|Homo sapiens|Homo sapiens/Homo erectus/Canis lupus/Pan paniscus
+4|Biologia|Qual doença a falta prolongada de vitamina C causa?|Escorbuto|Escorbuto/Raquitismo/Bócio/Beribéri
+1|Português|Qual é o antônimo de alto?|Baixo|Baixo/Grande/Forte/Longo
+1|Português|Como se escreve o lugar onde moramos?|Casa|Casa/Caza/Kasa/Cassa
+1|Português|Quais são as vogais do alfabeto?|A, E, I, O, U|A, E, I, O, U/A, B, C, D, E/B, C, D, F, G/A, E, I, N, U
+1|Português|Qual é o feminino de rei?|Rainha|Rainha/Reia/Princesa/Reina
+1|Português|Quantas sílabas tem a palavra boneca?|3|3/2/4/5
+1|Português|Qual sinal usamos no fim de uma pergunta?|Ponto de interrogação|Ponto de interrogação/Ponto de exclamação/Vírgula/Dois-pontos
+1|Português|Qual é o plural de flor?|Flores|Flores/Flors/Floris/Florões
+1|Português|Qual é o diminutivo de casa?|Casinha|Casinha/Casarão/Casona/Caseira
+2|Português|Qual palavra está escrita corretamente?|Exceção|Exceção/Excessão/Esceção/Exeção
+2|Português|Qual destas palavras está escrita corretamente?|Ansioso|Ansioso/Ancioso/Anciozo/Ansiozo
+2|Português|Qual forma está correta?|Fazer|Fazer/Fazêr/Fazzer/Faser
+2|Português|Qual é o plural de papel?|Papéis|Papéis/Papeles/Papels/Papéus
+2|Português|Qual é o coletivo de peixes?|Cardume|Cardume/Manada/Matilha/Rebanho
+2|Português|Qual é o coletivo de estrelas?|Constelação|Constelação/Arquipélago/Enxame/Pomar
+2|Português|Qual é o coletivo de ilhas?|Arquipélago|Arquipélago/Constelação/Cordilheira/Frota
+2|Português|Na frase "O menino correu", qual é o verbo?|Correu|Correu/Menino/O/Não há verbo
+2|Português|Na frase "A flor é bonita", qual palavra é adjetivo?|Bonita|Bonita/Flor/A/É
+2|Português|Qual é um sinônimo de feliz?|Contente|Contente/Zangado/Cansado/Calmo
+2|Português|Qual é o antônimo de generoso?|Avarento|Avarento/Bondoso/Corajoso/Curioso
+2|Português|Complete o ditado: Quem com ferro fere...|Com ferro será ferido|Com ferro será ferido/Vai para longe/Pede perdão/Fica sem ferro
+2|Português|Complete o ditado: Mais vale um pássaro na mão...|Do que dois voando|Do que dois voando/Do que um no ninho/Do que nenhum/Do que três na gaiola
+2|Português|Complete o ditado: Cavalo dado...|Não se olha os dentes|Não se olha os dentes/Não se vende/Corre mais/Não se monta
+2|Português|Qual frase sobre o tempo está correta?|Há dois anos moro aqui|Há dois anos moro aqui/A dois anos moro aqui/Àh dois anos moro aqui/À dois anos moro aqui
+2|Português|Qual forma completa a frase: "Ela está ... cansada hoje"?|Meio|Meio/Meia/Meios/Meias
+3|Português|Qual frase com o verbo fazer está correta?|Fazia dez anos que não o via|Fazia dez anos que não o via/Faziam dez anos que não o via/Fazia dez anos que não via ele/Faziam dez anos que não lhe via
+3|Português|Qual é a escrita correta de quem faz o bem aos outros?|Beneficente|Beneficente/Beneficiente/Benefiscente/Benificente
+3|Português|Qual é a escrita correta de uma vantagem especial?|Privilégio|Privilégio/Previlégio/Privilejo/Previléjio
+3|Português|Qual destas palavras tem um dígrafo?|Chuva|Chuva/Prato/Blusa/Livro
+3|Português|Qual destas palavras é oxítona?|Café|Café/Mesa/Lâmpada/Árvore
+3|Português|Qual destas palavras é proparoxítona?|Médico|Médico/Amigo/Jacaré/Papel
+3|Português|Qual é o plural de "pastel"?|Pastéis|Pastéis/Pasteles/Pastels/Pasteizes
+3|Português|Que classe de palavra é "rapidamente"?|Advérbio|Advérbio/Adjetivo/Substantivo/Verbo
+3|Português|Que classe de palavra é "porém"?|Conjunção|Conjunção/Preposição/Pronome/Advérbio
+3|Português|Que classe de palavra é "nós"?|Pronome|Pronome/Artigo/Verbo/Preposição
+3|Português|Em "ele é forte como um touro", qual figura de linguagem aparece?|Comparação|Comparação/Metonímia/Hipérbole/Eufemismo
+3|Português|Em "o vento cantava na janela", qual figura de linguagem aparece?|Personificação|Personificação/Antítese/Eufemismo/Comparação
+3|Português|Qual é o coletivo de lenha amarrada?|Feixe|Feixe/Penca/Réstia/Cacho
+3|Português|Qual palavra é o oposto de "emergir"?|Imergir|Imergir/Emigrar/Eminente/Imigrar
+3|Português|O que quer dizer a palavra "efêmero"?|Que dura pouco|Que dura pouco/Que é muito antigo/Que faz barulho/Que é perigoso
+3|Português|Qual frase usa a crase corretamente?|Vou à escola|Vou à escola/Vou à pé/Comecei à estudar/Falei à ele
+4|Português|O que quer dizer a palavra "prolixo"?|Que fala demais|Que fala demais/Que é econômico/Que é elegante/Que é mentiroso
+4|Português|Qual é o superlativo erudito de "doce"?|Dulcíssimo|Dulcíssimo/Docérrimo/Docilíssimo/Adocicado
+4|Português|Qual é o superlativo erudito de "amigo"?|Amicíssimo|Amicíssimo/Amiguérrimo/Amigão/Amigável
+4|Português|Qual é o coletivo de camelos?|Cáfila|Cáfila/Récua/Alcateia/Vara
+4|Português|Qual é o sujeito em "Choveu muito ontem"?|A oração não tem sujeito|A oração não tem sujeito/Muito/Ontem/Chuva
+4|Português|Em "Vendem-se casas", qual é o sujeito?|Casas|Casas/Se/Vendedores/Não existe
+4|Português|Qual figura de linguagem junta ideias opostas, como "claro e escuro"?|Antítese|Antítese/Aliteração/Metonímia/Catacrese
+4|Português|Em "li Machado de Assis", trocando a obra pelo autor, que figura há?|Metonímia|Metonímia/Metáfora/Hipérbole/Ironia
+4|Português|O que quer dizer "ratificar"?|Confirmar|Confirmar/Corrigir/Dividir/Cancelar
+4|Português|O que quer dizer "retificar"?|Corrigir|Corrigir/Confirmar/Repetir/Elogiar
+1|Inglês|Como se diz cachorro em inglês?|Dog|Dog/Cat/Bird/Fish
+1|Inglês|Como se diz obrigado em inglês?|Thank you|Thank you/Please/Sorry/Good night
+1|Inglês|O que quer dizer good morning?|Bom dia|Bom dia/Boa noite/Até logo/Boa sorte
+1|Inglês|Que cor é red, em inglês?|Vermelho|Vermelho/Azul/Verde/Amarelo
+1|Inglês|Que cor é blue, em inglês?|Azul|Azul/Preto/Branco/Vermelho
+1|Inglês|Que número é seven?|7|7/6/11/17
+1|Inglês|O que quer dizer house?|Casa|Casa/Cavalo/Hora/Rua
+1|Inglês|O que quer dizer water?|Água|Água/Fogo/Leite/Vento
+1|Inglês|Como se diz mãe em inglês?|Mother|Mother/Father/Sister/Brother
+1|Inglês|O que quer dizer I love you?|Eu amo você|Eu amo você/Eu vi você/Eu ajudo você/Eu conheço você
+2|Inglês|O que quer dizer breakfast?|Café da manhã|Café da manhã/Almoço/Jantar/Sobremesa
+2|Inglês|Que dia da semana é Wednesday?|Quarta-feira|Quarta-feira/Terça-feira/Quinta-feira/Segunda-feira
+2|Inglês|Que dia da semana é Thursday?|Quinta-feira|Quinta-feira/Terça-feira/Quarta-feira/Sexta-feira
+2|Inglês|Qual é o plural de child?|Children|Children/Childs/Childes/Childrens
+2|Inglês|Qual é o plural de man?|Men|Men/Mans/Mens/Manes
+2|Inglês|Como se diz janela em inglês?|Window|Window/Door/Wall/Wind
+2|Inglês|O que quer dizer kitchen?|Cozinha|Cozinha/Frango/Banheiro/Quarto
+2|Inglês|O que quer dizer chicken?|Frango|Frango/Cozinha/Porco/Peixe
+2|Inglês|Como se diz neve em inglês?|Snow|Snow/Rain/Slow/Show
+2|Inglês|Qual é o passado de go?|Went|Went/Goed/Goes/Going
+2|Inglês|Complete: She ... my sister.|Is|Is/Are/Am/Be
+2|Inglês|O que quer dizer grandmother?|Avó|Avó/Madrinha/Tia/Madrasta
+2|Inglês|Como se diz livro em inglês?|Book|Book/Look/Notebook/Page
+2|Inglês|Que estação do ano é winter?|Inverno|Inverno/Verão/Outono/Primavera
+2|Inglês|O que quer dizer happy birthday?|Feliz aniversário|Feliz aniversário/Feliz Natal/Boa viagem/Bom descanso
+2|Inglês|O que quer dizer God bless you?|Deus abençoe você|Deus abençoe você/Deus está aqui/Até amanhã/Boa sorte
+3|Inglês|O que quer dizer a palavra pretend?|Fingir|Fingir/Pretender/Prender/Prestar
+3|Inglês|O que quer dizer a palavra library?|Biblioteca|Biblioteca/Livraria/Liberdade/Livro
+3|Inglês|O que quer dizer a palavra parents?|Pais|Pais/Parentes/Padrinhos/Primos
+3|Inglês|O que quer dizer a palavra push, vista em portas?|Empurre|Empurre/Puxe/Feche/Entre
+3|Inglês|O que quer dizer a palavra actually?|Na verdade|Na verdade/Atualmente/Antigamente/Ativamente
+3|Inglês|Qual é o passado de buy?|Bought|Bought/Buyed/Brought/Built
+3|Inglês|Qual é o passado de eat?|Ate|Ate/Eated/Eaten/Eating
+3|Inglês|Qual é o comparativo de good?|Better|Better/Gooder/Best/More good
+3|Inglês|Complete: There ... many people here.|Are|Are/Is/Am/Be
+3|Inglês|O que quer dizer weather?|Clima, tempo|Clima, tempo/Se/Onde/Couro
+3|Inglês|Como se diz sexta-feira em inglês?|Friday|Friday/Thursday/Sunday/Saturday
+3|Inglês|O que quer dizer butterfly?|Borboleta|Borboleta/Manteiga/Mosca/Libélula
+3|Inglês|O que quer dizer thirsty?|Com sede|Com sede/Com sono/Trinta/Terceiro
+3|Inglês|Qual pergunta usamos para saber a idade?|How old are you?|How old are you?/How are you?/Where are you?/Who are you?
+4|Inglês|O que quer dizer a palavra eventually?|Finalmente, no fim|Finalmente, no fim/Eventualmente/Raramente/Imediatamente
+4|Inglês|O que quer dizer a expressão "a piece of cake"?|Algo muito fácil|Algo muito fácil/Uma festa/Um pedaço caro/Uma mentira
+4|Inglês|O que quer dizer a expressão "break a leg"?|Boa sorte|Boa sorte/Tome cuidado/Ande logo/Que azar
+4|Inglês|O que quer dizer a expressão "it's raining cats and dogs"?|Chove muito forte|Chove muito forte/Há animais soltos/O tempo está seco/Vai nevar
+4|Inglês|Qual é o particípio de write?|Written|Written/Wrote/Writed/Writing
+4|Inglês|Qual é o plural de mouse, o animal?|Mice|Mice/Mouses/Mices/Mousen
+4|Inglês|O que quer dizer the day after tomorrow?|Depois de amanhã|Depois de amanhã/Anteontem/Amanhã cedo/Na semana que vem
+4|Inglês|O que quer dizer though, em "though it was late"?|Embora|Embora/Através/Pensamento/Portanto
+4|Inglês|Complete: If I ... you, I would study more.|Were|Were/Am/Be/Been
+4|Inglês|O que quer dizer the Lord is my shepherd?|O Senhor é o meu pastor|O Senhor é o meu pastor/O Senhor é a minha luz/O Senhor é o meu escudo/O Senhor é a minha rocha
+1|Espanhol|Como se diz obrigado em espanhol?|Gracias|Gracias/Por favor/Adiós/Hola
+1|Espanhol|O que quer dizer hola?|Olá|Olá/Hora/Tchau/Onda
+1|Espanhol|O que quer dizer perro?|Cachorro|Cachorro/Porém/Gato/Pera
+1|Espanhol|O que quer dizer agua, em espanhol?|Água|Água/Agulha/Égua/Areia
+1|Espanhol|Que número é diez?|10|10/2/6/12
+1|Espanhol|O que quer dizer buenos días?|Bom dia|Bom dia/Boa noite/Boa sorte/Bons sonhos
+1|Espanhol|O que quer dizer por favor, em espanhol?|Por favor|Por favor/De nada/Desculpe/Até logo
+1|Espanhol|O que quer dizer hermano?|Irmão|Irmão/Primo/Alemão/Homem
+1|Espanhol|O que quer dizer manzana?|Maçã|Maçã/Manga/Manhã/Mesa
+1|Espanhol|O que quer dizer leche?|Leite|Leite/Queijo/Mel/Manteiga
+1|Espanhol|O que quer dizer gato, em espanhol?|Gato|Gato/Galo/Rato/Garfo
+2|Espanhol|Que cor é rojo?|Vermelho|Vermelho/Roxo/Rosa/Laranja
+2|Espanhol|Que cor é amarillo?|Amarelo|Amarelo/Marrom/Azul/Vermelho
+2|Espanhol|O que quer dizer ventana?|Janela|Janela/Vento/Porta/Venda
+2|Espanhol|O que quer dizer calle?|Rua|Rua/Calça/Calor/Canto
+2|Espanhol|O que quer dizer pollo?|Frango|Frango/Polvo/Porco/Pão
+2|Espanhol|O que quer dizer silla?|Cadeira|Cadeira/Mesa/Sela/Sala
+2|Espanhol|O que quer dizer cuchara?|Colher|Colher/Faca/Garfo/Xícara
+2|Espanhol|O que quer dizer cuchillo?|Faca|Faca/Colher/Garfo/Coelho
+2|Espanhol|O que quer dizer abuelo?|Avô|Avô/Tio/Abelha/Pai
+2|Espanhol|O que quer dizer hijo?|Filho|Filho/Figo/Sobrinho/Irmão
+2|Espanhol|O que quer dizer mañana?|Amanhã ou manhã|Amanhã ou manhã/Ontem/Maçã/Montanha
+2|Espanhol|O que quer dizer ayer?|Ontem|Ontem/Hoje/Amanhã/Agora
+2|Espanhol|O que quer dizer lunes?|Segunda-feira|Segunda-feira/Domingo/Terça-feira/Lua cheia
+2|Espanhol|O que quer dizer miércoles?|Quarta-feira|Quarta-feira/Terça-feira/Sexta-feira/Mercado
+2|Espanhol|O que quer dizer feliz cumpleaños?|Feliz aniversário|Feliz aniversário/Feliz Natal/Feliz ano-novo/Boa viagem
+3|Espanhol|O que quer dizer apellido?|Sobrenome|Sobrenome/Apelido/Aparelho/Endereço
+3|Espanhol|O que quer dizer exquisito?|Delicioso|Delicioso/Esquisito/Estranho/Escuro
+3|Espanhol|O que quer dizer rato, em espanhol?|Momento|Momento/Rato/Raio/Rabo
+3|Espanhol|O que quer dizer oficina, em espanhol?|Escritório|Escritório/Oficina mecânica/Loja/Fábrica
+3|Espanhol|O que quer dizer taller?|Oficina|Oficina/Talher/Altura/Prato
+3|Espanhol|O que quer dizer vaso, em espanhol?|Copo|Copo/Vaso de flor/Prato/Balde
+3|Espanhol|O que quer dizer largo, em espanhol?|Comprido|Comprido/Largo/Estreito/Gordo
+3|Espanhol|O que quer dizer borracha, em espanhol?|Bêbada|Bêbada/Borracha escolar/Pneu/Suja
+3|Espanhol|O que quer dizer cena, em espanhol?|Jantar|Jantar/Cena de filme/Senha/Almoço
+3|Espanhol|O que quer dizer escoba?|Vassoura|Vassoura/Escova/Escada/Escola
+3|Espanhol|O que quer dizer todavía?|Ainda|Ainda/Todavia/Sempre/Todo dia
+3|Espanhol|O que quer dizer zurdo?|Canhoto|Canhoto/Surdo/Cego/Zangado
+3|Espanhol|O que quer dizer basura?|Lixo|Lixo/Base/Vassoura/Barro
+3|Espanhol|O que quer dizer saco, em espanhol da América do Sul?|Paletó|Paletó/Sacola/Calça/Camiseta
+3|Espanhol|Qual é o artigo correto: "... agua fría"?|El|El/La/Los/Las
+4|Espanhol|O que quer dizer embarazada?|Grávida|Grávida/Envergonhada/Embaraçada/Cansada
+4|Espanhol|O que quer dizer pastel, em espanhol?|Bolo|Bolo/Pastel frito/Pasta de dente/Massa de pão
+4|Espanhol|O que quer dizer tirar, em espanhol?|Jogar, lançar|Jogar, lançar/Retirar/Pintar/Guardar
+4|Espanhol|O que quer dizer sin embargo?|No entanto|No entanto/Sem demora/Sem barco/Com certeza
+4|Espanhol|O que quer dizer ojalá?|Tomara|Tomara/Olhe lá/Nunca/Agora mesmo
+4|Espanhol|O que quer dizer cerca, em espanhol?|Perto|Perto/Cerca de arame/Longe/Certo
+4|Espanhol|Qual é o passado de "yo tengo"?|Yo tuve|Yo tuve/Yo tení/Yo tuvo/Yo teno
+4|Espanhol|O que quer dizer ceniza?|Cinza|Cinza/Cenoura/Cereja/Cinzel
+4|Espanhol|O que quer dizer el Señor es mi pastor?|O Senhor é o meu pastor|O Senhor é o meu pastor/O Senhor é a minha paz/O Senhor é a minha força/O Senhor é o meu pão
+1|Física e química|O que acontece com a água no congelador?|Vira gelo|Vira gelo/Vira vapor/Vira sal/Fica quente
+1|Física e química|Qual instrumento mede a temperatura?|Termômetro|Termômetro/Balança/Régua/Relógio
+1|Física e química|Quais são os três estados físicos mais conhecidos da matéria?|Sólido, líquido e gasoso|Sólido, líquido e gasoso/Quente, morno e frio/Duro, mole e fino/Leve, médio e pesado
+1|Física e química|Qual objeto atrai pregos de ferro?|Ímã|Ímã/Vidro/Madeira/Borracha
+2|Física e química|Qual é a fórmula química da água?|H2O|H2O/CO2/O2/NaCl
+2|Física e química|Que força nos mantém no chão?|Gravidade|Gravidade/Magnetismo/Atrito/Pressão
+2|Física e química|Qual é a fórmula do sal de cozinha?|NaCl|NaCl/H2O/CaCO3/KOH
+2|Física e química|Qual gás precisamos respirar para viver?|Oxigênio|Oxigênio/Hélio/Gás carbônico/Metano
+2|Física e química|O que é mais rápido?|A luz|A luz/O som/Um avião a jato/Um foguete
+2|Física e química|Como se chama a passagem do líquido para o gasoso?|Vaporização|Vaporização/Fusão/Solidificação/Condensação
+2|Física e química|Como se chama a passagem do sólido para o líquido?|Fusão|Fusão/Sublimação/Condensação/Solidificação
+3|Física e química|Qual é o símbolo químico do ferro?|Fe|Fe/Fr/F/Ir
+3|Física e química|Qual é o símbolo químico da prata?|Ag|Ag/Pr/Au/Pt
+3|Física e química|Qual é o símbolo químico do sódio?|Na|Na/So/S/Sd
+3|Física e química|Em que unidade se mede a força no Sistema Internacional?|Newton|Newton/Watt/Joule/Volt
+3|Física e química|Em que unidade se mede a potência elétrica?|Watt|Watt/Newton/Pascal/Ohm
+3|Física e química|Em que unidade se mede a resistência elétrica?|Ohm|Ohm/Volt/Ampere/Watt
+3|Física e química|Qual cientista formulou a lei da gravitação universal?|Isaac Newton|Isaac Newton/Albert Einstein/Galileu Galilei/Blaise Pascal
+3|Física e química|Qual é o pH da água pura a 25 graus?|7|7/0/5/14
+3|Física e química|Quais partículas têm carga negativa no átomo?|Elétrons|Elétrons/Prótons/Nêutrons/Núcleos
+3|Física e química|Como se chama a tabela que organiza os elementos químicos?|Tabela periódica|Tabela periódica/Tabela atômica de Newton/Tabela de Pitágoras/Tabela de massas
+3|Física e química|Qual gás é mais abundante no ar que respiramos?|Nitrogênio|Nitrogênio/Oxigênio/Gás carbônico/Hidrogênio
+4|Física e química|Qual é a velocidade aproximada da luz no vácuo?|300 mil km por segundo|300 mil km por segundo/30 mil km por segundo/3 milhões de km por segundo/340 metros por segundo
+4|Física e química|Quem criou a primeira versão aceita da tabela periódica?|Dmitri Mendeleev|Dmitri Mendeleev/Antoine Lavoisier/John Dalton/Niels Bohr
+4|Física e química|Quem ganhou o Prêmio Nobel de Física e também o de Química?|Marie Curie|Marie Curie/Albert Einstein/Isaac Newton/Niels Bohr
+4|Física e química|Qual elemento tem número atômico 6?|Carbono|Carbono/Oxigênio/Nitrogênio/Boro
+4|Física e química|Qual metal é líquido à temperatura ambiente?|Mercúrio|Mercúrio/Chumbo/Alumínio/Estanho
+4|Física e química|Qual lei diz que toda ação tem uma reação igual e contrária?|Terceira lei de Newton|Terceira lei de Newton/Primeira lei de Newton/Lei de Ohm/Lei de Boyle
+4|Física e química|Qual é o elemento químico de símbolo K?|Potássio|Potássio/Criptônio/Cálcio/Fósforo
+4|Física e química|Como se chama a passagem direta do sólido para o gasoso?|Sublimação|Sublimação/Fusão/Condensação/Ebulição
+4|Física e química|Qual cientista disse: "na natureza nada se cria, nada se perde, tudo se transforma"?|Antoine Lavoisier|Antoine Lavoisier/Isaac Newton/Galileu Galilei/Louis Pasteur
+4|Física e química|Qual é a fórmula do gás ozônio?|O3|O3/O2/CO/NO2
+1|História|Quem eram os primeiros habitantes do Brasil?|Os povos indígenas|Os povos indígenas/Os portugueses/Os holandeses/Os espanhóis
+1|História|Que data o Brasil comemora em 21 de abril?|Dia de Tiradentes|Dia de Tiradentes/Proclamação da República/Dia do Trabalho/Independência
+2|História|Qual árvore deu nome ao Brasil?|Pau-brasil|Pau-brasil/Ipê/Jequitibá/Araucária
+2|História|Em que ano a escravidão foi abolida no Brasil?|1888|1888/1822/1889/1850
+2|História|Em qual cidade a corte portuguesa se instalou depois de 1808?|Rio de Janeiro|Rio de Janeiro/Salvador/São Paulo/Ouro Preto
+2|História|Quem inventou o 14-Bis e voou em Paris em 1906?|Santos Dumont|Santos Dumont/Bartolomeu de Gusmão/Orville Wright/Thomas Edison
+2|História|Em que ano começou a Primeira Guerra Mundial?|1914|1914/1918/1939/1900
+3|História|Em que ano a família real portuguesa chegou ao Brasil?|1808|1808/1789/1822/1831
+3|História|Qual presidente criou a CLT, em 1943?|Getúlio Vargas|Getúlio Vargas/Juscelino Kubitschek/Eurico Dutra/Jânio Quadros
+3|História|Em que ano aconteceu a Revolução Francesa?|1789|1789/1776/1815/1848
+3|História|Qual país perdeu a Guerra do Paraguai para a Tríplice Aliança?|Paraguai|Paraguai/Uruguai/Argentina/Bolívia
+3|História|Em qual rio nasceu a civilização do Egito antigo?|Nilo|Nilo/Tigre/Jordão/Ganges
+4|História|Quais países formaram a Tríplice Aliança contra o Paraguai?|Brasil, Argentina e Uruguai|Brasil, Argentina e Uruguai/Brasil, Chile e Peru/Argentina, Bolívia e Chile/Brasil, Bolívia e Uruguai
+4|História|Qual lei de 1850 proibiu o tráfico de escravos para o Brasil?|Lei Eusébio de Queirós|Lei Eusébio de Queirós/Lei Áurea/Lei do Ventre Livre/Lei dos Sexagenários
+4|História|Em que ano foi promulgada a atual Constituição do Brasil?|1988|1988/1967/1985/1946
+4|História|Qual imperador governou o Brasil por mais tempo?|Dom Pedro II|Dom Pedro II/Dom Pedro I/Dom João VI/Dom Miguel
+4|História|Quem liderou a resistência em Canudos?|Antônio Conselheiro|Antônio Conselheiro/Lampião/Padre Cícero/João Cândido
+1|Geografia|Quantos continentes são ensinados, em geral, nas escolas do Brasil?|6|6/4/5/9
+1|Geografia|Em qual ponto cardeal o Sol nasce?|Leste|Leste/Oeste/Norte/Sul
+2|Geografia|Qual é o maior oceano do mundo?|Pacífico|Pacífico/Atlântico/Índico/Ártico
+2|Geografia|Qual é a maior floresta tropical do mundo?|Amazônica|Amazônica/Do Congo/Mata Atlântica/Negra
+2|Geografia|Em qual continente fica o Egito?|África|África/Ásia/Europa/Oceania
+2|Geografia|Qual linha imaginária divide a Terra em Norte e Sul?|Equador|Equador/Greenwich/Trópico de Câncer/Trópico de Capricórnio
+3|Geografia|Qual é a montanha mais alta do mundo?|Monte Everest|Monte Everest/K2/Aconcágua/Kilimanjaro
+2|Geografia|Qual lago muito salgado fica entre Israel e a Jordânia?|Mar Morto|Mar Morto/Mar Vermelho/Mar Negro/Mar Cáspio
+3|Geografia|Qual é o maior país do mundo em área?|Rússia|Rússia/Canadá/China/Estados Unidos
+3|Geografia|Qual bioma cobre o sertão do Nordeste e parte do norte de Minas?|Caatinga|Caatinga/Pampa/Pantanal/Mata Atlântica
+4|Geografia|Qual é a montanha mais alta das Américas?|Aconcágua|Aconcágua/Monte Denali/Pico da Neblina/Chimborazo
+4|Geografia|Qual meridiano serve de base para os fusos horários?|Greenwich|Greenwich/Equador/Tordesilhas/Capricórnio
+3|Estados do Brasil|Qual é a capital do Acre?|Rio Branco|Rio Branco/Palmas/Macapá/Porto Velho
+3|Estados do Brasil|Como se chama quem nasce no estado do Acre?|Acriano|Acriano/Amazonense/Paraense/Tocantinense
+2|Estados do Brasil|Qual é a capital de Alagoas?|Maceió|Maceió/Fortaleza/João Pessoa/São Luís
+2|Estados do Brasil|Como se chama quem nasce no estado de Alagoas?|Alagoano|Alagoano/Pernambucano/Potiguar/Paraibano
+3|Estados do Brasil|Qual é a capital do Amapá?|Macapá|Macapá/Rio Branco/Porto Velho/Manaus
+3|Estados do Brasil|Como se chama quem nasce no estado do Amapá?|Amapaense|Amapaense/Acriano/Paraense/Amazonense
+1|Estados do Brasil|Qual é a capital do Amazonas?|Manaus|Manaus/Rio Branco/Belém/Palmas
+1|Estados do Brasil|Como se chama quem nasce no estado do Amazonas?|Amazonense|Amazonense/Paraense/Rondoniense/Roraimense
+1|Estados do Brasil|Qual é a capital da Bahia?|Salvador|Salvador/Fortaleza/São Luís/Recife
+1|Estados do Brasil|Como se chama quem nasce no estado da Bahia?|Baiano|Baiano/Potiguar/Sergipano/Paraibano
+1|Estados do Brasil|Qual é a capital do Ceará?|Fortaleza|Fortaleza/Recife/Maceió/Natal
+1|Estados do Brasil|Como se chama quem nasce no estado do Ceará?|Cearense|Cearense/Pernambucano/Alagoano/Paraibano
+2|Estados do Brasil|Como se chama quem nasce no estado do Espírito Santo?|Capixaba|Capixaba/Paulista/Fluminense/Mineiro
+2|Estados do Brasil|Qual é a capital de Goiás?|Goiânia|Goiânia/Cuiabá/Campo Grande/Salvador
+2|Estados do Brasil|Como se chama quem nasce no estado de Goiás?|Goiano|Goiano/Sul-mato-grossense/Mato-grossense/Paraense
+2|Estados do Brasil|Qual é a capital do Maranhão?|São Luís|São Luís/Maceió/João Pessoa/Teresina
+2|Estados do Brasil|Como se chama quem nasce no estado do Maranhão?|Maranhense|Maranhense/Piauiense/Cearense/Paraibano
+2|Estados do Brasil|Qual é a capital de Mato Grosso?|Cuiabá|Cuiabá/Goiânia/Campo Grande/Teresina
+2|Estados do Brasil|Como se chama quem nasce no estado de Mato Grosso?|Mato-grossense|Mato-grossense/Pantaneiro/Goiano/Mato-grossino
+2|Estados do Brasil|Qual é a capital de Mato Grosso do Sul?|Campo Grande|Campo Grande/Cuiabá/Goiânia/Rio Branco
+2|Estados do Brasil|Como se chama quem nasce no estado de Mato Grosso do Sul?|Sul-mato-grossense|Sul-mato-grossense/Pantaneiro/Goiano/Mato-grossino
+1|Estados do Brasil|Como se chama quem nasce no estado de Minas Gerais?|Mineiro|Mineiro/Fluminense/Paulista/Capixaba
+2|Estados do Brasil|Qual é a capital do Pará?|Belém|Belém/Porto Velho/Macapá/Palmas
+2|Estados do Brasil|Como se chama quem nasce no estado do Pará?|Paraense|Paraense/Tocantinense/Amazonense/Rondoniense
+2|Estados do Brasil|Qual é a capital da Paraíba?|João Pessoa|João Pessoa/Teresina/Salvador/Fortaleza
+2|Estados do Brasil|Como se chama quem nasce no estado da Paraíba?|Paraibano|Paraibano/Baiano/Pernambucano/Piauiense
+1|Estados do Brasil|Qual é a capital do Paraná?|Curitiba|Curitiba/Porto Alegre/Florianópolis/Maceió
+1|Estados do Brasil|Como se chama quem nasce no estado do Paraná?|Paranaense|Paranaense/Catarinense/Gaúcho/Paraibano
+1|Estados do Brasil|Qual é a capital de Pernambuco?|Recife|Recife/Natal/São Luís/Maceió
+1|Estados do Brasil|Como se chama quem nasce no estado de Pernambuco?|Pernambucano|Pernambucano/Maranhense/Paraibano/Potiguar
+2|Estados do Brasil|Qual é a capital do Piauí?|Teresina|Teresina/São Luís/Recife/João Pessoa
+2|Estados do Brasil|Como se chama quem nasce no estado do Piauí?|Piauiense|Piauiense/Alagoano/Pernambucano/Maranhense
+3|Estados do Brasil|Como se chama quem nasce no estado do Rio de Janeiro?|Fluminense|Fluminense/Carioca/Capixaba/Mineiro
+3|Estados do Brasil|Qual é a capital do Rio Grande do Norte?|Natal|Natal/São Luís/Teresina/Maceió
+3|Estados do Brasil|Como se chama quem nasce no estado do Rio Grande do Norte?|Potiguar|Potiguar/Paraibano/Baiano/Alagoano
+1|Estados do Brasil|Qual é a capital do Rio Grande do Sul?|Porto Alegre|Porto Alegre/Curitiba/Florianópolis/Recife
+1|Estados do Brasil|Como se chama quem nasce no estado do Rio Grande do Sul?|Gaúcho|Gaúcho/Catarinense/Paranaense/Maranhense
+3|Estados do Brasil|Qual é a capital de Rondônia?|Porto Velho|Porto Velho/Rio Branco/Belém/Macapá
+3|Estados do Brasil|Como se chama quem nasce no estado de Rondônia?|Rondoniense|Rondoniense/Acriano/Amazonense/Tocantinense
+2|Estados do Brasil|Qual é a capital de Santa Catarina?|Florianópolis|Florianópolis/Curitiba/Porto Alegre/Belém
+2|Estados do Brasil|Como se chama quem nasce no estado de Santa Catarina?|Catarinense|Catarinense/Gaúcho/Paranaense/Sul-mato-grossense
+2|Estados do Brasil|Como se chama quem nasce no estado de São Paulo?|Paulista|Paulista/Mineiro/Fluminense/Capixaba
+2|Estados do Brasil|Qual é a capital de Sergipe?|Aracaju|Aracaju/Fortaleza/Maceió/Recife
+2|Estados do Brasil|Como se chama quem nasce no estado de Sergipe?|Sergipano|Sergipano/Baiano/Paraibano/Pernambucano
+3|Estados do Brasil|Qual é a capital do Tocantins?|Palmas|Palmas/Manaus/Belém/Porto Velho
+3|Estados do Brasil|Como se chama quem nasce no estado do Tocantins?|Tocantinense|Tocantinense/Roraimense/Acriano/Amazonense
+2|Estados do Brasil|Qual é a sigla do Maranhão?|MA|MA/MR/MN/MT
+2|Estados do Brasil|Qual é a sigla de Mato Grosso?|MT|MT/MG/MS/MA
+2|Estados do Brasil|Qual é a sigla de Mato Grosso do Sul?|MS|MS/MT/SM/MA
+2|Estados do Brasil|Qual é a sigla do Pará?|PA|PA/PR/PB/AP
+2|Estados do Brasil|Qual é a sigla da Paraíba?|PB|PB/PA/PI/PR
+1|Estados do Brasil|Qual é a sigla do Paraná?|PR|PR/PA/PN/PI
+1|Estados do Brasil|Qual é a sigla de Alagoas?|AL|AL/AG/AM/AP
+2|Estados do Brasil|Qual é a sigla do Amapá?|AP|AP/AM/AL/PA
+2|Estados do Brasil|Qual é a sigla de Rondônia?|RO|RO/RR/RD/RN
+2|Estados do Brasil|Qual é a sigla de Roraima?|RR|RR/RO/RM/RA
+2|Estados do Brasil|Qual é a sigla do Tocantins?|TO|TO/TC/TN/OT
+1|Matemática|Quanto é 7 vezes 8?|56|56/63/48/58
+1|Matemática|Quanto é 9 vezes 6?|54|54/63/48/56
+1|Matemática|Quanto é 25 mais 17?|42|42/32/43/52
+1|Matemática|Quanto é 100 menos 37?|63|63/73/67/53
+1|Matemática|Quanto é 45 dividido por 5?|9|9/8/7/10
+1|Matemática|Qual é a metade de 90?|45|45/40/50/35
+1|Matemática|Qual é o dobro de 35?|70|70/65/75/60
+1|Matemática|Quantos lados tem um triângulo?|3|3/4/5/6
+1|Matemática|Quantas unidades tem uma dúzia e meia?|18|18/15/24/20
+1|Matemática|Quantos centímetros tem um metro?|100|100/10/1.000/50
+1|Matemática|Qual número vem depois de 999?|1.000|1.000/9.910/1.001/990
+1|Matemática|Se um pão custa 2 reais, quanto custam 7 pães?|14 reais|14 reais/9 reais/12 reais/16 reais
+2|Matemática|Quanto é 12 vezes 12?|144|144/124/142/154
+2|Matemática|Quanto é 15% de 200?|30|30/15/20/35
+2|Matemática|Quanto é 25% de 80?|20|20/25/16/40
+2|Matemática|Quanto é 7 ao quadrado?|49|49/14/42/56
+2|Matemática|Quanto é 2 elevado a 5?|32|32/10/25/64
+2|Matemática|Qual é a raiz quadrada de 81?|9|9/8/7/40,5
+2|Matemática|Quanto é 3 vezes 4 mais 5?|17|17/27/12/35
+2|Matemática|Quanto é um quarto mais dois quartos?|Três quartos|Três quartos/Três oitavos/Um inteiro/Dois quartos
+2|Matemática|Quantos gramas tem 2 quilos e meio?|2.500 g|2.500 g/250 g/2.050 g/25.000 g
+2|Matemática|Quantos minutos tem 3 horas?|180|180/160/300/200
+2|Matemática|Qual é o perímetro de um quadrado de lado 6 cm?|24 cm|24 cm/36 cm/12 cm/18 cm
+2|Matemática|Qual é a área de um retângulo de 5 m por 8 m?|40 m²|40 m²/26 m²/13 m²/45 m²
+2|Matemática|Qual destes números é primo?|13|13/15/21/27
+2|Matemática|Qual é o próximo número: 2, 4, 8, 16...?|32|32/18/24/20
+2|Matemática|Quanto é 0,5 mais 0,25?|0,75|0,75/0,30/0,55/0,70
+2|Matemática|Um produto de 100 reais com 20% de desconto custa quanto?|80 reais|80 reais/120 reais/75 reais/90 reais
+2|Matemática|Quantos graus tem um ângulo reto?|90 graus|90 graus/45 graus/180 graus/60 graus
+2|Matemática|Como se escreve o número 50 em algarismos romanos?|L|L/C/D/V
+3|Matemática|Quanto é a soma dos ângulos internos de um triângulo?|180 graus|180 graus/90 graus/360 graus/270 graus
+3|Matemática|Se 3x + 5 = 20, quanto vale x?|5|5/3/15/8
+3|Matemática|Se 2x - 7 = 11, quanto vale x?|9|9/2/18/7
+3|Matemática|Qual é o mínimo múltiplo comum de 6 e 8?|24|24/48/14/12
+3|Matemática|Qual é o máximo divisor comum de 36 e 48?|12|12/6/24/8
+3|Matemática|Quanto é 5 ao cubo?|125|125/15/25/75
+3|Matemática|Quanto é menos 8 mais 3?|-5|-5/5/-11/11
+3|Matemática|Quanto é menos 6 vezes menos 4?|24|24/-24/-10/10
+3|Matemática|Num triângulo retângulo de catetos 3 e 4, quanto mede a hipotenusa?|5|5/7/6/12
+3|Matemática|Qual é a média de 6, 8 e 10?|8|8/7/9/24
+3|Matemática|Quanto é três quintos de 50?|30|30/20/15/35
+3|Matemática|Quantos lados tem um octógono?|8|8/6/10/7
+3|Matemática|Um carro anda 240 km em 3 horas. Qual é a velocidade média?|80 km por hora|80 km por hora/60 km por hora/120 km por hora/72 km por hora
+3|Matemática|Quantos litros cabem em 1 metro cúbico?|1.000|1.000/100/10/10.000
+3|Matemática|Qual é a chance de sair cara ao jogar uma moeda?|50%|50%/25%/100%/75%
+3|Matemática|Quanto é 1.000 dividido por 0,5?|2.000|2.000/500/5.000/200
+3|Matemática|Qual fração é igual a 0,2?|Um quinto|Um quinto/Um meio/Dois quintos/Um vigésimo
+4|Matemática|Qual é o valor aproximado de pi?|3,14|3,14/2,71/3,41/1,62
+4|Matemática|Quais são as raízes de x² - 5x + 6 = 0?|2 e 3|2 e 3/1 e 6/-2 e -3/5 e 6
+4|Matemática|Quantas diagonais tem um hexágono?|9|9/6/12/15
+4|Matemática|Qual é a soma dos números de 1 a 100?|5.050|5.050/5.000/10.100/4.950
+4|Matemática|De quantas formas 5 pessoas podem formar uma fila?|120|120/25/60/24
+4|Matemática|Qual é a chance de tirar soma 7 com dois dados?|1 em 6|1 em 6/1 em 7/1 em 12/1 em 36
+4|Matemática|Quanto é o logaritmo de 1.000 na base 10?|3|3/10/100/2
+4|Matemática|Qual é o seno de 30 graus?|0,5|0,5/1/0/0,87
+4|Matemática|Qual é a derivada de x²?|2x|2x/x/x³/2
+4|Matemática|Quanto é 2 elevado a 10?|1.024|1.024/512/1.000/2.048
+4|Matemática|Qual é a soma dos ângulos internos de um pentágono?|540 graus|540 graus/360 graus/720 graus/450 graus
+4|Matemática|Um preço sobe 10% e depois cai 10%. O que acontece?|Fica 1% menor|Fica 1% menor/Fica igual/Fica 1% maior/Fica 10% menor
+4|Matemática|Qual é a área de um círculo de raio 10 cm, com pi igual a 3,14?|314 cm²|314 cm²/62,8 cm²/31,4 cm²/100 cm²
+4|Matemática|Num sorteio de 1 a 20, qual é a chance de sair um número primo?|40%|40%/35%/45%/50%

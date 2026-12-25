@@ -1,0 +1,5 @@
+[
+  {"tema": "Atualidades", "nivel": 2, "pergunta": "Em qual cidade brasileira aconteceu a COP30, a conferência do clima da ONU, em 2025?", "resposta": "Belém, no Pará", "curta": "Belém", "erradas": ["Manaus", "Recife", "Brasília"]},
+  {"tema": "Atualidades", "nivel": 2, "pergunta": "Quais três países sediaram a Copa do Mundo de 2026?", "resposta": "Estados Unidos, México e Canadá", "erradas": ["Brasil, Argentina e Uruguai", "Espanha, Portugal e Marrocos", "Japão, China e Coreia do Sul"]},
+  {"tema": "Atualidades", "nivel": 3, "pergunta": "Qual filme brasileiro ganhou o Oscar de Melhor Filme Internacional em 2025?", "resposta": "Ainda Estou Aqui", "erradas": ["Central do Brasil", "Cidade de Deus", "O Auto da Compadecida"]}
+]

@@ -1,0 +1,23 @@
+[
+  {"tema": "Arte e cultura", "arquivo": "arte-e-cultura.json"},
+  {"tema": "Atualidades", "arquivo": "atualidades.json"},
+  {"tema": "Biologia", "arquivo": "biologia.json"},
+  {"tema": "Bíblia", "arquivo": "biblia.json"},
+  {"tema": "Bíblia: Antigo Testamento", "arquivo": "biblia-antigo-testamento.json"},
+  {"tema": "Bíblia: igreja primitiva e cartas", "arquivo": "biblia-igreja-primitiva-e-cartas.json"},
+  {"tema": "Bíblia: raízes judaicas", "arquivo": "biblia-raizes-judaicas.json"},
+  {"tema": "Bíblia: vida de Jesus", "arquivo": "biblia-vida-de-jesus.json"},
+  {"tema": "Casais", "arquivo": "casais.json"},
+  {"tema": "Ciências", "arquivo": "ciencias.json"},
+  {"tema": "Conhecimentos gerais", "arquivo": "conhecimentos-gerais.json"},
+  {"tema": "Espanhol", "arquivo": "espanhol.json"},
+  {"tema": "Esportes", "arquivo": "esportes.json"},
+  {"tema": "Estados do Brasil", "arquivo": "estados-do-brasil.json"},
+  {"tema": "Fé cristã evangélica", "arquivo": "fe-crista-evangelica.json"},
+  {"tema": "Física e química", "arquivo": "fisica-e-quimica.json"},
+  {"tema": "Geografia", "arquivo": "geografia.json"},
+  {"tema": "História", "arquivo": "historia.json"},
+  {"tema": "Inglês", "arquivo": "ingles.json"},
+  {"tema": "Matemática", "arquivo": "matematica.json"},
+  {"tema": "Português", "arquivo": "portugues.json"}
+]
