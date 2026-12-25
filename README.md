@@ -29,6 +29,15 @@ Em pergunta sem alternativas, o celular vira um botão **Eu sei!** e a tela most
 - Perguntas para crianças em dois temas: 5 a 8 anos e 9 a 12 anos
 - **Adedonha** em sete temas (frutas, animais, nomes de pessoas, personagens bíblicos, lugares, marcas de carros, filmes e séries): a tela mostra a letra, o relógio corre e o grupo confere a resposta
 - Sete trilhas, cada uma com música, cores e animação
+- Atalho no aparelho: o app convida a criar o ícone e mostra o passo a passo do iPhone, do Android e do computador
+
+## Equilibrar crianças e adultos
+
+1. Em **Quem joga**, marque **Um participante de cada vez**. Todos recebem a mesma quantidade de perguntas.
+2. Embaixo de cada nome, escolha **Só fáceis**, **Fáceis e intermediárias** ou **Todas as perguntas**. Vale para pessoas e para grupos.
+3. Em **Quantas perguntas**, marque **Todas valem 1 ponto**. Se preferir premiar quem arrisca, deixe **Mais difícil vale mais**.
+
+A TV e os celulares mostram de quem é a vez, e só essa pessoa ou grupo responde. Quando alguém chega aos pontos da vitória, a rodada termina antes do resultado, para todos terem as mesmas chances.
 
 ## Colocar no ar
 
@@ -102,9 +111,9 @@ O banco oficial só muda quando o dono deste repositório aceita a sugestão. Qu
 
 Níveis: 1 fácil, 2 intermediária, 3 difícil, 4 muito difícil.
 
-Para testar: `pip install playwright`, `playwright install chromium` e `python testes/testar.py`.
+Para testar: `pip install playwright`, `playwright install chromium` e `python testes/testar.py`. Há também `testes/niveis.py` (nível e vez de cada participante) e `testes/atalho.py` (convite do atalho).
 
-Se você copiar o projeto, troque `REPO` e `PAG` no início do script do `index.html` pelo seu repositório e endereço.
+Se você copiar o projeto, troque `REPO` e `PAG` no início do script do `index.html` pelo seu repositório e endereço. Em `VIDEO` vai o endereço do vídeo tutorial; vazio, o botão do vídeo não aparece.
 
 ## Licença
 

@@ -94,6 +94,13 @@ label.c{display:flex;align-items:center;gap:12px;min-height:46px;cursor:pointer}
 .num input::-webkit-inner-spin-button{display:none}
 .times{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
 .copia{background:var(--card);border:1px solid var(--line2);border-left:5px solid var(--gold);border-radius:14px;padding:22px;display:grid;gap:12px;margin-top:8px}.copia h3{font-size:20px;line-height:1.2}.copia p{max-width:70ch;color:#ccd5ee}@media(max-width:560px){.copia{padding:18px}.copia button{flex:1 1 100%}}#cS{color:var(--gold);font-weight:600}#cS:empty{display:none}
+.tmn{display:grid;gap:6px;background:var(--dim);border:1px solid var(--line);border-radius:12px;padding:8px}.niv.ig label.f{display:none}
+.score div.vz{outline:3px solid var(--gold);outline-offset:-3px}.grid button:disabled:not(.used){opacity:.22;cursor:default}
+#dq{background:var(--gold);color:#06122b;font-style:normal}#dq[hidden]{display:none}
+.ajuda{border:1px solid var(--line);border-radius:12px;padding:12px 16px}.ajuda summary{cursor:pointer;font-weight:700;min-height:28px}.ajuda ol{margin:12px 0 4px;padding-left:22px;display:grid;gap:8px;line-height:1.45}
+#verV{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:11px 18px;border-radius:999px;background:var(--gold);color:#06122b;font-weight:800;text-decoration:none}#verV[hidden]{display:none}
+#ata{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:18px;padding:16px 18px;border-radius:18px;background:linear-gradient(120deg,#22347a,#1a2857);border:1px solid rgba(242,197,92,.55);max-width:640px}#ata[hidden],#ataB[hidden],#vAta[hidden],#ataI[hidden]{display:none}#ata img{width:60px;height:60px;border-radius:14px;flex:none}#ata div:first-of-type{flex:1 1 220px}#ata b{display:block;font-size:19px}#ata p{margin:2px 0 0;font-size:15px;color:var(--muted)}#ataB{margin-top:14px}
+#ataD .box{text-align:left}#ataD h2{text-align:center}#ataD ol{margin:0;padding-left:24px;display:grid;gap:12px;line-height:1.45}
 .aviso{background:#3a2a0d;border:1px solid rgba(242,197,92,.4);color:#ffe6b0;border-radius:12px;padding:13px 16px}
 .rodape{position:fixed;left:0;right:0;bottom:0;padding:14px var(--lado);display:flex;gap:10px;flex-wrap:wrap;align-items:center;z-index:2;background:var(--deep);border-top:1px solid var(--line2)}
 .rodape span{flex:1 1 170px;font-weight:600}
@@ -209,6 +216,9 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
     <p class="marca"><svg viewBox="0 0 64 48" aria-hidden="true"><path fill="#cfd8e8" d="M2 24h18v24H2z"/><path fill="#f5c542" d="M23 10h18v38H23z"/><path fill="#d99058" d="M44 31h18v17H44z"/></svg><b>Quiz Saber Família</b><a href="#original">por Original Soluções</a></p>
     <h1 id="cT">Dinâmica em Família</h1>
     <p>Perguntas e respostas para divertir o grupo e premiar quem sabe mais. Ajuste o que quiser e toque em Começar.</p>
+    <a id="verV" hidden target="_blank" rel="noopener">▶ Ver o vídeo: como usar o quiz</a>
+    <div id="ata" hidden><img src="icone-192.png" alt=""><div><b>Leve o quiz com você</b><p>Crie um atalho e abra com um toque, sem procurar o endereço.</p></div><div class="bar"><button class="main" id="ataS">Criar atalho</button><button id="ataN">Agora não</button></div></div>
+    <button id="ataB" hidden>Criar atalho neste aparelho</button>
     <div class="abas" role="tablist">
       <button role="tab" id="abaJ" aria-selected="true">Montar o jogo</button>
       <button role="tab" id="abaP" aria-selected="false">Temas e perguntas</button>
@@ -251,8 +261,20 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
         <label class="c"><input type="radio" name="tipo" id="tG" value="g">Grupos</label>
         <label class="c" style="margin-left:14px"><input type="radio" name="tipo" id="tP" value="p">Pessoas</label>
       </div>
+      <div class="op">
+        <label><input type="radio" name="turno" id="uT" value=""><span>Todos na mesma pergunta<small>Quem acertar marca ponto</small></span></label>
+        <label><input type="radio" name="turno" id="uV" value="1"><span>Um participante de cada vez<small>Cada um recebe perguntas do seu nível</small></span></label>
+      </div>
+      <p class="muted" id="nvT" hidden>Embaixo de cada nome, escolha quais perguntas ele recebe.</p>
       <div class="times" id="times"></div>
       <div class="bar"><button id="tMais">Adicionar participante</button><button id="tMenos">Remover o último</button></div>
+      <details class="ajuda"><summary>Como equilibrar crianças e adultos, ou grupos com níveis diferentes</summary>
+        <ol><li>Marque <b>Um participante de cada vez</b>. Todos recebem a mesma quantidade de perguntas.</li>
+        <li>Embaixo de cada nome, escolha <b>Só fáceis</b>, <b>Fáceis e intermediárias</b> ou <b>Todas as perguntas</b>.</li>
+        <li>Em Quantas perguntas, marque <b>Todas valem 1 ponto</b>. Assim, quem recebe perguntas fáceis tem a mesma chance de vencer.</li>
+        <li>Se preferir premiar quem arrisca, marque <b>Mais difícil vale mais</b>.</li></ol>
+        <div class="bar" style="margin-top:12px"><button id="equi">Fazer os passos 1 e 3 para mim</button></div><p class="muted" id="equS" role="status"></p>
+      </details>
       <label class="f" style="max-width:260px">Pontos para vencer<div class="num" data-num="meta" data-min="1" data-max="999"></div></label>
       <p class="muted">Quem chegar primeiro a essa pontuação é anunciado em 1º lugar, com o ranking dos demais.</p>
     </section>
@@ -260,6 +282,11 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
     <section>
       <h2>Quantas perguntas</h2>
       <label class="f" style="max-width:260px">Total<div class="num" data-num="total" data-min="1" data-max="200"></div></label>
+      <p class="muted" id="qvT" hidden></p>
+      <div class="op">
+        <label><input type="radio" name="iguais" id="iN" value=""><span>Mais difícil vale mais<small>Você escolhe os pontos de cada nível</small></span></label>
+        <label><input type="radio" name="iguais" id="iS" value="1"><span>Todas valem 1 ponto<small>Mesma pontuação em qualquer nível</small></span></label>
+      </div>
       <div class="niv" id="niv"></div>
       <div class="aviso" id="avN" hidden></div>
       <label class="f" style="max-width:260px">Segundos para responder<div class="num" data-num="tempo" data-min="0" data-max="180"></div></label>
@@ -397,7 +424,7 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
 
 <div id="cena" aria-hidden="true"><canvas id="fx"></canvas></div>
 <div class="tela big" id="perg">
-  <div class="meta"><span id="bigN"></span><em id="lvl"></em></div>
+  <div class="meta"><span id="bigN"></span><em id="lvl"></em><em id="dq" hidden></em></div>
   <p class="q" id="q"></p>
   <div id="tmp" hidden><i></i></div>
   <div id="vez" hidden><p></p><button class="main"></button></div>
@@ -410,9 +437,10 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
 <div class="tela big" id="venc">
   <p id="vT"></p><h1 id="vN"></h1><p id="vP"></p>
   <div class="podio" id="vD"></div><ol id="vR"></ol>
-  <div class="bar"><button class="main" id="vNovo">Nova partida</button><button id="vVolta">Continuar jogando</button><button id="vConf">Configurar</button></div>
+  <div class="bar"><button class="main" id="vNovo">Nova partida</button><button id="vVolta">Continuar jogando</button><button id="vConf">Configurar</button><button id="vAta" hidden>Criar atalho do quiz</button></div>
 </div>
 <div class="tela dlg" id="salaD" role="dialog" aria-modal="true"><div class="box"></div></div>
+<div class="tela dlg" id="ataD" role="dialog" aria-modal="true" aria-labelledby="ataT"><div class="box"><h2 id="ataT">Criar atalho do quiz</h2><div id="ataP"></div><div class="bar"><button class="main" id="ataI" hidden>Criar agora</button><button id="ataF">Fechar</button></div></div></div>
 <div class="tela dlg" id="dlg" role="dialog" aria-modal="true"><div class="box"><p id="dT"></p><div class="bar"><button class="main" id="dS"></button><button id="dN">Cancelar</button></div></div></div>
 
 <script>
@@ -614,6 +642,7 @@ return{excel,pdf}})();
 {
 const $=i=>document.getElementById(i);
 const REPO='LeandroCBS/quiz-saber-familia';
+const VIDEO=''; // endereço do vídeo tutorial no YouTube; vazio esconde o botão
 const PAG=/^http/.test(location.protocol)&&!/claude/.test(location.hostname)?new URL('.',location.href).href:'https://quiz.empresaoriginal.com.br/';
 const CURTO=PAG.replace(/^https?:\/\//,'');
 // Banco que vem no app, copiado de perguntas.txt por montar.py: nível|tema|pergunta|resposta|certa/errada/errada/errada (sem a última parte, é pergunta aberta)
@@ -1960,7 +1989,7 @@ const noClaude=!!self.claude||/claude/.test(location.hostname);
 
 /* ---------- estado ---------- */
 const K='dinamicaPerguntas';
-const PADRAO={nome:'Dinâmica em Família',premio:'',tipo:'g',times:['Família 1','Família 2','Família 3'],meta:30,q:[0,15,12,8,5],pt:[0,1,2,3,5],ordem:'n',fora:[],fam:true,nao:'',so:'',fonte:'c',cats:[9],trad:true,link:'',tri:'festa',vol:60,voz:true,modo:'esp',tempo:30,alts:false};
+const PADRAO={nome:'Dinâmica em Família',premio:'',tipo:'g',times:['Família 1','Família 2','Família 3'],meta:30,q:[0,15,12,8,5],pt:[0,1,2,3,5],ordem:'n',fora:[],fam:true,nao:'',so:'',fonte:'c',cats:[9],trad:true,link:'',tri:'festa',vol:60,voz:true,modo:'esp',tempo:30,alts:false,turno:false,niv:[],iguais:false};
 let S={cfg:{...PADRAO},minhas:[],on:[],tiradas:[],vistas:[],jogo:null,sala:null,jogs:{}};
 function carregar(d){if(d&&d.cfg)S={...S,...d,cfg:{...PADRAO,...d.cfg}};arruma()}
 const DEBASE=new Map(BASE.map(x=>[x.q,x]));
@@ -1997,6 +2026,28 @@ function montar(){
   return C().ordem==='m'?mix(qs):qs;
 }
 
+/* ---------- um participante de cada vez ----------
+   Cada um recebe a mesma quantidade de perguntas, só dos níveis dele. A pergunta guarda o dono, e a vez sai da última pergunta aberta. */
+const NP=[[1,'Só fáceis'],[2,'Fáceis e intermediárias'],[4,'Todas as perguntas']];
+const nivDe=i=>C().niv?.[i]||4,ptsDe=()=>C().iguais?[0,1,1,1,1]:C().pt,cada=()=>Math.max(1,Math.floor(soma()/C().times.length));
+function reparte(v,w){const s=w.reduce((a,b)=>a+b,0),q=w.map(x=>Math.floor(x/s*v));let r=v-q.reduce((a,b)=>a+b,0);const o=[1,2,3,4].filter(n=>w[n]).sort((a,b)=>(w[b]/s*v-q[b])-(w[a]/s*v-q[a]));for(let i=0;r>0;i++,r--)q[o[i%o.length]]++;return q}
+function porVez(quem,K,ja){const c=C(),vis=new Set(S.vistas),L=[[],[],[],[],[]],qs=[];
+  for(const x of mix(validas()))if(!ja?.has(norm(x.q)))L[x.n].push(x);for(const l of L)l.sort((a,b)=>vis.has(norm(a.q))-vis.has(norm(b.q)));
+  const quer=quem.map(i=>{const t=nivDe(i);let w=c.q.map((x,n)=>n&&n<=t?x:0);if(!w.some(Boolean))w=w.map((_,n)=>n&&n<=t?1:0);return reparte(K,w)});
+  for(let k=0;k<K;k++)quem.forEach((i,a)=>{const n=[1,2,3,4].find(n=>quer[a][n]>0),t=nivDe(i);quer[a][n]--;
+    const m=[1,2,3,4].filter(z=>z<=t&&L[z].length).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n))[0];if(m)qs.push({...L[m].shift(),dono:i})});
+  // Se faltar pergunta para alguém, todos ficam com a mesma quantidade
+  const menor=Math.min(...quem.map(i=>qs.filter(x=>x.dono===i).length)),n={};
+  const r=qs.filter(x=>(n[x.dono]=(n[x.dono]||0)+1)<=menor);r.menor=menor;return r}
+const emOrdem=l=>C().ordem==='m'?mix(l):[...l].sort((a,b)=>a.n-b.n);
+const donoDe=n=>S.jogo?.turno&&n?S.jogo.qs[n-1]?.dono:null;
+function livres(i){const j=S.jogo,us=new Set(j.usados),r=[];j.qs.forEach((x,k)=>{if(!us.has(k+1)&&(!j.turno||C().times[x.dono]!=null)&&(i==null||x.dono===i))r.push(k+1)});return r}
+function vezDe(){const j=S.jogo,N=C().times.length;if(!j?.turno)return null;const u=j.usados,s=u.length?donoDe(u[u.length-1])+1:0;for(let k=0;k<N;k++)if(livres((s+k)%N).length)return(s+k)%N;return null}
+/* Quem chega antes à meta espera os outros terem a mesma quantidade de perguntas */
+function rodadaAberta(){const j=S.jogo;if(!j?.turno)return false;const f=C().times.map(()=>0);for(const n of j.usados)if(f[donoDe(n)]!=null)f[donoDe(n)]++;const m=Math.max(...f);return f.some((x,i)=>x<m&&livres(i).length)}
+const anunciar=()=>{const j=S.jogo;return j.turno&&j.venceu&&!j.mostrou&&!rodadaAberta()};
+function entrouAgora(i){const j=S.jogo;if(!j)return;j.p[i]??=0;if(!j.turno)return;const K=Math.max(1,j.qs.filter(x=>x.dono===0).length);j.qs.push(...porVez([i],K,new Set(j.qs.map(x=>norm(x.q)))))}
+
 /* ---------- telas ---------- */
 let emJogo=false;
 function tela(id){for(const t of ['cfg','jogo'])$(t).classList.toggle('on',t===id);emJogo=id==='jogo';if(emJogo)desenhar();else desenharCfg();publica()}
@@ -2026,11 +2077,14 @@ for(const i of ['fam','trad','voz','alts'])$(i).addEventListener('change',()=>{C
 for(const [i,k] of [['tG','tipo'],['tP','tipo'],['oN','ordem'],['oM','ordem']])$(i).addEventListener('change',()=>{const c=C();
   if(k==='tipo'&&c.tipo!==$(i).value){const de=c.tipo==='g'?/^(Família|Grupo) (\d+)$/:/^Pessoa (\d+)$/;c.times=c.times.map((t,j)=>de.test(t)?($(i).value==='p'?'Pessoa ':'Grupo ')+(j+1):t)}
   c[k]=$(i).value;salvar();timesUI();contas()});
-function timesUI(){const c=C();$('times').innerHTML=c.times.map((t,i)=>`<input id="tm${i}" data-i="${i}" maxlength="40" aria-label="Nome do participante ${i+1}" value="${esc(t)}">`).join('');$('tMais').disabled=c.times.length>29;$('tMenos').disabled=c.times.length<3}
-$('times').addEventListener('input',e=>{C().times[+e.target.dataset.i]=e.target.value;salvar()});
+for(const [i,k,v] of [['uT','turno',false],['uV','turno',true],['iN','iguais',false],['iS','iguais',true]])$(i).addEventListener('change',()=>{C()[k]=v;salvar();turnoUI();timesUI();contas()});
+function turnoUI(){const c=C();$('uT').checked=!c.turno;$('uV').checked=!!c.turno;$('iN').checked=!c.iguais;$('iS').checked=!!c.iguais;$('nvT').hidden=!c.turno;$('niv').classList.toggle('ig',!!c.iguais)}
+$('equi').onclick=()=>{const c=C();c.turno=c.iguais=true;c.meta=Math.max(2,Math.round(cada()*.6));salvar();turnoUI();timesUI();contas();$('equS').textContent=`Pronto. Vence quem fizer ${c.meta} pontos. Agora escolha o nível de cada um, logo acima.`};
+function timesUI(){const c=C();$('times').innerHTML=c.times.map((t,i)=>{const n=`<input id="tm${i}" data-i="${i}" maxlength="40" aria-label="Nome do participante ${i+1}" value="${esc(t)}">`;return c.turno?`<div class="tmn">${n}<select data-v="${i}" aria-label="Perguntas para ${esc(t)}">${NP.map(([v,x])=>`<option value="${v}"${nivDe(i)===v?' selected':''}>${x}`).join('')}</select></div>`:n}).join('');$('tMais').disabled=c.times.length>29;$('tMenos').disabled=c.times.length<3}
+$('times').addEventListener('input',e=>{const c=C(),v=e.target.dataset.v;if(v!=null){c.niv=c.times.map((_,i)=>i===+v?+e.target.value:nivDe(i));salvar();contas();return}C().times[+e.target.dataset.i]=e.target.value;salvar()});
 $('times').addEventListener('focusin',e=>e.target.select?.());
-$('tMais').onclick=()=>{const c=C();c.times.push((c.tipo==='p'?'Pessoa ':/^Família/.test(c.times[0])?'Família ':'Grupo ')+(c.times.length+1));S.jogo?.p.push(0);salvar();timesUI()};
-$('tMenos').onclick=()=>{const c=C(),i=c.times.length-1;c.times.pop();const j=S.jogo;if(j){j.p.length=i;for(const k in j.ac)j.ac[k]=j.ac[k].filter(x=>x!==i);j.hist=j.hist.filter(h=>h.t!==i)}for(const k in S.jogs)if(S.jogs[k].g===i){if(c.tipo==='p')delete S.jogs[k];else S.jogs[k].g=0}salvar();timesUI();salaUI()};
+$('tMais').onclick=()=>{const c=C();c.times.push((c.tipo==='p'?'Pessoa ':/^Família/.test(c.times[0])?'Família ':'Grupo ')+(c.times.length+1));entrouAgora(c.times.length-1);salvar();timesUI();contas(1)};
+$('tMenos').onclick=()=>{const c=C(),i=c.times.length-1;c.times.pop();c.niv=(c.niv||[]).slice(0,i);const j=S.jogo;if(j){j.p.length=i;for(const k in j.ac)j.ac[k]=j.ac[k].filter(x=>x!==i);j.hist=j.hist.filter(h=>h.t!==i)}for(const k in S.jogs)if(S.jogs[k].g===i){if(c.tipo==='p')delete S.jogs[k];else S.jogs[k].g=0}salvar();timesUI();salaUI();contas(1)};
 const temasDe=l=>[...new Set(l.map(x=>x.t))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
 function temasUI(){const l=todas(),v=validas(true),cont={};v.forEach(x=>cont[x.t]=(cont[x.t]||0)+1);const f=new Set(C().fora);
   $('temas').innerHTML=temasDe(l).map(t=>`<label><input type="checkbox" value="${esc(t)}"${f.has(t)?'':' checked'}><span>${esc(t)}<small>${cont[t]||0} ${cont[t]===1?'pergunta':'perguntas'}</small></span></label>`).join('');
@@ -2042,25 +2096,32 @@ let faltam=0;
 function contas(semTemas){const c=C(),v=validas(),d=[0,0,0,0,0];v.forEach(x=>d[x.n]++);
   $('total').value=soma();$('meta').value=c.meta;$('tempo').value=c.tempo;const f=[];let max=0,uso=0;
   for(let n=1;n<5;n++){$('q'+n).value=c.q[n];$('pt'+n).value=c.pt[n];$('t'+n).textContent=`${d[n]} disponíveis`;const u=Math.min(d[n],c.q[n]);uso+=u;max+=u*c.pt[n];if(c.q[n]>d[n])f.push(`${c.q[n]-d[n]} ${PL[n]}`)}
-  faltam=soma()-uso;const av=[];
+  const pt=ptsDe(),av=[];let porUm=0;$('qvT').hidden=!c.turno;
+  if(c.turno){const K=cada(),l=porVez(c.times.map((_,i)=>i),K);porUm=l.menor;uso=l.length;f.length=0;
+    const som=c.times.map((_,i)=>l.reduce((a,x)=>a+(x.dono===i?pt[x.n]:0),0)),m=Math.min(...som);
+    $('qvT').textContent=`Cada participante recebe ${porUm} ${porUm===1?'pergunta':'perguntas'}. Os números abaixo mostram a mistura para quem recebe todas; os outros ficam só com os níveis escolhidos.`;
+    if(!porUm)av.push('Falta pergunta no nível de algum participante. Marque mais temas ou mude o nível dele.');else if(porUm<K)av.push(`Só há ${porUm} ${porUm===1?'pergunta':'perguntas'} para cada um nesses níveis e temas. Marque mais temas para aumentar.`);
+    if(porUm&&m<c.meta)av.push(`${c.times[som.indexOf(m)]} pode somar no máximo ${m} ${m===1?'ponto':'pontos'}, menos que os ${c.meta} para vencer. Se ninguém chegar lá, ganha quem tiver mais no fim.`);max=c.meta}
+  else{max=0;for(let n=1;n<5;n++)max+=Math.min(d[n],c.q[n])*pt[n]}
+  faltam=c.turno?0:soma()-uso;
   if(f.length)av.push(`Faltam ${f.join(', ')}. Busque na internet, crie perguntas, marque mais temas ou diminua a quantidade.`);
   if(uso&&max<c.meta)av.push(`Com essas perguntas dá para somar no máximo ${max} pontos, menos que os ${c.meta} para vencer.`);
   $('avN').hidden=!av.length;$('avN').textContent=av.join(' ');
-  $('resumo').textContent=`${uso} ${uso===1?'pergunta':'perguntas'}, vence com ${c.meta} pontos`;$('comecar').disabled=!uso;
+  $('resumo').textContent=c.turno?`${porUm} ${porUm===1?'pergunta':'perguntas'} para cada um, vence com ${c.meta} pontos`:`${uso} ${uso===1?'pergunta':'perguntas'}, vence com ${c.meta} pontos`;$('comecar').disabled=!uso;
   $('comecar').textContent=faltam&&uso?`Começar com ${uso}`:'Começar o jogo';
   if(!semTemas)temasUI()}
 function desenharCfg(){const c=C();$('cT').textContent=c.nome||'Dinâmica';
   for(const i of ['nome','premio','nao','so','link'])$(i).value=c[i];for(const i of ['fam','trad','voz','alts'])$(i).checked=c[i];
-  $('tG').checked=c.tipo==='g';$('tP').checked=c.tipo==='p';$('oN').checked=c.ordem==='n';$('oM').checked=c.ordem==='m';$('vol').value=c.vol;
+  $('tG').checked=c.tipo==='g';$('tP').checked=c.tipo==='p';$('oN').checked=c.ordem==='n';$('oM').checked=c.ordem==='m';$('vol').value=c.vol;turnoUI();
   $('voltar').hidden=!S.jogo;timesUI();modosUI();trilhasUI();fontesUI();contas();banco()}
 function aba(p){$('pJ').hidden=p;$('pP').hidden=!p;$('abaJ').setAttribute('aria-selected',!p);$('abaP').setAttribute('aria-selected',p);if(p)banco();else contas()}
 $('abaJ').onclick=()=>aba(false);$('abaP').onclick=()=>aba(true);
 $('voltar').onclick=()=>tela('jogo');
 $('comecar').onclick=()=>S.jogo&&S.jogo.usados.length&&!S.jogo.venceu?pedir('Há uma partida em andamento. Começar outra apaga o placar atual.','Começar outra',comecar):comecar();
 function comecar(){const c=C();
-  if(c.tipo==='p'&&nJogs()){const us=new Set(Object.values(S.jogs).map(x=>x.g)),fica=c.times.map((t,i)=>us.has(i)||!VAGO.test(t)?i:-1).filter(i=>i>=0);for(const x of Object.values(S.jogs))x.g=fica.indexOf(x.g);c.times=fica.map(i=>c.times[i])}
+  if(c.tipo==='p'&&nJogs()){const us=new Set(Object.values(S.jogs).map(x=>x.g)),fica=c.times.map((t,i)=>us.has(i)||!VAGO.test(t)?i:-1).filter(i=>i>=0);for(const x of Object.values(S.jogs))x.g=fica.indexOf(x.g);c.niv=fica.map(nivDe);c.times=fica.map(i=>c.times[i])}
   c.times=c.times.map((t,i)=>t.trim()||'Participante '+(i+1));
-  S.jogo={qs:montar(),usados:[],p:c.times.map(()=>0),ac:{},hist:[],pt:[...c.pt],aberta:0,venceu:false,resp:{},feito:{},buz:{}};
+  S.jogo={qs:c.turno?emOrdem(porVez(c.times.map((_,i)=>i),cada())):montar(),turno:!!c.turno,usados:[],p:c.times.map(()=>0),ac:{},hist:[],pt:[...ptsDe()],aberta:0,venceu:false,resp:{},feito:{},buz:{}};
   if(!S.jogo.qs.length){S.jogo=null;return}salvar();sobre();tela('jogo')}
 
 /* ---------- criar, importar e listar perguntas ---------- */
@@ -2169,39 +2230,42 @@ function caber(){const N=S.jogo?.qs.length;if(!N||!emJogo)return;const w=grid.cl
   for(let c=1;c<=Math.min(N,25);c++){const s=Math.min(w/c,h/Math.ceil(N/c)*1.3);if(s>bs){bs=s;m=c}}
   if(bs<46){m=Math.max(4,Math.floor(w/54));grid.style.gridAutoRows='46px';bs=46}else grid.style.gridAutoRows='minmax(0,1fr)';
   grid.style.setProperty('--c',m);grid.style.setProperty('--fs',Math.max(16,Math.min(90,bs*.42))+'px')}
-function desenhar(){const j=S.jogo,c=C();if(!j)return;$('bSala').hidden=!S.sala;$('bSala').textContent=S.sala?`Sala ${S.sala.cod}`:'';const N=j.qs.length,u=j.usados,ult=u[u.length-1];
+function desenhar(){const j=S.jogo,c=C();if(!j)return;$('bSala').hidden=!S.sala;$('bSala').textContent=S.sala?`Sala ${S.sala.cod}`:'';const N=j.qs.length,u=j.usados,ult=u[u.length-1],vz=vezDe(),resta=livres().length;
   document.title=(c.nome||'Dinâmica')+', Quiz Saber Família';$('jT').textContent=c.nome||'Dinâmica';
   if(grid.children.length!==N||grid.dataset.o!==j.qs.map(x=>x.n).join('')){grid.dataset.o=j.qs.map(x=>x.n).join('');grid.innerHTML=j.qs.map((x,i)=>`<button data-n="${i+1}" style="--n:${COR[x.n]}" aria-label="${i+1}, ${NIV[x.n]}">${i+1}</button>`).join('')}
-  [...grid.children].forEach((b,i)=>{b.classList.toggle('used',u.includes(i+1)&&i+1!==ult);b.classList.toggle('hl',i+1===ult)});
-  $('count').textContent=`${u.length} de ${N}, faltam ${N-u.length}`;$('last').hidden=!ult;$('last').innerHTML=`Último: <b>${ult}</b>`;
-  $('sort').disabled=u.length===N;$('next').textContent=u.length===N?'Ver ranking':'Sortear próximo';$('undo').disabled=!j.hist.length;
-  $('score').innerHTML=c.times.map((t,i)=>`<div><span title="${esc(t)}">${esc(t)}</span><button data-m="${i}" aria-label="Tirar 1 ponto de ${esc(t)}">−</button><b>${j.p[i]||0}</b><button data-a="${i}" aria-label="Dar 1 ponto a ${esc(t)}">+</button><i style="width:${Math.min(100,(j.p[i]||0)/c.meta*100)}%"></i></div>`).join('');
+  [...grid.children].forEach((b,i)=>{b.classList.toggle('used',u.includes(i+1)&&i+1!==ult);b.classList.toggle('hl',i+1===ult);b.disabled=j.turno&&!u.includes(i+1)&&j.qs[i].dono!==vz});
+  $('count').textContent=`${vz!=null?`Vez de ${c.times[vz]}. `:''}${u.length} de ${N}, faltam ${resta}`;$('last').hidden=!ult;$('last').innerHTML=`Último: <b>${ult}</b>`;
+  $('sort').disabled=!resta;$('next').textContent=!resta?'Ver ranking':'Sortear próximo';$('undo').disabled=!j.hist.length;
+  $('score').innerHTML=c.times.map((t,i)=>`<div${i===vz?' class="vz"':''}><span title="${esc(t)}">${esc(t)}</span><button data-m="${i}" aria-label="Tirar 1 ponto de ${esc(t)}">−</button><b>${j.p[i]||0}</b><button data-a="${i}" aria-label="Dar 1 ponto a ${esc(t)}">+</button><i style="width:${Math.min(100,(j.p[i]||0)/c.meta*100)}%"></i></div>`).join('');
   acertos();caber()}
-function acertos(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],a=j.ac[n]||[];$('pts').innerHTML=C().times.map((t,i)=>`<button class="ok" data-g="${i}"${a.includes(i)?' disabled':''}>${a.includes(i)?'Marcado':'Acertou'}: ${esc(t)} +${j.pt[x.n]}</button>`).join('')}
+function acertos(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],a=j.ac[n]||[];const d=donoDe(n);$('pts').innerHTML=C().times.map((t,i)=>d!=null&&i!==d?'':`<button class="ok" data-g="${i}"${a.includes(i)?' disabled':''}>${a.includes(i)?'Marcado':'Acertou'}: ${esc(t)} +${j.pt[x.n]}</button>`).join('')}
 let rk=null;
 const certo=x=>x.c||x.a,LET='ABCDEFGH',CL=['#ff7b88','#6db3ff','#f5c542','#2ecc71','#c792ff','#ff8a3d','#8fd3ff','#ffffff'];
-const passa=()=>C().modo==='passa',porCel=()=>!!S.sala&&nJogs()>0;
+const passa=()=>C().modo==='passa',porCel=()=>{const d=donoDe(S.jogo?.aberta);return!!S.sala&&nJogs()>0&&(d==null||Object.values(S.jogs).some(x=>x.g===d))};
+const respondem=()=>{const d=donoDe(S.jogo?.aberta);return ativos().filter(id=>d==null||S.jogs[id].g===d)};
 const adedonha=x=>/^Adedonha/.test(x.t)&&!x.o; // corre contra o relógio em todos os modos
 const usaAlt=x=>!!x.o?.length&&(x.s!=='b'||C().alts||passa()||porCel());
 function abrir(n){pararTempo();const j=S.jogo,x=j.qs[n-1],mesma=j.aberta===n;j.aberta=n;j.rev=!!j.feito[n]||(mesma&&j.rev);j.resp[n]??={};
   if(!x.ord&&x.o?.length)x.ord=x.o.length===1&&/^(Verdadeiro|Falso)$/.test(x.a)?['Verdadeiro','Falso']:mix([certo(x),...x.o]);
   j.vez=0;j.pronto=false;toca('plim');
   $('bigN').textContent=n;const l=$('lvl'),p=j.pt[x.n];l.textContent=`${NIV[x.n]}, ${x.t}, ${p} ${p===1?'ponto':'pontos'}`;l.style.cssText=`--c:${COR[x.n]};--t:${TX}`;
+  const dn=donoDe(n);$('dq').hidden=dn==null;$('dq').textContent=dn==null?'':'Vez de '+(C().times[dn]||'');
   $('q').innerHTML=Sala.letra(esc(x.q));salvar();desenhar();sobre('perg');
   const auto=(usaAlt(x)&&(passa()||porCel()))||(porCel()&&!x.o)||adedonha(x);j.limite=!j.rev&&auto&&C().tempo?Date.now()+C().tempo*1000+(passa()?0:800):0;
   questao();if(j.limite&&(!passa()||!usaAlt(x)))correTempo()}
 /* A tela da pergunta depende de quem responde: alguém marca, cada um no celular, ou passando o aparelho */
-function questao(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],alt=usaAlt(x),P=passa()&&alt&&!j.rev,vez=P&&j.vez<C().times.length;
-  $('vez').hidden=!(vez&&!j.pronto);if(vez){$('vez').firstElementChild.textContent=(j.vez?'Passe para ':'Começa com ')+C().times[j.vez];$('vez').lastElementChild.textContent='Já está comigo'}
+function questao(){const j=S.jogo,n=j.aberta;if(!n)return;const x=j.qs[n-1],alt=usaAlt(x),P=passa()&&alt&&!j.rev,d=donoDe(n),vez=P&&j.vez<(d==null?C().times.length:1),nome=C().times[d??j.vez];
+  $('vez').hidden=!(vez&&!j.pronto);if(vez){$('vez').firstElementChild.textContent=(d!=null?'Vez de ':j.vez?'Passe para ':'Começa com ')+nome;$('vez').lastElementChild.textContent='Já está comigo'}
   $('alt').hidden=!alt||(P&&!j.pronto);$('alt').classList.toggle('toca',vez&&j.pronto);
   $('alt').innerHTML=alt?x.ord.map((a,i)=>`<li class="${j.rev?a===certo(x)?'certa':'errada':''}"><button data-o="${i}"${vez&&j.pronto?'':' tabindex="-1"'}><b style="--l:${CL[i]}">${LET[i]}</b>${esc(a)}</button></li>`).join(''):'';
   $('ans').textContent=j.rev&&(!alt||x.a!==certo(x))?'Resposta: '+x.a:'';$('showA').textContent=j.rev?'Esconder resposta':'Mostrar resposta';$('showA').hidden=!!j.feito[n];
   const r=Object.keys(j.resp[n]||{}).length,b=(j.buz[n]||[]).map(id=>S.jogs[id]?.n).filter(Boolean),f=j.feito[n];
-  $('info').textContent=f?(f.length?'Acertou: '+junta(f.map(i=>C().times[i])):'Ninguém acertou desta vez'):b.length?`Apertou primeiro: ${b[0]}${b.length>1?'. Depois: '+b.slice(1,4).join(', '):''}`:vez&&j.pronto?`Vez de ${C().times[j.vez]}`:porCel()&&!j.rev?(x.o?`${r} de ${ativos().length} responderam`:'Quem souber, aperte no celular'):'';
+  $('info').textContent=f?(f.length?'Acertou: '+junta(f.map(i=>C().times[i])):d!=null?nome+' não acertou desta vez':'Ninguém acertou desta vez'):b.length?`Apertou primeiro: ${b[0]}${b.length>1?'. Depois: '+b.slice(1,4).join(', '):''}`:vez&&j.pronto?`Vez de ${nome}`:porCel()&&!j.rev?(x.o?`${r} de ${respondem().length} responderam`:d!=null?`${nome}: aperte no celular quando souber`:'Quem souber, aperte no celular'):'';
+  if(j.turno&&j.venceu&&!j.mostrou&&rodadaAberta())$('info').textContent+=($('info').textContent?'. ':'')+'A meta foi alcançada. Falta terminar a rodada';
   $('next').hidden=vez;$('pts').hidden=!!f||(alt&&(passa()||porCel()));acertos();publica()}
 $('vez').lastElementChild.onclick=()=>{const j=S.jogo;j.pronto=true;if(C().tempo){j.limite=Date.now()+C().tempo*1000;correTempo()}questao();$('alt').querySelector('button')?.focus({preventScroll:true})};
 $('alt').addEventListener('click',e=>{const b=e.target.closest('button'),j=S.jogo;if(!b||!passa()||!j.pronto||j.rev)return;passou(+b.dataset.o)});
-function passou(o){const j=S.jogo,i=j.vez;pararTempo();if(o!=null)j.resp[j.aberta]['a'+i]={o,g:i,t:Date.now()};j.vez++;j.pronto=false;j.vez>=C().times.length?revelar():(salvar(),questao())}
+function passou(o){const j=S.jogo,d=donoDe(j.aberta),i=d??j.vez;pararTempo();if(o!=null)j.resp[j.aberta]['a'+i]={o,g:i,t:Date.now()};j.vez++;j.pronto=false;j.vez>=(d==null?C().times.length:1)?revelar():(salvar(),questao())}
 /* Num grupo com vários celulares vale a resposta mais votada; no empate, a que chegou antes */
 function revelar(){const j=S.jogo,n=j.aberta,x=j.qs[n-1];if(!n||j.rev)return;pararTempo();j.rev=true;const rs=Object.values(j.resp[n]||{});
   if(usaAlt(x)&&rs.length&&!j.feito[n]){const ok=[];C().times.forEach((_,i)=>{const v={};rs.filter(r=>r.g===i).sort((a,b)=>a.t-b.t).forEach(r=>{v[r.o]??=[0,Object.keys(v).length];v[r.o][0]++});const m=Object.entries(v).sort((a,b)=>b[1][0]-a[1][0]||a[1][1]-b[1][1])[0];if(m&&x.ord[+m[0]]===certo(x))ok.push(i)});
@@ -2214,20 +2278,21 @@ function tempo(){const j=S.jogo,f=j.limite-Date.now(),s=Math.ceil(f/1000);$('tmp
   if(s!==ultSeg&&s<=5&&s>0)toca('tique');ultSeg=s;if(f>0)return;
   const alt=usaAlt(j.qs[j.aberta-1]);if(alt&&passa())passou(null);else if(alt)revelar();else{pararTempo();if(!$('info').textContent.startsWith('Apertou'))$('info').textContent='Tempo esgotado'}}
 function escolher(n){const j=S.jogo;if(!j.usados.includes(n)){j.usados.push(n);j.hist.push({i:n});S.vistas=[...S.vistas.filter(k=>k!==norm(j.qs[n-1].q)),norm(j.qs[n-1].q)].slice(-1500)}abrir(n)}
-grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n,u=S.jogo.usados;if(!u.includes(n)||n===u[u.length-1])escolher(n)});
-function sortear(){if(rVenc)return ranking();const j=S.jogo,l=j.qs.map((_,i)=>i+1).filter(i=>!j.usados.includes(i));l.length?escolher(mix(l)[0]):ranking()}
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n,u=S.jogo.usados;if(anunciar())return ranking();if(!u.includes(n)||n===u[u.length-1])escolher(n)});
+function sortear(){if(rVenc||anunciar())return ranking();const v=vezDe(),l=livres(v);l.length?escolher(mix(l)[0]):ranking()}
 $('sort').onclick=$('next').onclick=sortear;
-$('back').onclick=()=>{if(rVenc)return ranking();S.jogo.aberta=0;sobre();salvar();desenhar()};
+$('back').onclick=()=>{if(rVenc||anunciar())return ranking();S.jogo.aberta=0;sobre();salvar();desenhar()};
 $('last').onclick=()=>{const u=S.jogo.usados;if(u.length)abrir(u[u.length-1])};
 $('showA').onclick=()=>{const j=S.jogo;if(j.rev){j.rev=false;salvar();questao()}else revelar()};
 function pontuar(l,n){for(const i of l)ponto(i,S.jogo.pt[S.jogo.qs[n-1].n],n,true)}
 let rVenc=0;
 function ponto(i,v,n,espera){const j=S.jogo,antes=j.p[i]||0;j.p[i]=Math.max(0,antes+v);if(j.p[i]===antes)return;j.hist.push({t:i,v:j.p[i]-antes,n});if(n){(j.ac[n]??=[]).push(i);pararTempo()}
   if(v>0)toca('plim');const venceu=v>0&&antes<C().meta&&j.p[i]>=C().meta;if(venceu)j.venceu=true;salvar();desenhar();
+  if(venceu&&rodadaAberta())return questao();
   if(venceu){clearTimeout(rVenc);if(espera)rVenc=setTimeout(()=>{rVenc=0;if(S.jogo===j&&j.venceu)ranking()},3500);else ranking()}}
 $('score').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.dataset.m?ponto(+b.dataset.m,-1):ponto(+b.dataset.a,1)});
 $('pts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=S.jogo.aberta;ponto(+b.dataset.g,S.jogo.pt[S.jogo.qs[n-1].n],n)});
-$('undo').onclick=()=>{const j=S.jogo,h=j.hist.pop();if(!h)return;if(h.i)j.usados=j.usados.filter(x=>x!==h.i);else{j.p[h.t]-=h.v;if(h.n){j.ac[h.n]=(j.ac[h.n]||[]).filter(x=>x!==h.t);if(j.feito[h.n])j.feito[h.n]=j.feito[h.n].filter(x=>x!==h.t)}}j.venceu=j.p.some(p=>p>=C().meta);salvar();desenhar()};
+$('undo').onclick=()=>{const j=S.jogo,h=j.hist.pop();if(!h)return;if(h.i)j.usados=j.usados.filter(x=>x!==h.i);else{j.p[h.t]-=h.v;if(h.n){j.ac[h.n]=(j.ac[h.n]||[]).filter(x=>x!==h.t);if(j.feito[h.n])j.feito[h.n]=j.feito[h.n].filter(x=>x!==h.t)}}j.venceu=j.p.some(p=>p>=C().meta);if(!j.venceu)j.mostrou=false;salvar();desenhar()};
 $('fim').onclick=()=>ranking();$('conf').onclick=()=>tela('cfg');
 $('fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
 
@@ -2235,17 +2300,18 @@ $('fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():do
 const junta=l=>l.length<2?l[0]||'':l.slice(0,-1).join(', ')+' e '+l[l.length-1];
 function ranking(){clearTimeout(rVenc);rVenc=0;const j=S.jogo,c=C(),r=c.times.map((n,i)=>({n:n||'Participante '+(i+1),p:j.p[i]||0})).sort((a,b)=>b.p-a.p);
   r.forEach((x,i)=>x.l=i&&r[i-1].p===x.p?r[i-1].l:i+1);
-  const top=r.filter(x=>x.l===1),fim=(top[0].p>=c.meta||j.usados.length===j.qs.length)&&top[0].p>0,plural=c.tipo==='g'||top.length>1;
+  const top=r.filter(x=>x.l===1),fim=(top[0].p>=c.meta&&!rodadaAberta()||!livres().length)&&top[0].p>0,plural=c.tipo==='g'||top.length>1;
   $('vT').textContent=fim?(top.length>1?'Empate em 1º lugar! ':'')+(plural?'Vencedores':'Vencedor'):top[0].p?'Na frente até agora':'Ninguém pontuou ainda';
   const v=$('vN');v.textContent=top[0].p?junta(top.map(x=>x.n)):'Placar zerado';v.style.animation='none';v.offsetWidth;v.style.animation='';
   $('vP').hidden=!(fim&&c.premio.trim());$('vP').textContent='Prêmio: '+c.premio.trim();
   const p=r.slice(0,3),o=p.length===3?[1,0,2]:[0,1];$('vD').innerHTML=top[0].p?o.filter(i=>p[i]).map(i=>`<div class="p${Math.min(3,p[i].l)}"><b>${p[i].l}º</b><span>${esc(p[i].n)}</span><span>${p[i].p} ${p[i].p===1?'ponto':'pontos'}</span></div>`).join(''):'';
   $('vR').innerHTML=(top[0].p?r.slice(3):[]).map(x=>`<li><b>${x.l}º</b><span>${esc(x.n)}</span>${x.p} ${x.p===1?'ponto':'pontos'}</li>`).join('');
-  $('vVolta').textContent=j.usados.length===j.qs.length?'Ver painel':'Continuar jogando';festa=fim;rk={fim,ti:$('vT').textContent,top:v.textContent,pr:fim?c.premio.trim():'',l:r.map(x=>[x.l,x.n,x.p])};sobre('venc');
+  if(fim)j.mostrou=true;
+  $('vVolta').textContent=!livres().length?'Ver painel':'Continuar jogando';festa=fim;rk={fim,ti:$('vT').textContent,top:v.textContent,pr:fim?c.premio.trim():'',l:r.map(x=>[x.l,x.n,x.p])};sobre('venc');
   if(fim&&!tvOn()){som.fanfarra();if(c.voz)try{speechSynthesis.cancel();const f=new SpeechSynthesisUtterance(`${top.length>1?'Empate! Em primeiro lugar':'Em primeiro lugar'}, com ${top[0].p} pontos: ${junta(top.map(x=>x.n))}! ${r.filter(x=>x.l>1).map(x=>`Em ${x.l}º lugar, ${x.n}.`).join(' ')}`);f.lang='pt-BR';setTimeout(()=>speechSynthesis.speak(f),1500)}catch(e){}}}
 $('vVolta').onclick=()=>{festa=false;calar();sobre();S.jogo.aberta=0;salvar();desenhar()};
 $('vConf').onclick=()=>{festa=false;calar();sobre();S.jogo.aberta=0;salvar();tela('cfg')};
-$('vNovo').onclick=()=>{const f=()=>{festa=false;calar();comecar()};S.jogo.venceu||S.jogo.usados.length===S.jogo.qs.length?f():pedir('Começar uma nova partida e zerar o placar?','Nova partida',f)};
+$('vNovo').onclick=()=>{const f=()=>{festa=false;calar();comecar()};S.jogo.venceu&&!rodadaAberta()||!livres().length?f():pedir('Começar uma nova partida e zerar o placar?','Nova partida',f)};
 const calar=()=>{try{speechSynthesis.cancel()}catch(e){}};
 
 /* ---------- trilhas: música (formato explicado em sala.js), cores e animação ---------- */
@@ -2284,9 +2350,9 @@ function publica(){if(!sala)return;clearTimeout(rPub);rPub=setTimeout(()=>sala?.
 function estado(){const c=C(),j=S.jogo,t=T(),fase=$('venc').classList.contains('on')?'venc':$('perg').classList.contains('on')?'perg':emJogo?'painel':'espera',at=new Set(ativos());
   const e={h:EU,desde:S.sala.desde,v:agora(),nome:c.nome||'Dinâmica',fase,tipo:c.tipo,meta:c.meta,mus,vol:c.vol,voz:c.voz,url:PAG,tri:{k:c.tri,...t},pode:!$('comecar').disabled,
     times:c.times.map((n,i)=>[n,emJogo?j?.p[i]||0:0]),jogs:Object.entries(S.jogs).map(([id,x])=>[id,x.n,x.av,x.g,at.has(id)?1:0])};
-  if(fase==='painel'){e.ns=j.qs.map(x=>x.n).join('');e.us=j.usados}
+  if(fase==='painel'){e.ns=j.qs.map(x=>x.n).join('');e.us=j.usados;e.acabou=livres().length?0:1;if(j.turno){e.vez=vezDe();e.don=j.qs.map(x=>x.dono)}}
   if(fase==='venc')e.rk=rk;
-  if(fase==='perg'){const n=j.aberta,x=j.qs[n-1],alt=usaAlt(x);e.q={n,nv:x.n,t:x.t,q:x.q,pt:j.pt[x.n],o:alt?x.ord:0,tot:c.tempo,resta:j.limite?Math.max(0,j.limite-agora()):0,env:Object.keys(j.resp[n]||{}),buz:(j.buz[n]||[]).slice(0,5),rev:!!j.rev,info:$('info').textContent,ult:j.usados.length===j.qs.length,auto:alt&&porCel()?1:0};
+  if(fase==='perg'){const n=j.aberta,x=j.qs[n-1],alt=usaAlt(x);e.q={n,nv:x.n,t:x.t,q:x.q,pt:j.pt[x.n],o:alt?x.ord:0,tot:c.tempo,resta:j.limite?Math.max(0,j.limite-agora()):0,env:Object.keys(j.resp[n]||{}),buz:(j.buz[n]||[]).slice(0,5),rev:!!j.rev,info:$('info').textContent,ult:!livres().length,de:donoDe(n),auto:alt&&porCel()?1:0};
     if(j.rev){e.q.a=x.a;e.q.ok=alt?x.ord.indexOf(certo(x)):-1}if(j.feito[n])e.q.ac=j.feito[n];else e.q.mk=j.ac[n]||[]}
   return e}
 function chegou(canal,m){if(!m)return;const c=C(),j=S.jogo;
@@ -2296,20 +2362,20 @@ function chegou(canal,m){if(!m)return;const c=C(),j=S.jogo;
   if(m.t==='entrar'){const n=String(m.n||'').trim().slice(0,16)||'Jogador',av=(+m.av||0)%12;
     if(eu){eu.n=n;eu.av=av;if(c.tipo==='p')c.times[eu.g]=n;else if(c.times[m.g]!=null)eu.g=+m.g}
     else{if(nJogs()>59)return;let g;if(c.tipo==='g'){g=c.times[m.g]!=null?+m.g:0}
-      else{const us=new Set(Object.values(S.jogs).map(x=>x.g));g=c.times.findIndex((t,i)=>!us.has(i)&&VAGO.test(t));if(g<0){if(c.times.length>29)return;g=c.times.length;c.times.push(n);S.jogo?.p.push(0)}else c.times[g]=n}
+      else{const us=new Set(Object.values(S.jogs).map(x=>x.g));g=c.times.findIndex((t,i)=>!us.has(i)&&VAGO.test(t));if(g<0){if(c.times.length>29)return;g=c.times.length;c.times.push(n);entrouAgora(g)}else c.times[g]=n}
       S.jogs[id]={n,av,g}}
     salvar();salaUI();emJogo?desenhar():timesUI();if($('perg').classList.contains('on'))questao();return}
-  if(!eu||!j?.aberta||!$('perg').classList.contains('on')||m.n!==j.aberta||j.rev)return;const x=j.qs[j.aberta-1],r=j.resp[j.aberta]??={};
-  if(m.t==='r'&&usaAlt(x)&&x.ord[m.o]!=null){if(!r[id]){r[id]={o:+m.o,g:eu.g,t:agora()};salvar();questao();if(ativos().every(k=>r[k]))setTimeout(()=>{if(S.jogo===j&&m.n===j.aberta)revelar()},500)}else publica()}
+  if(!eu||!j?.aberta||!$('perg').classList.contains('on')||m.n!==j.aberta||j.rev||(j.turno&&donoDe(j.aberta)!==eu.g))return;const x=j.qs[j.aberta-1],r=j.resp[j.aberta]??={};
+  if(m.t==='r'&&usaAlt(x)&&x.ord[m.o]!=null){if(!r[id]){r[id]={o:+m.o,g:eu.g,t:agora()};salvar();questao();if(respondem().every(k=>r[k]))setTimeout(()=>{if(S.jogo===j&&m.n===j.aberta)revelar()},500)}else publica()}
   if(m.t==='b'&&!usaAlt(x)){const b=j.buz[j.aberta]??=[];if(!b.includes(id)){b.push(id);if(b.length===1){toca('plim');pararTempo()}salvar();questao()}else publica()}}
 /* Pedidos feitos com o controle remoto da TV */
 function comando(m){const j=S.jogo,em=t=>$(t).classList.contains('on');if(em('dlg'))return;
   if(m.c==='comecar'&&!emJogo&&!$('comecar').disabled)comecar();if(m.c==='musica')musica();if(!emJogo||!j)return;
-  if(m.c==='abrir'&&!em('perg')&&!em('venc')&&j.qs[m.n-1]&&!j.usados.includes(m.n))escolher(m.n);
+  if(m.c==='abrir'&&!em('perg')&&!em('venc')&&j.qs[m.n-1]&&!j.usados.includes(m.n)&&(!j.turno||donoDe(m.n)===vezDe()))anunciar()?ranking():escolher(m.n);
   if(m.c==='sortear'&&!em('venc'))sortear();if(m.c==='resposta'&&em('perg')&&!j.rev)revelar();
   if(m.c==='painel')em('venc')?$('vVolta').click():em('perg')&&$('back').click();if(m.c==='ranking'&&!em('venc'))ranking();
   if(m.c==='nova'&&em('venc')){festa=false;comecar()}
-  if(m.c==='ponto'&&em('perg')&&!j.feito[j.aberta]&&C().times[m.g]!=null&&!(j.ac[j.aberta]||[]).includes(m.g))ponto(m.g,j.pt[j.qs[j.aberta-1].n],j.aberta)}
+  if(m.c==='ponto'&&em('perg')&&!j.feito[j.aberta]&&C().times[m.g]!=null&&(!j.turno||donoDe(j.aberta)===m.g)&&!(j.ac[j.aberta]||[]).includes(m.g))ponto(m.g,j.pt[j.qs[j.aberta-1].n],j.aberta)}
 function viuTV(){tvAntes=tvOn();somUI();salaUI()}
 setInterval(()=>{if(!sala)return;publica();if(tvAntes!==tvOn())viuTV();else salaUI()},8000);
 const gente=()=>Object.entries(S.jogs).map(([id,x])=>`<span class="${agora()-(vistoEm[id]||0)<25000?'':'fora'}">${Sala.avatar(x.av)}${esc(x.n)}${C().tipo==='g'?`, ${esc(C().times[x.g]||'')}`:''}<button data-tira="${id}" aria-label="Tirar ${esc(x.n)}">Tirar</button></span>`).join('');
@@ -2323,10 +2389,31 @@ function salaUI(){const on=S.sala&&!noClaude,m=C().modo;$('salaC').hidden=!on||m
 function abreD(){$('salaD').firstElementChild.innerHTML=convite()+`<p>Aponte a câmera ou abra <b>${esc(CURTO)}jogar</b></p><p class="cod">${S.sala.cod}</p><div class="gente">${gente()}</div><div class="bar"><button class="main" data-ok>Fechar</button></div>`;$('salaD').classList.add('on')}
 $('bSala').onclick=()=>{abreD();$('salaD').querySelector('[data-ok]').focus()};
 for(const i of ['salaC','salaD'])$(i).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if('ok' in d)$('salaD').classList.remove('on');if('fecha' in d)pedir('Encerrar a sala desconecta a TV e os celulares. O placar continua aqui.','Encerrar',fechaSala);
-  if(d.tira){const x=S.jogs[d.tira];delete S.jogs[d.tira];if(C().tipo==='p'&&x&&!emJogo&&C().times.length>2){C().times.splice(x.g,1);for(const y of Object.values(S.jogs))if(y.g>x.g)y.g--;S.jogo?.p.splice(x.g,1);timesUI()}salvar();salaUI()}});
+  if(d.tira){const x=S.jogs[d.tira];delete S.jogs[d.tira];if(C().tipo==='p'&&x&&!emJogo&&C().times.length>2){C().niv=C().times.map((_,i)=>nivDe(i)).filter((_,i)=>i!==x.g);C().times.splice(x.g,1);for(const q of S.jogo?.turno?S.jogo.qs:[])q.dono=q.dono===x.g?-1:q.dono>x.g?q.dono-1:q.dono;for(const y of Object.values(S.jogs))if(y.g>x.g)y.g--;S.jogo?.p.splice(x.g,1);timesUI()}salvar();salaUI()}});
 $('abreS').onclick=()=>novaSala();
 $('ligaTV').onclick=()=>{const c=Sala.limpa($('codTV').value);if(c.length<4)return $('codTV').focus();novaSala(c,true)};
 $('codTV').addEventListener('keydown',e=>{if(e.key==='Enter')$('ligaTV').click()});
+/* ---------- atalho no aparelho ----------
+   Onde o navegador deixa, um toque instala. Nos outros, o app mostra o passo a passo daquele aparelho. */
+let instala=null;const ATA='dqpAtalho',lerAta=()=>{try{return JSON.parse(localStorage.getItem(ATA))||{}}catch(e){return{}}},poeAta=x=>{try{localStorage.setItem(ATA,JSON.stringify({...lerAta(),...x}))}catch(e){}};
+const comoApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+function ataUI(){const pode=/^http/.test(location.protocol)&&!noClaude&&!Sala.TV&&!controle&&!comoApp()&&!lerAta().ok,quieto=Date.now()-(lerAta().nao||0)<14*864e5;
+  $('ata').hidden=!pode||quieto;$('ataB').hidden=!pode||!quieto;$('vAta').hidden=!pode;$('ataI').hidden=!instala}
+function passosAta(){const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1,and=/Android/.test(u),l=t=>`<ol>${t.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+  if(/FBAN|FBAV|Instagram|Line\//.test(u))return`<p>Você abriu o quiz dentro de outro aplicativo. Para criar o atalho:</p>`+l([`Toque nos três pontinhos, no alto da tela.`,`Escolha <b>Abrir no navegador</b>.`,`No navegador, toque de novo em <b>Criar atalho</b>.`]);
+  if(ios)return l([`Toque no botão <b>Compartilhar</b> do navegador (um quadrado com uma seta para cima).`,`Desça a lista e toque em <b>Adicionar à Tela de Início</b>.`,`Toque em <b>Adicionar</b>. O ícone do quiz aparece na sua tela.`]);
+  if(instala)return'<p>Toque em <b>Criar agora</b> e confirme. O ícone do quiz aparece junto dos seus aplicativos.</p>';
+  if(and)return l([`Toque nos <b>três pontinhos</b> do navegador, no canto da tela.`,`Escolha <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>.`,`Confirme. O ícone do quiz aparece na sua tela.`]);
+  return l([`No Chrome ou no Edge, clique no <b>ícone de instalar</b>, no fim da barra de endereço.`,`Se ele não aparecer, abra o menu do navegador e procure <b>Instalar</b> ou <b>Criar atalho</b>.`,`Em outros navegadores, aperte <b>Ctrl + D</b> para guardar o quiz nos favoritos.`])}
+function abreAta(){$('ataP').innerHTML=passosAta();ataUI();$('ataD').classList.add('on');($('ataI').hidden?$('ataF'):$('ataI')).focus()}
+async function criaAta(){if(!instala)return abreAta();const p=instala;instala=null;try{await p.prompt();const r=await p.userChoice;if(r.outcome==='accepted')poeAta({ok:1})}catch(e){}$('ataD').classList.remove('on');ataUI()}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instala=e;ataUI();if($('ataD').classList.contains('on'))abreAta()});
+addEventListener('appinstalled',()=>{instala=null;poeAta({ok:1});ataUI()});
+for(const i of ['ataS','ataB','vAta','ataI'])$(i).onclick=criaAta;
+$('ataN').onclick=()=>{poeAta({nao:Date.now()});ataUI()};$('ataF').onclick=()=>$('ataD').classList.remove('on');
+if(/^#atalho$/.test(location.hash)){history.replaceState(null,'',location.pathname+location.search);if(!comoApp())setTimeout(abreAta,300)}
+setTimeout(ataUI);
+if(VIDEO){$('verV').href=VIDEO;$('verV').hidden=false}
 /* Desenhos dos modos e passos */
 const D=(c,v='0 0 120 80')=>`<svg viewBox="${v}" aria-hidden="true">${c}</svg>`;
 const dTV=(x='')=>`<rect x="8" y="6" width="104" height="60" rx="6" fill="#06122b" stroke="#a9b9dc" stroke-width="4"/><path d="M44 74h32" stroke="#a9b9dc" stroke-width="6" stroke-linecap="round"/>${x}`;
@@ -2345,7 +2432,7 @@ function modosUI(){const m=C().modo;[...$('modos').querySelectorAll('[name=modo]
 // Botão de transmitir: só aparece onde o navegador consegue abrir uma página na TV
 if(window.PresentationRequest&&/^https:/.test(PAG)&&location.protocol==='https:'&&!noClaude)try{let pr;const faz=()=>pr=new PresentationRequest([PAG+'tv.html#'+(S.sala?.cod||'')]);faz();pr.getAvailability().then(a=>{const u=()=>$('cast').hidden=!a.value;u();a.onchange=u},()=>{});
   $('cast').onclick=()=>{if(!S.sala)novaSala();faz();pr.start().catch(()=>{})}}catch(e){}
-Sala.setas(()=>$('salaD').classList.contains('on')?$('salaD'):$('dlg').classList.contains('on')?$('dlg'):$('venc').classList.contains('on')?$('venc'):$('perg').classList.contains('on')?$('perg'):emJogo?$('jogo'):$('cfg'),()=>emJogo||Sala.TV||controle);
+Sala.setas(()=>$('ataD').classList.contains('on')?$('ataD'):$('salaD').classList.contains('on')?$('salaD'):$('dlg').classList.contains('on')?$('dlg'):$('venc').classList.contains('on')?$('venc'):$('perg').classList.contains('on')?$('perg'):emJogo?$('jogo'):$('cfg'),()=>emJogo||Sala.TV||controle);
 
 /* ---------- animação da cena ---------- */
 const fx=$('fx'),cx=fx.getContext('2d');let P=[],raf=0,festa=false,W=0,H=0,ultimo=0;
@@ -2373,7 +2460,7 @@ function quadro(t){const dt=Math.min(.05,(t-ultimo)/1000||0);ultimo=t;cx.clearRe
 function fxInicia(){cancelAnimationFrame(raf);prepara();ultimo=performance.now();raf=requestAnimationFrame(quadro)}
 function fxPara(){cancelAnimationFrame(raf);raf=0}
 addEventListener('resize',()=>{if($('cena').classList.contains('on'))fxInicia()});
-addEventListener('keydown',e=>{if(e.key!=='Escape'&&e.keyCode!==461&&e.keyCode!==10009)return;if($('salaD').classList.contains('on'))$('salaD').classList.remove('on');else if($('dlg').classList.contains('on'))$('dN').click();else if($('venc').classList.contains('on'))$('vVolta').click();else if($('perg').classList.contains('on'))$('back').click()});
+addEventListener('keydown',e=>{if(e.key!=='Escape'&&e.keyCode!==461&&e.keyCode!==10009)return;if($('ataD').classList.contains('on'))$('ataD').classList.remove('on');else if($('salaD').classList.contains('on'))$('salaD').classList.remove('on');else if($('dlg').classList.contains('on'))$('dN').click();else if($('venc').classList.contains('on'))$('vVolta').click();else if($('perg').classList.contains('on'))$('back').click()});
 const ro=new ResizeObserver(caber);ro.observe(grid);
 
 /* ---------- início ---------- */

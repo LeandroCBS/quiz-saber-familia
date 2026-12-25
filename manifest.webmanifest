@@ -3,6 +3,7 @@
   "short_name": "Quiz Saber",
   "description": "Perguntas e respostas para reuniões de família e grupos",
   "lang": "pt-BR",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
