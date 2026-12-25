@@ -811,7 +811,7 @@ return{excel,pdf}})();
 {
 const $=i=>document.getElementById(i);
 const REPO='LeandroCBS/quiz-saber-familia';
-const VIDEO=''; // endereço do vídeo tutorial no YouTube; vazio esconde o botão
+const VIDEO='https://youtu.be/GuW_cO3_zfs'; // endereço do vídeo tutorial no YouTube; vazio esconde o botão
 const PAG=/^http/.test(location.protocol)&&!/claude/.test(location.hostname)?new URL('.',location.href).href:'https://quiz.empresaoriginal.com.br/';
 const CURTO=PAG.replace(/^https?:\/\//,'');
 // Banco que vem no app, copiado de perguntas.txt por montar.py: nível|tema|pergunta|resposta|certa/errada/errada/errada (sem a última parte, é pergunta aberta)

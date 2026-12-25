@@ -4,6 +4,8 @@
 
 Jogo de perguntas e respostas para reuniões de família, casais, igrejas, empresas e grupos de amigos. Gratuito, de código aberto e sem cadastro. Dúvidas: [suporte@empresaoriginal.com.br](mailto:suporte@empresaoriginal.com.br).
 
+**[▶ Veja o vídeo: como montar o jogo](https://youtu.be/GuW_cO3_zfs)**
+
 Desenvolvido pela **[Original Soluções](https://empresaoriginal.com.br)**. Quer um jogo com a sua marca, um aplicativo ou um sistema sob medida? [Fale com a gente](https://empresaoriginal.com.br).
 
 ## Três jeitos de jogar
