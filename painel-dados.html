@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Painel de dados, Quiz Saber Família</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1432;--card:#15214a;--line:rgba(173,192,245,.2);--gold:#f2c55c;--muted:#aab6d8;--ink:#f7f5ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+header,main{max-width:1180px;margin:0 auto;padding:20px}h1{margin:0;font-size:clamp(24px,4vw,32px)}h2{margin:0 0 10px;font-size:18px;color:var(--gold)}
+.muted{color:var(--muted)}.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:#223266;padding:0 14px}
+input,select{background:#070d23;width:100%}button{cursor:pointer;font-weight:700}button.main{background:var(--gold);color:#1d1503;border:0}
+#login{max-width:420px;margin:40px auto;display:grid;gap:12px;background:var(--card);padding:24px;border-radius:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}
+.kpi{background:var(--card);border-radius:14px;padding:14px 16px}.kpi b{display:block;font-size:30px;line-height:1.1}.kpi span{color:var(--muted);font-size:14px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.cx{background:var(--card);border-radius:14px;padding:16px}
+.lin{display:grid;grid-template-columns:minmax(110px,40%) 1fr auto;gap:8px;align-items:center;font-size:14px;margin:5px 0}
+.lin i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#f2c55c,#d99a2b);min-width:2px}.lin em{font-style:normal;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:left}
+#erro{color:#ff9aa5;min-height:1.4em}
+</style>
+</head>
+<body>
+<header class="bar" style="justify-content:space-between"><div><h1>Painel de dados</h1><p class="muted" style="margin:0">Quiz Saber Família, fase de testes</p></div>
+<div class="bar" id="topo" hidden><select id="per" style="width:auto"><option value="7">Últimos 7 dias</option><option value="30" selected>Últimos 30 dias</option><option value="90">Últimos 90 dias</option><option value="3650">Tudo</option></select><button id="csv">Baixar CSV</button><button id="sair">Sair</button></div></header>
+<main>
+<form id="login" hidden>
+  <h2>Entrar</h2>
+  <p class="muted" id="cfgMsg" style="margin:0">Use o e-mail e a senha criados no Supabase.</p>
+  <label>E-mail<input id="em" type="email" autocomplete="username" required></label>
+  <label>Senha<input id="se" type="password" autocomplete="current-password" required></label>
+  <button class="main">Entrar</button><p id="erro" role="status"></p>
+</form>
+<div id="app" hidden>
+  <div class="kpis" id="kpis"></div>
+  <div class="grade" id="grade"></div>
+  <div class="cx" style="margin-top:14px"><h2>Contatos para novidades</h2><p class="muted">Pessoas que escreveram o e-mail e marcaram que querem receber novidades.</p><div id="mails"></div></div>
+  <div class="cx" style="margin-top:14px"><h2>Pedido de exclusão</h2><p class="muted">Cole o código que a pessoa mandou para apagar todos os dados ligados a ele.</p>
+    <div class="bar"><input id="codA" placeholder="código de 12 letras e números" style="max-width:300px"><button id="apaga">Apagar os dados deste código</button></div><p id="apS" class="muted" role="status"></p></div>
+</div>
+</main>
+<script src="dados.js"></script>
+<script>
+/* A URL e a chave vêm de CONFIG, no início de dados.js */
+const URL_SB=Dados.config.supabaseUrl,CHAVE=Dados.config.supabaseChave;
+const $=i=>document.getElementById(i);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let tok=null,linhas=[];
+const api=(c,o={})=>fetch(URL_SB.replace(/\/$/,'')+c,{...o,headers:{apikey:CHAVE,'Content-Type':'application/json',...(tok?{Authorization:'Bearer '+tok.access_token}:{}),...(o.headers||{})}});
+async function entrar(email,senha){const r=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password:senha})});if(!r.ok)throw new Error('E-mail ou senha não conferem.');tok=await r.json();sessionStorage.setItem('qsfPainel',JSON.stringify(tok))}
+async function renova(){if(!tok)return;if(Date.now()/1000<tok.expires_at-60)return;const r=await api('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:tok.refresh_token})});if(!r.ok){sair();throw new Error('Entre de novo.')}tok=await r.json();sessionStorage.setItem('qsfPainel',JSON.stringify(tok))}
+function sair(){tok=null;sessionStorage.removeItem('qsfPainel');$('app').hidden=$('topo').hidden=true;$('login').hidden=false}
+async function carregar(){await renova();const d=new Date(Date.now()-$('per').value*864e5).toISOString();linhas=[];
+  for(let i=0;;i+=1000){const r=await api(`/rest/v1/quiz_eventos?select=*&criado_em=gte.${encodeURIComponent(d)}&order=criado_em.desc`,{headers:{Range:`${i}-${i+999}`}});
+    if(!r.ok){if(r.status===401)sair();throw new Error('Sem acesso aos dados. Confira se este usuário está em quiz_admins.')}const l=await r.json();linhas.push(...l);if(l.length<1000||i>=50000)break}
+  desenha()}
+const conta=(l,f)=>{const m=new Map();for(const x of l){let v=f(x);if(v==null||v==='')continue;for(const k of Array.isArray(v)?v:[v]){if(k==null||k==='')continue;m.set(k,(m.get(k)||0)+1)}}return[...m].sort((a,b)=>b[1]-a[1])};
+function caixa(t,l,max=12,suf=''){if(!l.length)return`<div class="cx"><h2>${esc(t)}</h2><p class="muted">Sem dados ainda.</p></div>`;const top=l[0][1];
+  return`<div class="cx"><h2>${esc(t)}</h2>${l.slice(0,max).map(([k,v])=>`<div class="lin"><span>${esc(k)}</span><i style="width:${Math.max(2,v/top*100)}%"></i><em>${v}${suf}</em></div>`).join('')}</div>`}
+function taxa(t,obj){const l=Object.entries(obj).filter(([,v])=>v[0]).map(([k,v])=>[k,Math.round(v[1]/v[0]*100),v[0]]).sort((a,b)=>b[2]-a[2]);if(!l.length)return caixa(t,[]);
+  return`<div class="cx"><h2>${esc(t)}</h2>${l.slice(0,14).map(([k,p,n])=>`<div class="lin"><span>${esc(k)}</span><i style="width:${Math.max(2,p)}%"></i><em>${p}% de ${n}</em></div>`).join('')}</div>`}
+function desenha(){const L=linhas,D=x=>x.dados||{},ini=L.filter(x=>x.tipo==='inicio'||x.tipo==='partida'),fim=L.filter(x=>x.tipo==='fim'),ab=L.filter(x=>x.tipo==='abertura'),per=L.filter(x=>x.tipo==='perfil');
+  const vis=new Set(L.filter(x=>x.visitante).map(x=>x.visitante)),cons=conta(L.filter(x=>x.tipo==='consentimento'),x=>({total:'Aceitar tudo',parcial:'Só o básico',recusa:'Não compartilhar'})[x.consentimento]);
+  const dur=fim.map(x=>D(x).duracaoMin).filter(n=>typeof n==='number');
+  $('kpis').innerHTML=[[ab.length,'aberturas do app'],[ini.length,'partidas iniciadas'],[fim.length,'partidas até o fim'],[vis.size,'aparelhos com aceite total'],[per.length,'perfis preenchidos'],[dur.length?Math.round(dur.reduce((a,b)=>a+b,0)/dur.length)+' min':'–','duração média']].map(([n,t])=>`<div class="kpi"><b>${n}</b><span>${t}</span></div>`).join('');
+  const nv={},tm={};for(const x of fim){for(const [k,v] of Object.entries(D(x).acertosNivel||{})){(nv[k]??=[0,0])[0]+=v[0];nv[k][1]+=v[1]}for(const [k,v] of Object.entries(D(x).acertosTema||{})){(tm[k]??=[0,0])[0]+=v[0];tm[k][1]+=v[1]}}
+  const ult=new Map();for(const x of per)if(!ult.has(x.visitante))ult.set(x.visitante,D(x));const P=[...ult.values()];
+  const loc=L.filter(x=>x.tipo!=='consentimento');
+  $('grade').innerHTML=[
+    caixa('Escolha de privacidade',cons),
+    caixa('Estados',conta(loc,x=>D(x).uf)),caixa('Cidades',conta(loc.filter(x=>D(x).cidade),x=>(D(x).cidade+(D(x).uf?' / '+D(x).uf:'')))),
+    caixa('Dia da semana',conta(ini,x=>D(x).dia)),caixa('Período do dia',conta(ini,x=>D(x).periodo)),caixa('Hora em que começam',conta(ini.filter(x=>D(x).hora!=null),x=>String(D(x).hora).padStart(2,'0')+'h'),24),
+    caixa('Modo de jogo',conta(ini,x=>D(x).modo)),caixa('Grupos ou pessoas',conta(ini,x=>D(x).tipoJogo)),caixa('Participantes',conta(ini,x=>D(x).participantes!=null?String(D(x).participantes):null)),
+    caixa('Temas escolhidos',conta(ini,x=>D(x).temas),20),taxa('Acertos por nível',nv),taxa('Acertos por tema',tm),
+    caixa('Trilha',conta(ini,x=>D(x).trilha)),caixa('Celulares conectados',conta(ini,x=>D(x).celulares!=null?String(D(x).celulares):null)),
+    caixa('Tipo de aparelho',conta(ab,x=>(D(x).aparelho||{}).tipo)),caixa('Sistema',conta(ab,x=>(D(x).aparelho||{}).sistema)),caixa('Navegador',conta(ab,x=>(D(x).aparelho||{}).navegador)),caixa('App instalado',conta(ab.filter(x=>(D(x).aparelho||{}).sistema),x=>(D(x).aparelho||{}).instalado?'Sim':'Não')),
+    caixa('Idade de quem configura',conta(P,x=>x.idade)),caixa('Onde jogam',conta(P,x=>x.onde)),caixa('Tamanho do grupo',conta(P,x=>x.quantos)),caixa('Quem está no grupo',conta(P,x=>x.faixas)),
+    caixa('Temas preferidos',conta(P,x=>x.gostos)),caixa('O que querem ver depois',conta(P,x=>x.quer)),caixa('Como conheceram',conta(P,x=>x.conheceu)),
+    caixa('Exportações',conta(L.filter(x=>x.tipo==='exportar'),x=>D(x).formato)),caixa('Busca de perguntas na internet',conta(L.filter(x=>x.tipo==='busca'),x=>D(x).fonte)),caixa('Outras ações',conta(L.filter(x=>['atalho','sala'].includes(x.tipo)),x=>x.tipo==='atalho'?'Criou atalho':'Ligou a TV'))
+  ].join('');
+  const ms=P.filter(x=>x.email);$('mails').innerHTML=ms.length?`<table><tr><th>E-mail</th><th>Cidade</th><th>Interesses</th></tr>${ms.map(x=>`<tr><td>${esc(x.email)}</td><td>${esc([x.cidade,x.uf].filter(Boolean).join(' / '))}</td><td>${esc((x.quer||[]).join(', '))}</td></tr>`).join('')}</table>`:'<p class="muted">Ninguém ainda.</p>';
+  $('app').hidden=$('topo').hidden=false;$('login').hidden=true}
+$('login').onsubmit=async e=>{e.preventDefault();$('erro').textContent='';try{await entrar($('em').value.trim(),$('se').value);await carregar()}catch(x){$('erro').textContent=x.message}};
+$('sair').onclick=sair;$('per').onchange=()=>carregar().catch(x=>alert(x.message));
+$('csv').onclick=()=>{const c=['criado_em','consentimento','tipo','visitante','sessao','dados'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+  const t='\ufeff'+c.join(';')+'\n'+linhas.map(x=>c.map(k=>q(k==='dados'?JSON.stringify(x.dados):x[k])).join(';')).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='quiz-dados.csv';a.click()};
+$('apaga').onclick=async()=>{const c=$('codA').value.trim().toLowerCase();if(!/^[a-z0-9]{6,16}$/.test(c))return $('apS').textContent='Confira o código.';if(!confirm('Apagar para sempre todos os dados do código '+c+'?'))return;
+  await renova();const r=await api('/rest/v1/quiz_eventos?visitante=eq.'+c,{method:'DELETE',headers:{Prefer:'return=representation'}});
+  if(!r.ok)return $('apS').textContent='Não consegui apagar.';const n=(await r.json()).length;$('apS').textContent=`Pronto: ${n} registro${n===1?'':'s'} apagado${n===1?'':'s'}.`;carregar()};
+if(!URL_SB||!CHAVE){$('login').hidden=false;$('cfgMsg').textContent='Falta configurar: escreva a URL e a chave pública do Supabase em CONFIG, no início de dados.js.';$('login').querySelector('button').disabled=true}
+else{try{tok=JSON.parse(sessionStorage.getItem('qsfPainel'))}catch(e){}if(tok)carregar().catch(()=>sair());else $('login').hidden=false}
+</script>
+</body>
+</html>

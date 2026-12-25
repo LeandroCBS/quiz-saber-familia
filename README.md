@@ -2,7 +2,7 @@
 
 ![Quiz Saber Família: a pergunta aparece na TV e cada um responde no próprio celular](capa.png)
 
-Jogo de perguntas e respostas para reuniões de família, casais, igrejas, empresas e grupos de amigos. Gratuito, de código aberto e sem cadastro.
+Jogo de perguntas e respostas para reuniões de família, casais, igrejas, empresas e grupos de amigos. Gratuito, de código aberto e sem cadastro. Dúvidas: [suporte@empresaoriginal.com.br](mailto:suporte@empresaoriginal.com.br).
 
 Desenvolvido pela **[Original Soluções](https://empresaoriginal.com.br)**. Quer um jogo com a sua marca, um aplicativo ou um sistema sob medida? [Fale com a gente](https://empresaoriginal.com.br).
 
@@ -86,6 +86,26 @@ O aparelho que comanda guarda o jogo e publica um retrato dele numa sala de 4 le
 - **Privacidade:** esses servidores são abertos, e quem souber o código da sala consegue ver ou entrar. Passam por eles apelidos, nomes dos grupos, perguntas, respostas e pontos. Não use dados pessoais.
 - **Disponibilidade:** são serviços para uso leve, sem garantia. Para eventos grandes, use um servidor MQTT próprio e troque a lista `SERVIDORES` no início de `sala.js`.
 
+## Privacidade e dados de uso
+
+Na fase de testes, o app pergunta ao abrir o que a pessoa quer compartilhar. A escolha pode mudar a qualquer momento no botão **Privacidade e dados**, no fim da tela de configuração. A política completa está em [`privacidade.html`](privacidade.html).
+
+| Escolha | O que vai para o banco de dados |
+|---|---|
+| **Aceitar tudo** (18 anos ou mais) | Perfil opcional (idade de quem configura, cidade e estado, onde e com quantos jogam, faixas de idade do grupo, temas preferidos, interesses, como conheceu, e-mail só com o aceite de novidades), localização aproximada de cerca de 1 km só com permissão, hábitos de jogo, aparelho, código aleatório do aparelho e o Pixel 04 da Meta |
+| **Só o básico** | Estado, tipo de aparelho, dia e período, e números das partidas em faixas. Sem código, sem data exata e sem pixel |
+| **Não compartilhar** | Só a contagem de aberturas e partidas, com a data do dia |
+
+- Só o aparelho que comanda coleta. A TV e o celular de quem responde não enviam nada.
+- Nomes de jogadores, perguntas criadas e respostas digitadas nunca saem do aparelho.
+- O banco recusa qualquer linha que mande mais do que a escolha permite, e guarda só o dia para quem não aceitou tudo.
+
+**Configurar:** crie um projeto no [Supabase](https://supabase.com), rode [`supabase/quiz-dados.sql`](supabase/quiz-dados.sql) no SQL Editor e preencha `CONFIG` no início de `dados.js` com a URL e a chave pública do projeto. O `pixelMeta` é o ID do seu Meta Pixel. Rode `python montar.py`. Sem a URL e a chave, nada vai para o banco. Sem o `pixelMeta`, o pixel não carrega.
+
+**Painel:** [`painel-dados.html`](painel-dados.html) mostra regiões, horários, temas, acertos, aparelhos, perfis e contatos, para quem estiver em `quiz_admins`. Também apaga os dados de um código quando alguém pede.
+
+**Contato:** suporte em [suporte@empresaoriginal.com.br](mailto:suporte@empresaoriginal.com.br) e sugestões ou propostas em [contato@empresaoriginal.com.br](mailto:contato@empresaoriginal.com.br).
+
 ## Arquivos
 
 | Arquivo | Para que serve |
@@ -95,9 +115,13 @@ O aparelho que comanda guarda o jogo e publica um retrato dele numa sala de 4 le
 | `jogar.html` | Tela de quem responde pelo celular |
 | `sala.js` | Conexão, QR Code, avatares, som e setas do controle |
 | `exportar.js` | Gera o Excel e o PDF no próprio aparelho |
+| `dados.js` | Escolha de privacidade, dados de uso e Pixel 04, só no aparelho que comanda |
+| `privacidade.html` | Política de privacidade |
+| `painel-dados.html` | Painel com os dados de uso, para a Original Soluções |
+| `supabase/quiz-dados.sql` | Tabela, regras de acesso e travas do banco de dados de uso |
 | `perguntas.txt` | Banco oficial que já vem no app |
 | `banco/` | Perguntas baixadas pela internet |
-| `montar.py` | Copia `sala.js`, `exportar.js` e `perguntas.txt` para dentro do `index.html`. Rode depois de mudar um deles |
+| `montar.py` | Copia `sala.js`, `dados.js`, `exportar.js` e `perguntas.txt` para dentro do `index.html`. Rode depois de mudar um deles |
 
 ## Como colaborar
 
@@ -113,7 +137,7 @@ Níveis: 1 fácil, 2 intermediária, 3 difícil, 4 muito difícil.
 
 Para testar: `pip install playwright`, `playwright install chromium` e `python testes/testar.py`. Há também `testes/niveis.py` (nível e vez de cada participante) e `testes/atalho.py` (convite do atalho).
 
-Se você copiar o projeto, troque `REPO` e `PAG` no início do script do `index.html` pelo seu repositório e endereço. Em `VIDEO` vai o endereço do vídeo tutorial; vazio, o botão do vídeo não aparece.
+Se você copiar o projeto, troque `REPO` e `PAG` no início do script do `index.html` pelo seu repositório e endereço, e o `CONFIG` no início de `dados.js` pelo seu banco e pixel, ou deixe-o vazio. Em `VIDEO` vai o endereço do vídeo tutorial; vazio, o botão do vídeo não aparece.
 
 ## Licença
 

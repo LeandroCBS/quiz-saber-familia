@@ -1,6 +1,6 @@
 // Guarda o app para abrir sem internet. Busca sempre a versão nova primeiro.
-const CACHE = 'quiz-saber-v4';
-const ARQUIVOS = ['./', 'index.html', 'sala.js', 'tv.html', 'jogar.html', 'fontes/titulo.woff2', 'fontes/texto.woff2', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png'];
+const CACHE = 'quiz-saber-v5';
+const ARQUIVOS = ['./', 'index.html', 'sala.js', 'tv.html', 'jogar.html', 'privacidade.html', 'fontes/titulo.woff2', 'fontes/texto.woff2', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
 });

@@ -206,6 +206,7 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
 #salaD .box{width:min(520px,100%);max-height:94%;overflow-y:auto}#salaD .qr{width:min(300px,70vw);margin:auto}#salaD .gente{justify-content:center;font-size:16px}
 @media(max-width:600px){:root{--corte:12px}header{padding:12px 14px}header .bar{order:3;gap:8px}header .bar button{padding:0 13px;min-height:44px}.score{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 12px 0}.score div{flex-wrap:wrap;padding:9px 8px 13px}.score span{flex:1 0 100%;padding:0 6px}.score b{flex:1;order:1}.score button{order:0}.score button:last-of-type{order:2}.alt button{min-height:56px;padding:8px 24px 8px 18px;gap:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.contatos{display:grid;gap:8px;padding-top:22px!important}.contatos p{margin:0;color:var(--muted)}.contatos a{color:var(--gold)}.contatos .bar{align-items:center;margin-top:6px}.contatos .pol{padding:0 6px}
 </style>
 </head>
 <body>
@@ -398,6 +399,11 @@ header h1{font-size:clamp(20px,3vw,32px);font-weight:900;letter-spacing:-.02em;l
     <div class="lg"><img src="data:image/webp;base64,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" alt="" width="29" height="44">Original&nbsp;<span style="margin-left:-6px">Soluções</span></div>
     <div><h2>Quer uma solução personalizada?</h2><p>O Quiz Saber Família é desenvolvido pela Original Soluções. Fale com a gente sobre um jogo com a sua marca, um aplicativo ou um sistema para a sua empresa, escola ou igreja.</p></div>
     <a href="https://empresaoriginal.com.br" target="_blank" rel="noopener">Conhecer a Original</a>
+  </section>
+  <section class="contatos" id="contatos">
+    <p><b>Suporte:</b> <a href="mailto:suporte@empresaoriginal.com.br">suporte@empresaoriginal.com.br</a></p>
+    <p><b>Sugestões e propostas:</b> <a href="mailto:contato@empresaoriginal.com.br">contato@empresaoriginal.com.br</a></p>
+    <div class="bar"><button id="privB">Privacidade e dados</button><a class="pol" href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></div>
   </section></div>
 
   <div class="rodape"><span id="resumo"></span><button id="voltar">Voltar ao jogo</button><button class="main" id="comecar">Começar o jogo</button></div>
@@ -563,6 +569,169 @@ function Som(){var ax,mestre,rel,passo=0,prox=0,ruido,tri=null,vol=.35;
 /* Adedonha: "Letra M: diga uma fruta" aparece com a letra em destaque. Recebe o texto já escapado */
 function letra(h){return h.replace(/^Letra ([A-Z]): (.)/,function(_,l,c){return'<span class="letra" style="display:block;font-size:2.4em;line-height:1.05;color:#f2c55c"><small style="font-size:.3em;font-weight:600">Letra </small>'+l+'</span>'+c.toUpperCase()})}
 return{letra:letra,codigo:codigo,limpa:limpa,novoId:novoId,entrar:entrar,qr:qr,qrSvg:qrSvg,avatar:avatar,setas:setas,TV:TV,acordado:acordado,Som:Som}
+})();
+</script>
+<script>
+/* dados.js: copiado por montar.py */
+/* Privacidade, consentimento, dados de uso e Pixel 04 do Quiz Saber Família.
+   Só o aparelho que comanda o jogo (index.html) usa este arquivo. A TV e o celular de quem responde não coletam nada.
+   Três escolhas, que a pessoa pode mudar quando quiser em "Privacidade e dados":
+   - total:   perfil opcional, cidade, hábitos de jogo, aparelho e o Pixel 04 da Meta (anúncios para quem já jogou)
+   - parcial: só o estado e números gerais e aproximados, sem código do aparelho e sem pixel
+   - recusa:  só conta que o app abriu e que uma partida começou, sem nenhum dado
+   Para usar no seu próprio projeto, troque os três valores de CONFIG. Sem URL e chave, nada vai para o banco; sem pixelMeta, o pixel não carrega. */
+var Dados=(function(){
+'use strict';
+var CONFIG={
+  supabaseUrl:'https://jnuksjlcptkizojgelvd.supabase.co',     // projeto quiz-saber-familia
+  supabaseChave:'sb_publishable_fGrmGy_r2tTBpMyTkatSYg_AED_7D2r', // chave pública (publishable). É feita para ficar no navegador
+  pixelMeta:'4743909179263226' // [P04] Quiz Saber Família, Dados e Remarketing
+};
+var VERSAO='v1-2026-12';                 // mude quando a política mudar, para perguntar de novo
+var SUPORTE='suporte@empresaoriginal.com.br',CONTATO='contato@empresaoriginal.com.br';
+var K='qsfPrivacidade',KF='qsfFila',MAXF=200;
+var UFS=['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+var IDADES=['Menos de 18','18 a 24','25 a 34','35 a 44','45 a 54','55 a 64','65 ou mais'];
+var ONDE=['Em casa, com a família','Igreja ou célula','Escola ou aula','Empresa ou equipe','Com amigos','Em casal'];
+var QUANTOS=['2','3 a 5','6 a 10','11 a 20','21 ou mais'];
+var FAIXAS=['Crianças até 8 anos','Crianças de 9 a 12','Adolescentes de 13 a 17','Adultos','Idosos'];
+var GOSTOS=['Bíblia','Fé cristã','Matérias da escola','Estados do Brasil','Cultura geral','Filmes e séries','Perguntas para crianças','Adedonha'];
+var QUER=['Novos temas de perguntas','Versão para igreja ou célula','Versão para escola','Jogo com a marca da minha empresa','Livros e materiais bíblicos','Cursos','Eventos e encontros','Material impresso'];
+var CONHECEU=['Instagram','WhatsApp','Indicação de alguém','Na igreja','YouTube','Google','Outro'];
+var preview=false,est=null,pixelOk=false,fbOn=false,box=null,abrir0=false,aoFechar=null;
+
+function ler(){try{return JSON.parse(localStorage.getItem(K))||null}catch(e){return null}}
+function grava(){try{localStorage.setItem(K,JSON.stringify(est))}catch(e){}}
+function nivel(){return est&&est.versao===VERSAO?est.nivel:null}
+function rid(){var a=new Uint8Array(9);(self.crypto||{}).getRandomValues?crypto.getRandomValues(a):a.forEach(function(_,i){a[i]=Math.random()*256});return Array.prototype.map.call(a,function(x){return('0'+x.toString(36)).slice(-2)}).join('').slice(0,12)}
+function sessao(){try{var s=sessionStorage.getItem('qsfSessao');if(!s){s=rid();sessionStorage.setItem('qsfSessao',s)}return s}catch(e){return null}}
+function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
+function faixa(n){n=+n||0;return n<=1?String(n):n<=3?'2-3':n<=6?'4-6':n<=10?'7-10':n<=20?'11-20':n<=50?'21-50':'51+'}
+
+/* ---------- aparelho ---------- */
+function aparelho(completo){var u=navigator.userAgent||'',t=/SmartTV|SMART-TV|Tizen|Web0S|webOS|AFT|BRAVIA|HbbTV|NetCast|CrKey|Roku/i.test(u)?'tv':/iPad|Tablet/i.test(u)||(/Android/.test(u)&&!/Mobile/.test(u))||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'tablet':/Mobi|iPhone|Android/.test(u)?'celular':'computador';
+  if(!completo)return{tipo:t};
+  var so=/Android/.test(u)?'Android':/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'iOS':/Windows/.test(u)?'Windows':/CrOS/.test(u)?'ChromeOS':/Tizen/.test(u)?'Tizen':/Web0S|webOS/.test(u)?'webOS':/Mac OS X/.test(u)?'macOS':/Linux/.test(u)?'Linux':'outro';
+  var nav=/SamsungBrowser/.test(u)?'Samsung Internet':/Edg\//.test(u)?'Edge':/OPR\//.test(u)?'Opera':/Firefox\//.test(u)?'Firefox':/Chrome\//.test(u)?'Chrome':/Safari\//.test(u)?'Safari':'outro';
+  var c=navigator.connection||{};
+  return{tipo:t,sistema:so,navegador:nav,idioma:navigator.language||'',fuso:(Intl.DateTimeFormat().resolvedOptions()||{}).timeZone||'',tela:screen.width+'x'+screen.height,
+    instalado:!!(matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone),conexao:c.effectiveType||''}}
+function quando(completo){var d=new Date(),h=d.getHours(),dia=['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d.getDay()];
+  var p=h<6?'madrugada':h<12?'manhã':h<18?'tarde':'noite';return completo?{hora:h,dia:dia,periodo:p}:{dia:dia,periodo:p}}
+
+/* ---------- o que cada escolha manda ---------- */
+var PARCIAL={abertura:[],inicio:['modo','tipoJogo','porVez','temas','niveis','tempo','trilha','iguais','filtroFamilia'],fim:['venceu','empate','acertosNivel'],exportar:['formato'],atalho:[],busca:['fonte'],sala:['comoLigou']};
+var FAIXA={participantes:1,perguntas:1,celulares:1,duracaoMin:1,usadas:1};
+function reduz(tipo,d){var n=nivel();if(n==='total')return d;if(n!=='parcial')return null;var ks=PARCIAL[tipo];if(!ks)return null;var o={},k;
+  for(k in d){if(ks.indexOf(k)>=0)o[k]=d[k];else if(FAIXA[k])o[k]=faixa(d[k])}return o}
+function evento(tipo,d){var n=nivel();if(!n)return;d=d||{};
+  if(n==='recusa'){if(tipo==='abertura'||tipo==='inicio')fila({tipo:tipo==='inicio'?'partida':'abertura',consentimento:'recusa',dados:{}});return}
+  var r=reduz(tipo,d);if(!r)return;var tot=n==='total',q=quando(tot);for(var k in q)r[k]=q[k];r.aparelho=aparelho(tot);
+  if(!tot&&est.uf)r.uf=est.uf;
+  if(tot&&est.perfil){if(est.perfil.uf)r.uf=est.perfil.uf;if(est.perfil.cidade)r.cidade=est.perfil.cidade}
+  fila({tipo:tipo,consentimento:n,visitante:tot?est.id:null,sessao:sessao(),dados:r});pixel(tipo,d)}
+function fila(e){if(!CONFIG.supabaseUrl||!CONFIG.supabaseChave||preview)return;
+  /* todas as linhas com as mesmas colunas, para o envio em lote */
+  e={tipo:e.tipo,consentimento:e.consentimento,visitante:e.visitante||null,sessao:e.sessao||null,versao:VERSAO,dados:e.dados||{}};var f=lerFila();f.push(e);if(f.length>MAXF)f=f.slice(-MAXF);poeFila(f);envia()}
+function lerFila(){try{return JSON.parse(localStorage.getItem(KF))||[]}catch(e){return[]}}
+function poeFila(f){try{localStorage.setItem(KF,JSON.stringify(f))}catch(e){}}
+var enviando=false,espera=0;
+/* a chave antiga (anon, um JWT) vai também como Bearer; a publishable vai só em apikey */
+function cabecalho(){var h={'Content-Type':'application/json',apikey:CONFIG.supabaseChave,Prefer:'return=minimal'};if(/^eyJ/.test(CONFIG.supabaseChave))h.Authorization='Bearer '+CONFIG.supabaseChave;return h}
+function envia(fim){if(enviando||!navigator.onLine&&navigator.onLine!==undefined)return;var f=lerFila();if(!f.length)return;var lote=f.slice(0,50);enviando=true;
+  try{fetch(CONFIG.supabaseUrl.replace(/\/$/,'')+'/rest/v1/quiz_eventos',{method:'POST',keepalive:!!fim,headers:cabecalho(),body:JSON.stringify(lote)})
+    .then(function(r){enviando=false;if(r.ok||r.status===400||r.status===403){poeFila(lerFila().slice(lote.length));if(lerFila().length)setTimeout(envia,500)}else tenta()},function(){enviando=false;tenta()})}catch(e){enviando=false}}
+function tenta(){clearTimeout(espera);espera=setTimeout(envia,30000)}
+addEventListener('online',function(){envia()});
+addEventListener('pagehide',function(){envia(true)});
+
+/* ---------- Pixel 04 da Meta, só com a escolha total ---------- */
+function carregaPixel(){if(fbOn||preview||!CONFIG.pixelMeta||nivel()!=='total')return;fbOn=true;
+  /* código-base oficial do Meta Pixel */
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('consent','grant');fbq('init',CONFIG.pixelMeta);pixelOk=true;fbq('track','PageView')}
+function pixel(tipo,d){if(!pixelOk||nivel()!=='total'||!self.fbq)return;try{
+  if(tipo==='abertura')fbq('track','ViewContent',{content_name:'Quiz Saber Família',content_category:'jogo'});
+  if(tipo==='inicio')fbq('trackCustom','IniciouJogo',{modo:d.modo,participantes:d.participantes,perguntas:d.perguntas,temas:(d.temas||[]).slice(0,10).join(', ')});
+  if(tipo==='fim')fbq('trackCustom','TerminouJogo',{duracao_min:d.duracaoMin,perguntas:d.usadas,celulares:d.celulares});
+  if(tipo==='perfil'){fbq('trackCustom','PreencheuPerfil',{onde:(d.onde||[]).join(', '),interesses:(d.quer||[]).join(', ')});if(d.email)fbq('track','Lead',{content_name:'Novidades Quiz Saber Família'})}
+  if(tipo==='exportar')fbq('trackCustom','ExportouPerguntas',{formato:d.formato});
+  if(tipo==='atalho')fbq('trackCustom','CriouAtalho',{});
+  if(tipo==='sala')fbq('trackCustom','LigouTV',{});
+}catch(e){}}
+function paraPixel(){if(self.fbq&&pixelOk)try{fbq('consent','revoke')}catch(e){}pixelOk=false;
+  ['_fbp','_fbc'].forEach(function(c){document.cookie=c+'=; Max-Age=0; path=/';document.cookie=c+'=; Max-Age=0; path=/; domain='+location.hostname.replace(/^www\./,'').replace(/^[^.]+\.(?=.+\..+)/,'.')})}
+
+/* ---------- caixa de escolha ---------- */
+var CSS='#privD{z-index:60;overflow-y:auto}#privD .box{width:min(620px,100%);max-height:none;text-align:left;gap:16px;font-size:16px;margin:auto}'+
+'#privD h2{font:800 clamp(24px,4vw,30px)/1.15 var(--tit,system-ui);text-align:center;margin:0}#privD p{margin:0;line-height:1.5}#privD .esc{display:grid;gap:10px}'+
+'#privD .esc button{display:grid;gap:4px;text-align:left;padding:14px 16px;min-height:0;line-height:1.35;background:var(--dim);border:1px solid var(--line2)}#privD .esc button b{font-size:18px;color:var(--gold)}#privD .esc button span{color:var(--muted);font-weight:500;font-size:15px}'+
+'#privD .esc button:focus-visible,#privD .esc button:hover{border-color:var(--gold);background:var(--card2)}#privD .peq{font-size:14px;color:var(--muted)}#privD a{color:var(--gold)}'+
+'#privD fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0;display:grid;gap:4px}#privD legend{font-weight:700;padding:0 6px}#privD fieldset label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}'+
+'#privD .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}#privD .cod{font:800 22px/1 monospace;letter-spacing:2px;color:var(--gold)}#privD .bar{justify-content:flex-end}#privD .st{min-height:1.4em;color:var(--gold)}';
+function cria(){if(box)return;var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
+  box=document.createElement('div');box.className='tela dlg';box.id='privD';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby','privT');
+  box.innerHTML='<div class="box"></div>';document.body.appendChild(box);box.addEventListener('click',clique)}
+function politica(){return preview?'https://quiz.empresaoriginal.com.br/privacidade.html':'privacidade.html'}
+function rodape(){return'<p class="peq">Dúvidas e suporte: <a href="mailto:'+SUPORTE+'">'+SUPORTE+'</a>. Sugestões e propostas: <a href="mailto:'+CONTATO+'">'+CONTATO+'</a>. <a href="'+politica()+'" target="_blank" rel="noopener">Política de privacidade</a>.</p>'}
+function mostra(h,foco){cria();box.firstChild.innerHTML=h;box.classList.add('on');setTimeout(function(){var b=box.querySelector(foco||'button');if(b)b.focus()},30)}
+function fecha(){if(!box)return;box.classList.remove('on');var f=aoFechar;aoFechar=null;if(f)f()}
+function aviso(){return preview?'<p class="aviso">Nesta prévia dentro do Claude nada é enviado. A escolha vale de verdade na versão publicada do app.</p>':''}
+function passo1(){mostra('<h2 id="privT">Antes de jogar: seus dados</h2>'+
+  '<p>O Quiz Saber Família está em fase de testes. Com a sua ajuda, a Original Soluções entende quem joga e como joga, para criar jogos e materiais melhores. Você escolhe o que compartilhar e pode mudar quando quiser.</p>'+aviso()+
+  '<div class="esc">'+
+  '<button data-p="total"><b>Aceitar tudo</b><span>Para quem tem 18 anos ou mais. Cidade e estado, um perfil rápido do grupo (opcional), como vocês jogam, o tipo de aparelho e anúncios da Original Soluções para quem já jogou, pelo Pixel da Meta.</span></button>'+
+  '<button data-p="parcial"><b>Só o básico</b><span>Só o estado e números gerais e aproximados das partidas, sem nada exato, sem código do aparelho e sem anúncios.</span></button>'+
+  '<button data-p="recusa"><b>Não compartilhar</b><span>O app só conta que uma partida aconteceu, sem nenhum dado seu ou do grupo.</span></button>'+
+  '</div><p class="peq">Crianças e adolescentes jogam à vontade: o app não pergunta nada a eles, e quem responde pelo celular não é rastreado. Nomes dos jogadores, perguntas criadas e respostas digitadas nunca são coletados.</p>'+rodape())}
+function opts(nome,l,sel,multi){return l.map(function(x){var on=multi?(sel||[]).indexOf(x)>=0:sel===x;return'<label><input type="'+(multi?'checkbox':'radio')+'" name="'+nome+'" value="'+esc(x)+'"'+(on?' checked':'')+'>'+esc(x)+'</label>'}).join('')}
+function ufSel(id,v){return'<select id="'+id+'"><option value="">Escolha</option>'+UFS.map(function(u){return'<option'+(u===v?' selected':'')+'>'+u+'</option>'}).join('')+'</select>'}
+function passoTotal(){var p=est.perfil||{};mostra('<h2 id="privT">Conte um pouco sobre vocês</h2><p>Tudo aqui é opcional. Responda só o que quiser, ou toque em Pular.</p>'+aviso()+
+  '<fieldset><legend>Sua idade</legend>'+opts('idade',IDADES,p.idade)+'</fieldset>'+
+  '<div class="duas"><label class="f">Estado'+ufSel('pUF',p.uf)+'</label><label class="f">Cidade<input id="pCid" maxlength="60" autocomplete="address-level2" value="'+esc(p.cidade)+'"></label></div>'+
+  '<div class="bar" style="justify-content:flex-start"><button data-a="gps">Usar a localização do aparelho</button></div><p class="peq st" id="pGps">'+(p.geo?'Localização aproximada guardada (cerca de 1 km).':'O celular vai pedir permissão. Guardamos só uma posição aproximada, de cerca de 1 km.')+'</p>'+
+  '<fieldset><legend>Onde vocês costumam jogar</legend>'+opts('onde',ONDE,p.onde,1)+'</fieldset>'+
+  '<fieldset><legend>Quantas pessoas costumam jogar</legend>'+opts('quantos',QUANTOS,p.quantos)+'</fieldset>'+
+  '<fieldset><legend>Quem está no grupo</legend>'+opts('faixas',FAIXAS,p.faixas,1)+'</fieldset>'+
+  '<fieldset><legend>Temas de que vocês mais gostam</legend>'+opts('gostos',GOSTOS,p.gostos,1)+'</fieldset>'+
+  '<fieldset><legend>O que vocês gostariam de ver depois</legend>'+opts('quer',QUER,p.quer,1)+'</fieldset>'+
+  '<fieldset><legend>Como conheceu o Quiz</legend>'+opts('conheceu',CONHECEU,p.conheceu)+'</fieldset>'+
+  '<label class="f">Seu e-mail, para receber novidades (opcional)<input id="pMail" type="email" maxlength="120" autocomplete="email" value="'+esc(p.email)+'"></label>'+
+  '<label class="c"><input type="checkbox" id="pNov"'+(p.email?' checked':'')+'>Quero receber novidades e ofertas da Original Soluções por e-mail</label>'+
+  '<p class="st" id="pSt" role="status"></p><div class="bar"><button data-a="pular">Pular</button><button class="main" data-a="salvaP">Salvar e jogar</button></div>'+rodape(),'[data-a="salvaP"]')}
+function passoParcial(){mostra('<h2 id="privT">Só o básico</h2><p>Se quiser, diga o seu estado. É a única informação de lugar que guardamos nesta escolha.</p>'+aviso()+
+  '<label class="f" style="max-width:240px">Estado (opcional)'+ufSel('pUF2',est.uf)+'</label><div class="bar"><button data-a="pular">Pular</button><button class="main" data-a="salvaU">Salvar e jogar</button></div>'+rodape(),'[data-a="salvaU"]')}
+var NOMES={total:'Aceitar tudo',parcial:'Só o básico',recusa:'Não compartilhar'};
+function ajustes(){var n=nivel();mostra('<h2 id="privT">Privacidade e dados</h2>'+aviso()+
+  '<p>Sua escolha agora: <b>'+(NOMES[n]||'nenhuma')+'</b>'+(est&&est.em?', desde '+new Date(est.em).toLocaleDateString('pt-BR'):'')+'.</p>'+
+  (n==='total'?'<p>Código deste aparelho, para pedir cópia ou exclusão dos seus dados: <span class="cod">'+esc(est.id)+'</span></p>':'<p>Nesta escolha os dados não ficam ligados a este aparelho, por isso não há o que apagar por código.</p>')+
+  '<div class="bar" style="justify-content:flex-start">'+(n==='total'?'<button data-a="perfil">Editar o perfil</button>':'')+'<button data-a="muda">Mudar minha escolha</button>'+(n==='total'?'<button data-a="apaga">Pedir para apagar meus dados</button>':'')+'</div>'+
+  rodape()+'<div class="bar"><button class="main" data-a="fecha">Fechar</button></div>','[data-a="fecha"]')}
+function escolhe(n){var antes=nivel();est={versao:VERSAO,nivel:n,em:new Date().toISOString(),id:n==='total'?(est&&est.id||rid()):null,perfil:n==='total'&&est?est.perfil:null,uf:n==='parcial'&&est?est.uf:null};grava();
+  if(n!=='total'){paraPixel();if(antes==='total')try{localStorage.removeItem(KF)}catch(e){}}
+  fila({tipo:'consentimento',consentimento:n,visitante:est.id,sessao:n==='recusa'?null:sessao(),dados:n==='recusa'?{}:{antes:antes||'nenhuma'}});
+  if(n==='total'){carregaPixel();if(!abrir0){abrir0=true;evento('abertura',{})}passoTotal()}else if(n==='parcial'){if(!abrir0){abrir0=true;evento('abertura',{})}passoParcial()}else{if(!abrir0){abrir0=true;evento('abertura',{})}fecha()}}
+function marcados(nome){return Array.prototype.map.call(box.querySelectorAll('input[name="'+nome+'"]:checked'),function(i){return i.value})}
+function salvaPerfil(){var q=function(s){return box.querySelector(s)},idade=marcados('idade')[0]||'',mail=q('#pMail').value.trim(),nov=q('#pNov').checked;
+  if(mail&&nov&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){q('#pSt').textContent='Confira o e-mail.';return q('#pMail').focus()}
+  if(idade==='Menos de 18'){est.perfil=null;escolhe('parcial');box.querySelector('p').textContent='Como você tem menos de 18 anos, guardamos só o básico. Se quiser, diga o seu estado.';return}
+  var p={idade:idade,uf:q('#pUF').value,cidade:q('#pCid').value.trim().slice(0,60),geo:(est.perfil||{}).geo||null,onde:marcados('onde'),quantos:marcados('quantos')[0]||'',faixas:marcados('faixas'),gostos:marcados('gostos'),quer:marcados('quer'),conheceu:marcados('conheceu')[0]||'',email:nov?mail:''};
+  est.perfil=p;grava();evento('perfil',p);fecha()}
+function gps(){var s=box.querySelector('#pGps');if(!navigator.geolocation){s.textContent='Este aparelho não informa a localização.';return}s.textContent='Aguardando a permissão…';
+  navigator.geolocation.getCurrentPosition(function(r){var g={lat:Math.round(r.coords.latitude*100)/100,lon:Math.round(r.coords.longitude*100)/100};est.perfil=est.perfil||{};est.perfil.geo=g;grava();s.textContent='Localização aproximada guardada (cerca de 1 km).'},
+    function(){s.textContent='Sem permissão. Tudo bem: escreva a cidade, se quiser.'},{enableHighAccuracy:false,timeout:15000,maximumAge:3600000})}
+function clique(e){var b=e.target.closest('button');if(!b)return;var p=b.getAttribute('data-p'),a=b.getAttribute('data-a');if(p)return escolhe(p);
+  if(a==='pular'||a==='fecha')fecha();if(a==='salvaP')salvaPerfil();if(a==='gps')gps();if(a==='perfil')passoTotal();if(a==='muda')passo1();
+  if(a==='salvaU'){est.uf=box.querySelector('#pUF2').value||null;grava();if(est.uf)evento('local',{});fecha()}
+  if(a==='apaga'){location.href='mailto:'+SUPORTE+'?subject='+encodeURIComponent('Apagar meus dados do Quiz Saber Família')+'&body='+encodeURIComponent('Olá! Peço que apaguem os dados ligados ao código '+est.id+'.\n')}}
+PARCIAL.local=[];
+
+/* ---------- início ---------- */
+function iniciar(o){o=o||{};preview=!!o.preview;est=ler();aoFechar=o.aoFechar||null;
+  if(!nivel()){passo1();return false}
+  if(nivel()==='total')carregaPixel();abrir0=true;evento('abertura',{});envia();return true}
+return{iniciar:iniciar,evento:evento,ajustes:function(){est=est||ler();nivel()?ajustes():passo1()},passo1:passo1,nivel:nivel,aberta:function(){return!!box&&box.classList.contains('on')},caixa:function(){return box},fecha:fecha,
+  config:CONFIG,SUPORTE:SUPORTE,CONTATO:CONTATO,_faixa:faixa,_reduz:reduz};
 })();
 </script>
 <script>
@@ -2122,7 +2291,13 @@ function comecar(){const c=C();
   if(c.tipo==='p'&&nJogs()){const us=new Set(Object.values(S.jogs).map(x=>x.g)),fica=c.times.map((t,i)=>us.has(i)||!VAGO.test(t)?i:-1).filter(i=>i>=0);for(const x of Object.values(S.jogs))x.g=fica.indexOf(x.g);c.niv=fica.map(nivDe);c.times=fica.map(i=>c.times[i])}
   c.times=c.times.map((t,i)=>t.trim()||'Participante '+(i+1));
   S.jogo={qs:c.turno?emOrdem(porVez(c.times.map((_,i)=>i),cada())):montar(),turno:!!c.turno,usados:[],p:c.times.map(()=>0),ac:{},hist:[],pt:[...ptsDe()],aberta:0,venceu:false,resp:{},feito:{},buz:{}};
-  if(!S.jogo.qs.length){S.jogo=null;return}salvar();sobre();tela('jogo')}
+  if(!S.jogo.qs.length){S.jogo=null;return}S.jogo.ini=Date.now();salvar();sobre();tela('jogo');registraInicio()}
+/* ---------- dados de uso: o que vai depende da escolha em Privacidade e dados (dados.js) ---------- */
+const MODO_NOME={tv:'TV com QR Code',esp:'Espelhar ou projetar',passa:'Passar o celular'};
+function registraInicio(){try{const c=C(),j=S.jogo,nv=[0,0,0,0,0];for(const x of j.qs)nv[x.n]++;
+  Dados.evento('inicio',{modo:MODO_NOME[c.modo]||c.modo,tipoJogo:c.tipo==='p'?'pessoas':'grupos',participantes:c.times.length,porVez:!!c.turno,perguntas:j.qs.length,niveis:{facil:nv[1],intermediaria:nv[2],dificil:nv[3],muitoDificil:nv[4]},temas:[...new Set(j.qs.map(x=>x.t))].slice(0,40),tempo:c.tempo,trilha:c.tri,iguais:!!c.iguais,filtroFamilia:!!c.fam,celulares:nJogs(),meta:c.meta,premio:!!c.premio.trim(),minhas:S.minhas.length,baixadas:S.on.length})}catch(e){}}
+function registraFim(top,c){try{const j=S.jogo;if(j.registrou)return;j.registrou=true;const nv={},tm={};for(const n of j.usados){const x=j.qs[n-1];if(!x)continue;const ok=(j.ac[n]||[]).length>0||(j.feito[n]||[]).length>0?1:0,k=NIV[x.n];(nv[k]??=[0,0])[0]++;nv[k][1]+=ok;(tm[x.t]??=[0,0])[0]++;tm[x.t][1]+=ok}
+  Dados.evento('fim',{duracaoMin:j.ini?Math.round((Date.now()-j.ini)/60000):null,usadas:j.usados.length,venceu:top[0].p>=c.meta,empate:top.length>1,celulares:nJogs(),acertosNivel:nv,acertosTema:tm,participantes:c.times.length})}catch(e){}}
 
 /* ---------- criar, importar e listar perguntas ---------- */
 let edita=null,editaDe=null,mostra=40;
@@ -2162,7 +2337,7 @@ async function baixar(nome,blob){
   if(self.claude?.use){const d=await self.claude.use('downloads');if(!d)throw Error('sem');await d.save({filename:nome,data:blob});return}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
 const arqNome=()=>norm(C().nome||'quiz').replace(/ /g,'-').slice(0,40)||'quiz';
-async function exportar(tipo){const q=$('xQ').value,b=tipo==='pdf'?$('xP'):$('xE'),fora=new Set(S.tiradas),l=q==='p'?S.minhas:q==='t'?todas().filter(x=>!fora.has(norm(x.q))):validas(),st=t=>$('xS').textContent=t;
+async function exportar(tipo){Dados.evento('exportar',{formato:tipo});const q=$('xQ').value,b=tipo==='pdf'?$('xP'):$('xE'),fora=new Set(S.tiradas),l=q==='p'?S.minhas:q==='t'?todas().filter(x=>!fora.has(norm(x.q))):validas(),st=t=>$('xS').textContent=t;
   if(!l.length)return st(q==='p'?'Você ainda não criou perguntas.':'Nenhuma pergunta para exportar.');b.disabled=true;st('Preparando o arquivo...');await new Promise(r=>setTimeout(r,30));
   try{if(tipo==='pdf'){const p=await Exportar.pdf(l,{nome:C().nome,resp:$('xR').value,colunas:+$('xC').value});await baixar(`quiz-saber-familia-${arqNome()}.pdf`,p.blob);st(`PDF pronto: ${l.length} perguntas em ${p.paginas} páginas.`)}
     else{await baixar(`quiz-saber-familia-${arqNome()}.xlsx`,Exportar.excel(l));st(`Excel pronto: ${l.length} perguntas.`)}}
@@ -2218,7 +2393,7 @@ async function opentdb(){const c=C(),cats=c.cats.length?c.cats:[9],ped=[[1,'easy
   R.nota=ing?` ${ing} ${ing===1?'ficou':'ficaram'} em inglês, porque a tradução gratuita chegou ao limite ou falhou.`:'';return R}
 async function link(){let u=C().link.trim();if(!/^https:\/\//.test(u))throw Error('link');const m=u.match(/docs\.google\.com\/spreadsheets\/d\/(?!e\/)([\w-]+)/);if(m&&location.protocol==='file:')throw Error('local');if(m){const g=u.match(/[#&?]gid=(\d+)/);u=`https://docs.google.com/spreadsheets/d/${m[1]}/gviz/tq?tqx=out:csv${g?'&gid='+g[1]:''}`}
   st('Lendo o link...');const t=await(await pega(u)).text();if(/^\s*</.test(t))throw Error('html');return interpretar(t,'o')}
-$('buscar').onclick=async()=>{const f=C().fonte;$('buscar').disabled=true;
+$('buscar').onclick=async()=>{const f=C().fonte;Dados.evento('busca',{fonte:f});$('buscar').disabled=true;
   try{const l=await({c:comunidade,o:opentdb,l:link})[f](),ok=l.filter(x=>serve(x,true)),n=juntar(ok,'on'),b=l.length-ok.length;
     st((n?qtd(n,'nova')+' para o jogo.':l.length?'Nenhuma novidade: as perguntas recebidas já estavam no app ou ficaram fora do filtro.':'Não encontrei perguntas nessa fonte.')+(b?` ${b} ${b===1?'ficou':'ficaram'} de fora pelo filtro de contexto.`:'')+(l.nota||''))}
   catch(e){st(e.message==='local'?'O navegador não lê planilha Google quando o app é aberto como arquivo. Baixe a planilha em CSV e use Abrir arquivo, em Temas e perguntas.':e.message==='link'?'Cole um link que comece com https://':e.message==='html'?'Esse link não abre para qualquer pessoa. Mude o compartilhamento da planilha e tente de novo.':'Não consegui buscar agora. Confira a internet e tente de novo.')}
@@ -2306,7 +2481,7 @@ function ranking(){clearTimeout(rVenc);rVenc=0;const j=S.jogo,c=C(),r=c.times.ma
   $('vP').hidden=!(fim&&c.premio.trim());$('vP').textContent='Prêmio: '+c.premio.trim();
   const p=r.slice(0,3),o=p.length===3?[1,0,2]:[0,1];$('vD').innerHTML=top[0].p?o.filter(i=>p[i]).map(i=>`<div class="p${Math.min(3,p[i].l)}"><b>${p[i].l}º</b><span>${esc(p[i].n)}</span><span>${p[i].p} ${p[i].p===1?'ponto':'pontos'}</span></div>`).join(''):'';
   $('vR').innerHTML=(top[0].p?r.slice(3):[]).map(x=>`<li><b>${x.l}º</b><span>${esc(x.n)}</span>${x.p} ${x.p===1?'ponto':'pontos'}</li>`).join('');
-  if(fim)j.mostrou=true;
+  if(fim){j.mostrou=true;registraFim(top,c)}
   $('vVolta').textContent=!livres().length?'Ver painel':'Continuar jogando';festa=fim;rk={fim,ti:$('vT').textContent,top:v.textContent,pr:fim?c.premio.trim():'',l:r.map(x=>[x.l,x.n,x.p])};sobre('venc');
   if(fim&&!tvOn()){som.fanfarra();if(c.voz)try{speechSynthesis.cancel();const f=new SpeechSynthesisUtterance(`${top.length>1?'Empate! Em primeiro lugar':'Em primeiro lugar'}, com ${top[0].p} pontos: ${junta(top.map(x=>x.n))}! ${r.filter(x=>x.l>1).map(x=>`Em ${x.l}º lugar, ${x.n}.`).join(' ')}`);f.lang='pt-BR';setTimeout(()=>speechSynthesis.speak(f),1500)}catch(e){}}}
 $('vVolta').onclick=()=>{festa=false;calar();sobre();S.jogo.aberta=0;salvar();desenhar()};
@@ -2344,7 +2519,7 @@ const tvOn=()=>!!sala&&agora()-tvVista<25000;
 const vistoEm={},ativos=()=>Object.keys(S.jogs).filter(id=>agora()-(vistoEm[id]||0)<25000);
 function abreSala(){sala?.sair();sala=null;salaOn=false;tvVista=0;if(!S.sala||noClaude)return salaUI();
   sala=Sala.entrar({codigo:S.sala.cod,ouvir:['p','t'],receber:chegou,mudou:v=>{salaOn=v;salaUI();if(v)publica()}});Sala.acordado();salaUI()}
-function novaSala(cod,tv){S.sala={cod:cod||Sala.codigo(),desde:agora()};S.jogs={};if(tv)C().modo='tv';abreSala();salvar();desenharCfg()}
+function novaSala(cod,tv){S.sala={cod:cod||Sala.codigo(),desde:agora()};Dados.evento('sala',{comoLigou:tv?'código da TV':'QR Code'});S.jogs={};if(tv)C().modo='tv';abreSala();salvar();desenharCfg()}
 function fechaSala(){sala?.enviar('s',{fim:1,desde:agora()},false);sala?.apagar('s');const x=sala;sala=null;setTimeout(()=>x?.sair(),600);S.sala=null;S.jogs={};salaOn=false;salvar();somUI();emJogo?desenhar():desenharCfg()}
 function publica(){if(!sala)return;clearTimeout(rPub);rPub=setTimeout(()=>sala?.enviar('s',estado(),true),60)}
 function estado(){const c=C(),j=S.jogo,t=T(),fase=$('venc').classList.contains('on')?'venc':$('perg').classList.contains('on')?'perg':emJogo?'painel':'espera',at=new Set(ativos());
@@ -2406,7 +2581,7 @@ function passosAta(){const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)|
   if(and)return l([`Toque nos <b>três pontinhos</b> do navegador, no canto da tela.`,`Escolha <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>.`,`Confirme. O ícone do quiz aparece na sua tela.`]);
   return l([`No Chrome ou no Edge, clique no <b>ícone de instalar</b>, no fim da barra de endereço.`,`Se ele não aparecer, abra o menu do navegador e procure <b>Instalar</b> ou <b>Criar atalho</b>.`,`Em outros navegadores, aperte <b>Ctrl + D</b> para guardar o quiz nos favoritos.`])}
 function abreAta(){$('ataP').innerHTML=passosAta();ataUI();$('ataD').classList.add('on');($('ataI').hidden?$('ataF'):$('ataI')).focus()}
-async function criaAta(){if(!instala)return abreAta();const p=instala;instala=null;try{await p.prompt();const r=await p.userChoice;if(r.outcome==='accepted')poeAta({ok:1})}catch(e){}$('ataD').classList.remove('on');ataUI()}
+async function criaAta(){Dados.evento('atalho',{});if(!instala)return abreAta();const p=instala;instala=null;try{await p.prompt();const r=await p.userChoice;if(r.outcome==='accepted')poeAta({ok:1})}catch(e){}$('ataD').classList.remove('on');ataUI()}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();instala=e;ataUI();if($('ataD').classList.contains('on'))abreAta()});
 addEventListener('appinstalled',()=>{instala=null;poeAta({ok:1});ataUI()});
 for(const i of ['ataS','ataB','vAta','ataI'])$(i).onclick=criaAta;
@@ -2432,7 +2607,7 @@ function modosUI(){const m=C().modo;[...$('modos').querySelectorAll('[name=modo]
 // Botão de transmitir: só aparece onde o navegador consegue abrir uma página na TV
 if(window.PresentationRequest&&/^https:/.test(PAG)&&location.protocol==='https:'&&!noClaude)try{let pr;const faz=()=>pr=new PresentationRequest([PAG+'tv.html#'+(S.sala?.cod||'')]);faz();pr.getAvailability().then(a=>{const u=()=>$('cast').hidden=!a.value;u();a.onchange=u},()=>{});
   $('cast').onclick=()=>{if(!S.sala)novaSala();faz();pr.start().catch(()=>{})}}catch(e){}
-Sala.setas(()=>$('ataD').classList.contains('on')?$('ataD'):$('salaD').classList.contains('on')?$('salaD'):$('dlg').classList.contains('on')?$('dlg'):$('venc').classList.contains('on')?$('venc'):$('perg').classList.contains('on')?$('perg'):emJogo?$('jogo'):$('cfg'),()=>emJogo||Sala.TV||controle);
+Sala.setas(()=>Dados.aberta()?Dados.caixa():$('ataD').classList.contains('on')?$('ataD'):$('salaD').classList.contains('on')?$('salaD'):$('dlg').classList.contains('on')?$('dlg'):$('venc').classList.contains('on')?$('venc'):$('perg').classList.contains('on')?$('perg'):emJogo?$('jogo'):$('cfg'),()=>emJogo||Sala.TV||controle);
 
 /* ---------- animação da cena ---------- */
 const fx=$('fx'),cx=fx.getContext('2d');let P=[],raf=0,festa=false,W=0,H=0,ultimo=0;
@@ -2460,11 +2635,12 @@ function quadro(t){const dt=Math.min(.05,(t-ultimo)/1000||0);ultimo=t;cx.clearRe
 function fxInicia(){cancelAnimationFrame(raf);prepara();ultimo=performance.now();raf=requestAnimationFrame(quadro)}
 function fxPara(){cancelAnimationFrame(raf);raf=0}
 addEventListener('resize',()=>{if($('cena').classList.contains('on'))fxInicia()});
-addEventListener('keydown',e=>{if(e.key!=='Escape'&&e.keyCode!==461&&e.keyCode!==10009)return;if($('ataD').classList.contains('on'))$('ataD').classList.remove('on');else if($('salaD').classList.contains('on'))$('salaD').classList.remove('on');else if($('dlg').classList.contains('on'))$('dN').click();else if($('venc').classList.contains('on'))$('vVolta').click();else if($('perg').classList.contains('on'))$('back').click()});
+addEventListener('keydown',e=>{if(e.key!=='Escape'&&e.keyCode!==461&&e.keyCode!==10009)return;if(Dados.aberta()){if(Dados.nivel())Dados.fecha();return}if($('ataD').classList.contains('on'))$('ataD').classList.remove('on');else if($('salaD').classList.contains('on'))$('salaD').classList.remove('on');else if($('dlg').classList.contains('on'))$('dN').click();else if($('venc').classList.contains('on'))$('vVolta').click();else if($('perg').classList.contains('on'))$('back').click()});
 const ro=new ResizeObserver(caber);ro.observe(grid);
 
 /* ---------- início ---------- */
-function iniciar(d){if(d&&d.cfg)carregar(d);else ler();cores();arruma();const j=S.jogo,tv=/^#tv=([A-Za-z]{4})$/.exec(location.hash);if(tv){C().modo='tv';S.sala={cod:Sala.limpa(tv[1]),desde:Date.now()};S.jogs={};history.replaceState(null,'',location.pathname+location.search);setTimeout(salvar)}if(/^#controle$/.test(location.hash))controle=true;abreSala();tela(j&&!tv?'jogo':'cfg');if(j?.aberta&&!tv)abrir(j.aberta)}
+function iniciar(d){if(d&&d.cfg)carregar(d);else ler();cores();arruma();const j=S.jogo,tv=/^#tv=([A-Za-z]{4})$/.exec(location.hash);if(tv){C().modo='tv';S.sala={cod:Sala.limpa(tv[1]),desde:Date.now()};S.jogs={};history.replaceState(null,'',location.pathname+location.search);setTimeout(salvar)}if(/^#controle$/.test(location.hash))controle=true;abreSala();tela(j&&!tv?'jogo':'cfg');if(j?.aberta&&!tv)abrir(j.aberta);Dados.iniciar({preview:noClaude})}
+$('privB').onclick=()=>Dados.ajustes();if(noClaude)document.querySelector('#contatos .pol').href=PAG+'privacidade.html';
 addEventListener('hashchange',()=>{if(/^#tv=/.test(location.hash))location.reload()});
 const h=self.claude?.hot;h?.snapshot?.(()=>S);h?.ready?h.ready(iniciar):iniciar(h?.data);
 // Fora do Claude: instala como aplicativo e funciona sem internet
