@@ -16,10 +16,9 @@ var VERSAO='v1-2026-12';                 // mude quando a política mudar, para 
 var SUPORTE='suporte@empresaoriginal.com.br',CONTATO='contato@empresaoriginal.com.br';
 var K='qsfPrivacidade',KF='qsfFila',MAXF=200;
 var UFS=['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
-var IDADES=['Menos de 18','18 a 24','25 a 34','35 a 44','45 a 54','55 a 64','65 ou mais'];
 var ONDE=['Em casa, com a família','Igreja ou célula','Escola ou aula','Empresa ou equipe','Com amigos','Em casal'];
 var QUANTOS=['2','3 a 5','6 a 10','11 a 20','21 ou mais'];
-var FAIXAS=['Crianças até 8 anos','Crianças de 9 a 12','Adolescentes de 13 a 17','Adultos','Idosos'];
+var FAIXAS=['Crianças até 8 anos','Crianças de 9 a 12','Adolescentes de 13 a 17','Jovens de 18 a 24','Adultos de 25 a 44','Adultos de 45 a 64','65 anos ou mais'];
 var GOSTOS=['Bíblia','Fé cristã','Matérias da escola','Estados do Brasil','Cultura geral','Filmes e séries','Perguntas para crianças','Adedonha'];
 var QUER=['Novos temas de perguntas','Versão para igreja ou célula','Versão para escola','Jogo com a marca da minha empresa','Livros e materiais bíblicos','Cursos','Eventos e encontros','Material impresso'];
 var CONHECEU=['Instagram','WhatsApp','Indicação de alguém','Na igreja','YouTube','Google','Outro'];
@@ -88,11 +87,11 @@ function paraPixel(){if(self.fbq&&pixelOk)try{fbq('consent','revoke')}catch(e){}
   ['_fbp','_fbc'].forEach(function(c){document.cookie=c+'=; Max-Age=0; path=/';document.cookie=c+'=; Max-Age=0; path=/; domain='+location.hostname.replace(/^www\./,'').replace(/^[^.]+\.(?=.+\..+)/,'.')})}
 
 /* ---------- caixa de escolha ---------- */
-var CSS='#privD{z-index:60;overflow-y:auto}#privD .box{width:min(620px,100%);max-height:none;text-align:left;gap:16px;font-size:16px;margin:auto}'+
+var CSS='#privD{z-index:60;overflow-y:auto;justify-content:flex-start}#privD .box{width:min(620px,100%);max-height:none;text-align:left;gap:16px;font-size:16px;margin:auto}'+
 '#privD h2{font:800 clamp(24px,4vw,30px)/1.15 var(--tit,system-ui);text-align:center;margin:0}#privD p{margin:0;line-height:1.5}#privD .esc{display:grid;gap:10px}'+
 '#privD .esc button{display:grid;gap:4px;text-align:left;padding:14px 16px;min-height:0;line-height:1.35;background:var(--dim);border:1px solid var(--line2)}#privD .esc button b{font-size:18px;color:var(--gold)}#privD .esc button span{color:var(--muted);font-weight:500;font-size:15px}'+
 '#privD .esc button:focus-visible,#privD .esc button:hover{border-color:var(--gold);background:var(--card2)}#privD .peq{font-size:14px;color:var(--muted)}#privD a{color:var(--gold)}'+
-'#privD fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0;display:grid;gap:4px}#privD legend{font-weight:700;padding:0 6px}#privD fieldset label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}'+
+'#privD fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0;display:grid;gap:4px}#privD legend{float:left;width:100%;font-weight:700;line-height:1.3;padding:2px 0 6px;margin:0}#privD fieldset label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}'+
 '#privD .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}#privD .cod{font:800 22px/1 monospace;letter-spacing:2px;color:var(--gold)}#privD .bar{justify-content:flex-end}#privD .st{min-height:1.4em;color:var(--gold)}';
 function cria(){if(box)return;var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   box=document.createElement('div');box.className='tela dlg';box.id='privD';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby','privT');
@@ -112,12 +111,11 @@ function passo1(){mostra('<h2 id="privT">Antes de jogar: seus dados</h2>'+
 function opts(nome,l,sel,multi){return l.map(function(x){var on=multi?(sel||[]).indexOf(x)>=0:sel===x;return'<label><input type="'+(multi?'checkbox':'radio')+'" name="'+nome+'" value="'+esc(x)+'"'+(on?' checked':'')+'>'+esc(x)+'</label>'}).join('')}
 function ufSel(id,v){return'<select id="'+id+'"><option value="">Escolha</option>'+UFS.map(function(u){return'<option'+(u===v?' selected':'')+'>'+u+'</option>'}).join('')+'</select>'}
 function passoTotal(){var p=est.perfil||{};mostra('<h2 id="privT">Conte um pouco sobre vocês</h2><p>Tudo aqui é opcional. Responda só o que quiser, ou toque em Pular.</p>'+aviso()+
-  '<fieldset><legend>Sua idade</legend>'+opts('idade',IDADES,p.idade)+'</fieldset>'+
+  '<fieldset><legend>Faixa etária dos participantes</legend>'+opts('faixas',FAIXAS,p.faixas,1)+'</fieldset>'+
   '<div class="duas"><label class="f">Estado'+ufSel('pUF',p.uf)+'</label><label class="f">Cidade<input id="pCid" maxlength="60" autocomplete="address-level2" value="'+esc(p.cidade)+'"></label></div>'+
   '<div class="bar" style="justify-content:flex-start"><button data-a="gps">Usar a localização do aparelho</button></div><p class="peq st" id="pGps">'+(p.geo?'Localização aproximada guardada (cerca de 1 km).':'O celular vai pedir permissão. Guardamos só uma posição aproximada, de cerca de 1 km.')+'</p>'+
   '<fieldset><legend>Onde vocês costumam jogar</legend>'+opts('onde',ONDE,p.onde,1)+'</fieldset>'+
   '<fieldset><legend>Quantas pessoas costumam jogar</legend>'+opts('quantos',QUANTOS,p.quantos)+'</fieldset>'+
-  '<fieldset><legend>Quem está no grupo</legend>'+opts('faixas',FAIXAS,p.faixas,1)+'</fieldset>'+
   '<fieldset><legend>Temas de que vocês mais gostam</legend>'+opts('gostos',GOSTOS,p.gostos,1)+'</fieldset>'+
   '<fieldset><legend>O que vocês gostariam de ver depois</legend>'+opts('quer',QUER,p.quer,1)+'</fieldset>'+
   '<fieldset><legend>Como conheceu o Quiz</legend>'+opts('conheceu',CONHECEU,p.conheceu)+'</fieldset>'+
@@ -137,10 +135,9 @@ function escolhe(n){var antes=nivel();est={versao:VERSAO,nivel:n,em:new Date().t
   fila({tipo:'consentimento',consentimento:n,visitante:est.id,sessao:n==='recusa'?null:sessao(),dados:n==='recusa'?{}:{antes:antes||'nenhuma'}});
   if(n==='total'){carregaPixel();if(!abrir0){abrir0=true;evento('abertura',{})}passoTotal()}else if(n==='parcial'){if(!abrir0){abrir0=true;evento('abertura',{})}passoParcial()}else{if(!abrir0){abrir0=true;evento('abertura',{})}fecha()}}
 function marcados(nome){return Array.prototype.map.call(box.querySelectorAll('input[name="'+nome+'"]:checked'),function(i){return i.value})}
-function salvaPerfil(){var q=function(s){return box.querySelector(s)},idade=marcados('idade')[0]||'',mail=q('#pMail').value.trim(),nov=q('#pNov').checked;
+function salvaPerfil(){var q=function(s){return box.querySelector(s)},mail=q('#pMail').value.trim(),nov=q('#pNov').checked;
   if(mail&&nov&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){q('#pSt').textContent='Confira o e-mail.';return q('#pMail').focus()}
-  if(idade==='Menos de 18'){est.perfil=null;escolhe('parcial');box.querySelector('p').textContent='Como você tem menos de 18 anos, guardamos só o básico. Se quiser, diga o seu estado.';return}
-  var p={idade:idade,uf:q('#pUF').value,cidade:q('#pCid').value.trim().slice(0,60),geo:(est.perfil||{}).geo||null,onde:marcados('onde'),quantos:marcados('quantos')[0]||'',faixas:marcados('faixas'),gostos:marcados('gostos'),quer:marcados('quer'),conheceu:marcados('conheceu')[0]||'',email:nov?mail:''};
+  var p={uf:q('#pUF').value,cidade:q('#pCid').value.trim().slice(0,60),geo:(est.perfil||{}).geo||null,onde:marcados('onde'),quantos:marcados('quantos')[0]||'',faixas:marcados('faixas'),gostos:marcados('gostos'),quer:marcados('quer'),conheceu:marcados('conheceu')[0]||'',email:nov?mail:''};
   est.perfil=p;grava();evento('perfil',p);fecha()}
 function gps(){var s=box.querySelector('#pGps');if(!navigator.geolocation){s.textContent='Este aparelho não informa a localização.';return}s.textContent='Aguardando a permissão…';
   navigator.geolocation.getCurrentPosition(function(r){var g={lat:Math.round(r.coords.latitude*100)/100,lon:Math.round(r.coords.longitude*100)/100};est.perfil=est.perfil||{};est.perfil.geo=g;grava();s.textContent='Localização aproximada guardada (cerca de 1 km).'},

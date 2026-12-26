@@ -25,7 +25,7 @@ async function rodar(nivel){const w=mundo(),D=w.ctx.Dados;
   const html=D.caixa().firstChild&&D.caixa().innerHTML||'';
   // escolher pelo clique simulado
   D.caixa().onclick({target:{closest:()=>({getAttribute:k=>k==='data-p'?nivel:null})}});
-  D.evento('inicio',INI);D.evento('fim',FIM);D.evento('exportar',{formato:'pdf'});D.evento('perfil',{idade:'35 a 44',email:'a@b.com'});
+  D.evento('inicio',INI);D.evento('fim',FIM);D.evento('exportar',{formato:'pdf'});D.evento('perfil',{faixas:['Adultos de 25 a 44'],email:'a@b.com'});
   await new Promise(r=>setImmediate(r));
   const ev=[].concat(...w.enviados.map(x=>x.body)).concat(JSON.parse(w.store.qsfFila||'[]'));
   return{D,ev,w}}

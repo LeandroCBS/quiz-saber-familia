@@ -80,7 +80,7 @@ function desenha(){const L=linhas,D=x=>x.dados||{},ini=L.filter(x=>x.tipo==='ini
     caixa('Temas escolhidos',conta(ini,x=>D(x).temas),20),taxa('Acertos por nível',nv),taxa('Acertos por tema',tm),
     caixa('Trilha',conta(ini,x=>D(x).trilha)),caixa('Celulares conectados',conta(ini,x=>D(x).celulares!=null?String(D(x).celulares):null)),
     caixa('Tipo de aparelho',conta(ab,x=>(D(x).aparelho||{}).tipo)),caixa('Sistema',conta(ab,x=>(D(x).aparelho||{}).sistema)),caixa('Navegador',conta(ab,x=>(D(x).aparelho||{}).navegador)),caixa('App instalado',conta(ab.filter(x=>(D(x).aparelho||{}).sistema),x=>(D(x).aparelho||{}).instalado?'Sim':'Não')),
-    caixa('Idade de quem configura',conta(P,x=>x.idade)),caixa('Onde jogam',conta(P,x=>x.onde)),caixa('Tamanho do grupo',conta(P,x=>x.quantos)),caixa('Quem está no grupo',conta(P,x=>x.faixas)),
+    caixa('Onde jogam',conta(P,x=>x.onde)),caixa('Tamanho do grupo',conta(P,x=>x.quantos)),caixa('Faixa etária dos participantes',conta(P,x=>x.faixas)),
     caixa('Temas preferidos',conta(P,x=>x.gostos)),caixa('O que querem ver depois',conta(P,x=>x.quer)),caixa('Como conheceram',conta(P,x=>x.conheceu)),
     caixa('Exportações',conta(L.filter(x=>x.tipo==='exportar'),x=>D(x).formato)),caixa('Busca de perguntas na internet',conta(L.filter(x=>x.tipo==='busca'),x=>D(x).fonte)),caixa('Outras ações',conta(L.filter(x=>['atalho','sala'].includes(x.tipo)),x=>x.tipo==='atalho'?'Criou atalho':'Ligou a TV'))
   ].join('');

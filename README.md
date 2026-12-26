@@ -94,7 +94,7 @@ Na fase de testes, o app pergunta ao abrir o que a pessoa quer compartilhar. A e
 
 | Escolha | O que vai para o banco de dados |
 |---|---|
-| **Aceitar tudo** (18 anos ou mais) | Perfil opcional (idade de quem configura, cidade e estado, onde e com quantos jogam, faixas de idade do grupo, temas preferidos, interesses, como conheceu, e-mail só com o aceite de novidades), localização aproximada de cerca de 1 km só com permissão, hábitos de jogo, aparelho, código aleatório do aparelho e o Pixel 04 da Meta |
+| **Aceitar tudo** (18 anos ou mais) | Perfil opcional (faixa etária dos participantes, cidade e estado, onde e com quantos jogam, temas preferidos, interesses, como conheceu, e-mail só com o aceite de novidades), localização aproximada de cerca de 1 km só com permissão, hábitos de jogo, aparelho, código aleatório do aparelho e o Pixel 04 da Meta |
 | **Só o básico** | Estado, tipo de aparelho, dia e período, e números das partidas em faixas. Sem código, sem data exata e sem pixel |
 | **Não compartilhar** | Só a contagem de aberturas e partidas, com a data do dia |
 
