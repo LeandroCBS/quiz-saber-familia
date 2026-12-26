@@ -87,12 +87,20 @@ function paraPixel(){if(self.fbq&&pixelOk)try{fbq('consent','revoke')}catch(e){}
   ['_fbp','_fbc'].forEach(function(c){document.cookie=c+'=; Max-Age=0; path=/';document.cookie=c+'=; Max-Age=0; path=/; domain='+location.hostname.replace(/^www\./,'').replace(/^[^.]+\.(?=.+\..+)/,'.')})}
 
 /* ---------- caixa de escolha ---------- */
-var CSS='#privD{z-index:60;overflow-y:auto;justify-content:flex-start}#privD .box{width:min(620px,100%);max-height:none;text-align:left;gap:16px;font-size:16px;margin:auto}'+
-'#privD h2{font:800 clamp(24px,4vw,30px)/1.15 var(--tit,system-ui);text-align:center;margin:0}#privD p{margin:0;line-height:1.5}#privD .esc{display:grid;gap:10px}'+
-'#privD .esc button{display:grid;gap:4px;text-align:left;padding:14px 16px;min-height:0;line-height:1.35;background:var(--dim);border:1px solid var(--line2)}#privD .esc button b{font-size:18px;color:var(--gold)}#privD .esc button span{color:var(--muted);font-weight:500;font-size:15px}'+
-'#privD .esc button:focus-visible,#privD .esc button:hover{border-color:var(--gold);background:var(--card2)}#privD .peq{font-size:14px;color:var(--muted)}#privD a{color:var(--gold)}'+
-'#privD fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0;display:grid;gap:4px}#privD legend{float:left;width:100%;font-weight:700;line-height:1.3;padding:2px 0 6px;margin:0}#privD fieldset label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}'+
-'#privD .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}#privD .cod{font:800 22px/1 monospace;letter-spacing:2px;color:var(--gold)}#privD .bar{justify-content:flex-end}#privD .st{min-height:1.4em;color:var(--gold)}';
+var CSS='#privD{z-index:60;overflow-y:auto;justify-content:flex-start;background:rgba(3,6,18,.94)}'+
+'#privD .box{width:100%;max-width:640px;max-height:none;text-align:left;gap:18px;font-size:17px;margin:auto;color:#f7f5ee;background:#0f193b;background:linear-gradient(180deg,#14214a,#0b1432);border:1px solid rgba(242,197,92,.45);box-shadow:0 30px 80px -20px #000}'+
+'#privD h2{font:800 28px/1.15 var(--tit,system-ui);font-size:clamp(24px,4vw,36px);text-align:center;margin:0;color:#f2c55c}#privD p{margin:0;line-height:1.5}#privD .esc{display:grid;gap:12px}'+
+'#privD .esc button{display:grid;gap:4px;text-align:left;padding:16px 18px;min-height:0;line-height:1.35;background:#0b1432;border:1px solid rgba(255,255,255,.18);color:#f7f5ee;white-space:normal}#privD .esc button b{font-size:19px;color:#f2c55c}#privD .esc button span{color:#c9cfe3;font-weight:400;font-size:16px}'+
+'#privD .esc button:focus-visible,#privD .esc button:hover{border-color:#f2c55c;background:#1b2a5c}#privD .peq{font-size:15px;color:#c9cfe3}#privD a{color:#f2c55c}'+
+'#privD fieldset{border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 14px;margin:0;display:grid;gap:2px 16px;background:rgba(255,255,255,.03)}#privD legend{float:left;width:100%;font-weight:700;line-height:1.3;padding:2px 0 8px;margin:0;color:#f2c55c;font-size:1.05em}#privD fieldset label{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer;font-weight:400}#privD input[type=checkbox],#privD input[type=radio]{width:22px;height:22px;flex:none;accent-color:#f2c55c}'+
+'#privD label.f{display:grid;gap:6px;font-weight:700;color:#f2c55c}#privD label.c{display:flex;gap:12px;align-items:center;font-weight:400}#privD select,#privD input:not([type=checkbox]):not([type=radio]){min-height:48px;font-size:17px;color:#f7f5ee;background:#070d24;border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:0 12px}'+
+'#privD .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}#privD .cod{font:800 22px/1 monospace;letter-spacing:2px;color:#f2c55c}#privD .st{min-height:1.4em;color:#f2c55c}'+
+'#privD .bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;position:sticky;bottom:0;margin:0 -30px;padding:14px 30px;background:#0b1432;border-top:1px solid rgba(242,197,92,.3);border-bottom:1px solid rgba(242,197,92,.3);z-index:1}'+
+'#privD .bar button{min-height:52px;font-size:18px;padding:0 24px;border-radius:12px;white-space:nowrap}#privD .bar button:not(.main){background:#223266;color:#f7f5ee;border:1px solid rgba(255,255,255,.3);font-weight:600}'+
+'#privD button.main{background:#f2c55c;background:linear-gradient(180deg,#ffd97a,#f2c55c 55%,#e0ac43);color:#1d1503;border:0;font-weight:800}#privD :focus-visible{outline:3px solid #f2c55c;outline-offset:3px}#privD button.main:focus-visible{outline-color:#fff}'+
+'#privD .bar.ini{justify-content:flex-start;position:static;margin:0;padding:0;background:none;border:0}#privD .bar.ini button{white-space:normal}'+
+'@media (min-width:900px){#privD .box{max-width:960px;font-size:20px;padding:36px 40px}#privD .bar{margin:0 -40px;padding:16px 40px}#privD fieldset{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}#privD legend{grid-column:1/-1}#privD .esc{grid-template-columns:repeat(3,1fr)}#privD .peq{font-size:17px}#privD .esc button b{font-size:22px}#privD .esc button span{font-size:18px}#privD .bar button{min-height:58px;font-size:21px}}'+
+'@media (max-width:520px){#privD{padding:10px}#privD .box{padding:20px 16px}#privD .bar{margin:0 -16px;padding:12px 16px}#privD .bar button{flex:1 1 auto}}';
 function cria(){if(box)return;var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   box=document.createElement('div');box.className='tela dlg';box.id='privD';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby','privT');
   box.innerHTML='<div class="box"></div>';document.body.appendChild(box);box.addEventListener('click',clique)}
@@ -113,7 +121,7 @@ function ufSel(id,v){return'<select id="'+id+'"><option value="">Escolha</option
 function passoTotal(){var p=est.perfil||{};mostra('<h2 id="privT">Conte um pouco sobre vocês</h2><p>Tudo aqui é opcional. Responda só o que quiser, ou toque em Pular.</p>'+aviso()+
   '<fieldset><legend>Faixa etária dos participantes</legend>'+opts('faixas',FAIXAS,p.faixas,1)+'</fieldset>'+
   '<div class="duas"><label class="f">Estado'+ufSel('pUF',p.uf)+'</label><label class="f">Cidade<input id="pCid" maxlength="60" autocomplete="address-level2" value="'+esc(p.cidade)+'"></label></div>'+
-  '<div class="bar" style="justify-content:flex-start"><button data-a="gps">Usar a localização do aparelho</button></div><p class="peq st" id="pGps">'+(p.geo?'Localização aproximada guardada (cerca de 1 km).':'O celular vai pedir permissão. Guardamos só uma posição aproximada, de cerca de 1 km.')+'</p>'+
+  '<div class="bar ini"><button data-a="gps">Usar a localização do aparelho</button></div><p class="peq st" id="pGps">'+(p.geo?'Localização aproximada guardada (cerca de 1 km).':'O celular vai pedir permissão. Guardamos só uma posição aproximada, de cerca de 1 km.')+'</p>'+
   '<fieldset><legend>Onde vocês costumam jogar</legend>'+opts('onde',ONDE,p.onde,1)+'</fieldset>'+
   '<fieldset><legend>Quantas pessoas costumam jogar</legend>'+opts('quantos',QUANTOS,p.quantos)+'</fieldset>'+
   '<fieldset><legend>Temas de que vocês mais gostam</legend>'+opts('gostos',GOSTOS,p.gostos,1)+'</fieldset>'+
@@ -128,7 +136,7 @@ var NOMES={total:'Aceitar tudo',parcial:'Só o básico',recusa:'Não compartilha
 function ajustes(){var n=nivel();mostra('<h2 id="privT">Privacidade e dados</h2>'+aviso()+
   '<p>Sua escolha agora: <b>'+(NOMES[n]||'nenhuma')+'</b>'+(est&&est.em?', desde '+new Date(est.em).toLocaleDateString('pt-BR'):'')+'.</p>'+
   (n==='total'?'<p>Código deste aparelho, para pedir cópia ou exclusão dos seus dados: <span class="cod">'+esc(est.id)+'</span></p>':'<p>Nesta escolha os dados não ficam ligados a este aparelho, por isso não há o que apagar por código.</p>')+
-  '<div class="bar" style="justify-content:flex-start">'+(n==='total'?'<button data-a="perfil">Editar o perfil</button>':'')+'<button data-a="muda">Mudar minha escolha</button>'+(n==='total'?'<button data-a="apaga">Pedir para apagar meus dados</button>':'')+'</div>'+
+  '<div class="bar ini">'+(n==='total'?'<button data-a="perfil">Editar o perfil</button>':'')+'<button data-a="muda">Mudar minha escolha</button>'+(n==='total'?'<button data-a="apaga">Pedir para apagar meus dados</button>':'')+'</div>'+
   rodape()+'<div class="bar"><button class="main" data-a="fecha">Fechar</button></div>','[data-a="fecha"]')}
 function escolhe(n){var antes=nivel();est={versao:VERSAO,nivel:n,em:new Date().toISOString(),id:n==='total'?(est&&est.id||rid()):null,perfil:n==='total'&&est?est.perfil:null,uf:n==='parcial'&&est?est.uf:null};grava();
   if(n!=='total'){paraPixel();if(antes==='total')try{localStorage.removeItem(KF)}catch(e){}}
